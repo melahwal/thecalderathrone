@@ -4,22 +4,25 @@
   <meta charset="UTF-8">
   <link rel="icon" href="data:,">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="The Caldera Throne novels by Mustafa EL Ahwal: an adult epic fantasy and political war fantasy series beginning with The Still and the Burning.">
+  <meta name="description" content="Explore The Caldera Throne novels by Mustafa EL Ahwal, an adult epic political war fantasy manuscript series beginning with The Still and the Burning.">
   <link rel="canonical" href="https://thecalderathrone.com/novels">
 
   <meta property="og:site_name" content="The Caldera Throne">
+  <meta property="og:locale" content="en_US">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Novels | The Caldera Throne by Mustafa EL Ahwal">
-  <meta property="og:description" content="The Caldera Throne novels by Mustafa EL Ahwal: an adult epic fantasy and political war fantasy series beginning with The Still and the Burning.">
+  <meta property="og:title" content="The Caldera Throne Novels | Adult Political War Fantasy by Mustafa EL Ahwal">
+  <meta property="og:description" content="Explore The Caldera Throne novels by Mustafa EL Ahwal, an adult epic political war fantasy manuscript series beginning with The Still and the Burning.">
   <meta property="og:url" content="https://thecalderathrone.com/novels">
   <meta property="og:image" content="https://thecalderathrone.com/assets/book-1-cover.png">
+  <meta property="og:image:alt" content="The Still and the Burning book cover artwork for The Caldera Throne">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Novels | The Caldera Throne by Mustafa EL Ahwal">
-  <meta name="twitter:description" content="The Caldera Throne novels by Mustafa EL Ahwal: an adult epic fantasy and political war fantasy series.">
+  <meta name="twitter:title" content="The Caldera Throne Novels | Adult Political War Fantasy by Mustafa EL Ahwal">
+  <meta name="twitter:description" content="Explore The Caldera Throne novels by Mustafa EL Ahwal, an adult epic political war fantasy manuscript series beginning with The Still and the Burning.">
   <meta name="twitter:image" content="https://thecalderathrone.com/assets/book-1-cover.png">
+  <meta name="twitter:image:alt" content="The Still and the Burning book cover artwork for The Caldera Throne">
 
-  <title>Novels | The Caldera Throne by Mustafa EL Ahwal</title>
+  <title>The Caldera Throne Novels | Adult Political War Fantasy by Mustafa EL Ahwal</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -98,25 +101,58 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Novels | The Caldera Throne by Mustafa EL Ahwal",
-    "url": "https://thecalderathrone.com/novels",
-    "description": "The Caldera Throne novels by Mustafa EL Ahwal: an adult epic fantasy and political war fantasy series beginning with The Still and the Burning.",
-    "about": {
-      "@type": "CreativeWorkSeries",
-      "name": "The Caldera Throne",
-      "author": {
-        "@type": "Person",
-        "name": "Mustafa EL Ahwal"
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://thecalderathrone.com/novels#webpage",
+        "name": "The Caldera Throne Novels | Adult Political War Fantasy by Mustafa EL Ahwal",
+        "url": "https://thecalderathrone.com/novels",
+        "description": "Explore The Caldera Throne novels by Mustafa EL Ahwal, an adult epic political war fantasy manuscript series beginning with The Still and the Burning.",
+        "isPartOf": {"@type": "WebSite", "name": "The Caldera Throne", "url": "https://thecalderathrone.com/"},
+        "about": {"@id": "https://thecalderathrone.com/#series"},
+        "inLanguage": "en"
       },
-      "genre": ["Adult Fantasy", "Epic Fantasy", "Political War Fantasy"],
-      "creativeWorkStatus": "Manuscript series in development",
-      "hasPart": [
-        {"@type": "CreativeWork", "name": "The Still and the Burning", "creativeWorkStatus": "Manuscript"},
-        {"@type": "CreativeWork", "name": "The Empire of Ledgers", "creativeWorkStatus": "Manuscript"},
-        {"@type": "CreativeWork", "name": "What the Mountain Kept", "creativeWorkStatus": "Manuscript"}
-      ]
-    }
+      {
+        "@type": "CreativeWorkSeries",
+        "@id": "https://thecalderathrone.com/#series",
+        "name": "The Caldera Throne",
+        "url": "https://thecalderathrone.com/",
+        "author": {
+          "@type": "Person",
+          "name": "Mustafa EL Ahwal",
+          "url": "https://thecalderathrone.com/author"
+        },
+        "genre": ["Adult Fantasy", "Epic Fantasy", "Political Fantasy", "War Fantasy", "Political War Fantasy"],
+        "creativeWorkStatus": "Manuscript series in development",
+        "image": "https://thecalderathrone.com/assets/book-1-cover.png",
+        "hasPart": [
+          {
+            "@type": "CreativeWork",
+            "name": "The Still and the Burning",
+            "url": "https://thecalderathrone.com/novels#book-one",
+            "author": {"@type": "Person", "name": "Mustafa EL Ahwal"},
+            "genre": ["Adult Fantasy", "Epic Fantasy", "Political War Fantasy"],
+            "creativeWorkStatus": "Manuscript"
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "The Empire of Ledgers",
+            "url": "https://thecalderathrone.com/novels#book-two",
+            "author": {"@type": "Person", "name": "Mustafa EL Ahwal"},
+            "genre": ["Adult Fantasy", "Epic Fantasy", "Political War Fantasy"],
+            "creativeWorkStatus": "Manuscript"
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "What the Mountain Kept",
+            "url": "https://thecalderathrone.com/novels#book-three",
+            "author": {"@type": "Person", "name": "Mustafa EL Ahwal"},
+            "genre": ["Adult Fantasy", "Epic Fantasy", "Political War Fantasy"],
+            "creativeWorkStatus": "Manuscript"
+          }
+        ]
+      }
+    ]
   }
   </script>
 </head>
