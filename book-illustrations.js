@@ -189,6 +189,38 @@
   const currentSpreadSize = () => (isMobileView() ? 1 : 2);
   const openBookElement = bookReader.querySelector(".open-book");
   let fitFrame = 0;
+  const functionalControlSelector = [
+    "[data-select-book]",
+    "[data-action]",
+    "[data-return-selection]",
+    "[data-book-first]",
+    "[data-book-prev-button]",
+    "[data-book-next-button]",
+    "[data-book-last]"
+  ].join(",");
+
+  const markFunctionalControl = (element, action) => {
+    if (!element) {
+      return;
+    }
+
+    if (action && !element.dataset.action) {
+      element.dataset.action = action;
+    }
+
+    element.classList.add("notranslate", "skiptranslate");
+    element.setAttribute("translate", "no");
+  };
+
+  const protectFunctionalControls = (root = bookReader) => {
+    root.querySelectorAll("[data-select-book]").forEach((element) => markFunctionalControl(element, "select-book"));
+    root.querySelectorAll("[data-return-selection]").forEach((element) => markFunctionalControl(element, "return"));
+    root.querySelectorAll("[data-book-first]").forEach((element) => markFunctionalControl(element, "first"));
+    root.querySelectorAll("[data-book-prev-button]").forEach((element) => markFunctionalControl(element, "previous"));
+    root.querySelectorAll("[data-book-next-button]").forEach((element) => markFunctionalControl(element, "next"));
+    root.querySelectorAll("[data-book-last]").forEach((element) => markFunctionalControl(element, "last"));
+  };
+
   const runWhenIdle = (callback) => {
     if ("requestIdleCallback" in window) {
       window.requestIdleCallback(callback, { timeout: 900 });
@@ -277,7 +309,7 @@
 
   const renderSelection = () => {
     els.selection.innerHTML = books.map((book, index) => `
-      <button class="book-select-card" type="button" data-select-book="${index}" aria-label="${escapeHtml(isArabicView() ? `فتح ${titleLine(book)}` : `Open ${titleLine(book)}`)}">
+      <button class="book-select-card notranslate skiptranslate" type="button" translate="no" data-action="select-book" data-control="book-select" data-book="${index}" data-select-book="${index}" aria-label="${escapeHtml(isArabicView() ? `فتح ${titleLine(book)}` : `Open ${titleLine(book)}`)}">
         <span class="book-select-image">
           <img src="${encodeURI(book.entryImage)}" alt="${escapeHtml(titleLine(book))} entry image" loading="${index === 0 ? "eager" : "lazy"}" decoding="async">
         </span>
@@ -285,6 +317,7 @@
         <strong>${protectedTitleMarkup(book.title)}</strong>
       </button>
     `).join("");
+    protectFunctionalControls(els.selection);
   };
 
   const renderCurrent = () => {
@@ -323,6 +356,7 @@
     els.prev.forEach((button) => { button.disabled = atStart; });
     els.next.forEach((button) => { button.disabled = atEnd; });
     els.last.forEach((button) => { button.disabled = atEnd; });
+    protectFunctionalControls(els.viewer);
     watchCurrentImagesForFit();
     queueOpenBookFit();
     prefetchAdjacentPages();
@@ -467,11 +501,76 @@
 
   bookReader.addEventListener("click", (event) => {
     const target = event.target instanceof Element ? event.target : event.target?.parentElement;
-    const select = target?.closest("[data-select-book]");
-    if (select) {
-      event.preventDefault();
-      openBook(Number(select.dataset.selectBook));
+    const control = target?.closest(functionalControlSelector);
+
+    if (!control || !bookReader.contains(control)) {
+      return;
     }
+
+    const action =
+      control.dataset.action ||
+      (control.matches("[data-select-book]") ? "select-book" : "") ||
+      (control.matches("[data-return-selection]") ? "return" : "") ||
+      (control.matches("[data-book-first]") ? "first" : "") ||
+      (control.matches("[data-book-prev-button]") ? "previous" : "") ||
+      (control.matches("[data-book-next-button]") ? "next" : "") ||
+      (control.matches("[data-book-last]") ? "last" : "");
+
+    if (!action) {
+      return;
+    }
+
+    event.preventDefault();
+
+    if (control instanceof HTMLButtonElement && control.disabled) {
+      return;
+    }
+
+    if (action === "select-book") {
+      const index = control.dataset.book || control.dataset.selectBook;
+      openBook(Number(index));
+      return;
+    }
+
+    if (action === "return") {
+      showSelection();
+      return;
+    }
+
+    if (action === "first") {
+      firstView();
+      return;
+    }
+
+    if (action === "previous") {
+      previousView();
+      return;
+    }
+
+    if (action === "next") {
+      nextView();
+      return;
+    }
+
+    if (action === "last") {
+      lastView();
+    }
+  });
+
+  bookReader.addEventListener("keydown", (event) => {
+    const target = event.target instanceof Element ? event.target : null;
+    const control = target?.closest(functionalControlSelector);
+
+    if (!control || !bookReader.contains(control) || (event.key !== "Enter" && event.key !== " ")) {
+      return;
+    }
+
+    if (control.matches("button")) {
+      return;
+    }
+
+    event.preventDefault();
+    control.dispatchEvent(new MouseEvent("click", { bubbles: true, cancelable: true }));
   });
 
   bookReader.addEventListener("error", (event) => {
@@ -492,11 +591,7 @@
     image.src = fallbackSrc;
   }, true);
 
-  els.first.forEach((button) => button.addEventListener("click", firstView));
-  els.prev.forEach((button) => button.addEventListener("click", previousView));
-  els.next.forEach((button) => button.addEventListener("click", nextView));
-  els.last.forEach((button) => button.addEventListener("click", lastView));
-  els.returns.forEach((button) => button.addEventListener("click", showSelection));
+  protectFunctionalControls();
 
   document.addEventListener("keydown", (event) => {
     if (els.viewer.hidden) return;

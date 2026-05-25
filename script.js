@@ -1078,10 +1078,27 @@ const visitorCounter = (() => {
     );
   }
 
+  function getCookieLanguage() {
+    const googTransCookie = document.cookie
+      .split(";")
+      .map((value) => value.trim())
+      .find((value) => value.startsWith("googtrans="));
+
+    if (!googTransCookie) {
+      return "";
+    }
+
+    const decodedValue = decodeURIComponent(googTransCookie.split("=").slice(1).join("="));
+    const parts = decodedValue.split("/").filter(Boolean);
+
+    return parts.length ? parts[parts.length - 1] : "";
+  }
+
   function getCurrentLanguage() {
     const currentUrl = getUrl(window.location.href);
     const explicitLanguage =
       getSearchLanguage(currentUrl) ||
+      getCookieLanguage() ||
       document.documentElement.getAttribute("lang") ||
       document.body.getAttribute("lang") ||
       "en";
@@ -1098,7 +1115,8 @@ const visitorCounter = (() => {
           currentUrl.searchParams.has("_x_tr_tl") ||
           currentUrl.searchParams.has("tl") ||
           currentUrl.searchParams.has("lang") ||
-          currentUrl.searchParams.has("hl"))
+          currentUrl.searchParams.has("hl") ||
+          Boolean(getCookieLanguage()))
     );
   }
 
@@ -1662,12 +1680,16 @@ const visitorCounter = (() => {
     document.documentElement.classList.toggle("translated-ltr", translated && !isRtlLanguage);
     document.documentElement.classList.toggle("translated-rtl", translated && isRtlLanguage);
     document.documentElement.classList.toggle("is-arabic-translation", isArabic);
+    document.documentElement.classList.toggle("is-translated", translated);
+    document.documentElement.classList.toggle("is-untranslated", !translated);
     document.documentElement.classList.toggle("is-google-translated", translated);
     document.documentElement.classList.toggle("is-rtl", isRtlLanguage);
     document.documentElement.classList.toggle("is-ltr", !isRtlLanguage);
     document.body.classList.toggle("translated-ltr", translated && !isRtlLanguage);
     document.body.classList.toggle("translated-rtl", translated && isRtlLanguage);
     document.body.classList.toggle("google-translated", translated);
+    document.body.classList.toggle("is-translated", translated);
+    document.body.classList.toggle("is-untranslated", !translated);
     document.body.classList.toggle("is-google-translated", translated);
     document.body.classList.toggle("translated-ar", isArabic);
     document.body.classList.toggle("rtl-lang", isRtlLanguage);
@@ -1680,6 +1702,10 @@ const visitorCounter = (() => {
     document.body.classList.remove(...Array.from(document.body.classList).filter((className) => className.startsWith("lang-")));
     document.documentElement.classList.add(languageClassName);
     document.body.classList.add(languageClassName);
+    document.documentElement.dataset.language = normalizedLanguageCode;
+    document.documentElement.dataset.translationMode = translated ? "translated" : "source";
+    document.body.dataset.language = normalizedLanguageCode;
+    document.body.dataset.translationMode = translated ? "translated" : "source";
 
     if (isRtlLanguage) {
       document.documentElement.setAttribute("lang", normalizedLanguageCode);

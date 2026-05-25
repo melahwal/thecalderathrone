@@ -1,0 +1,408 @@
+/*
+  Translated-language layout corrections.
+  Loaded after the main stylesheet so Google Translate/proxy pages get readability-first alignment
+  without changing the source English design.
+*/
+
+html.is-translated,
+body.is-translated {
+  overflow-x: clip;
+}
+
+body.is-translated {
+  --translated-shell-width: min(100% - 48px, 1164px);
+  --translated-reading-width: min(100% - 48px, 980px);
+  --translated-card-gap: clamp(18px, 2vw, 28px);
+}
+
+body.is-translated main,
+body.is-translated section,
+body.is-translated article,
+body.is-translated form {
+  direction: inherit;
+}
+
+body.is-translated main :where(.shared-page-header, .section-heading, .adaptation-hero, .book-illustrations-heading) {
+  width: var(--translated-shell-width) !important;
+  max-width: var(--translated-shell-width) !important;
+  margin-inline: auto !important;
+}
+
+body.is-translated main :where(.page-title, h1, h2, h3, h4):not(.open-book-title):not(.book-select-card strong) {
+  max-width: var(--translated-shell-width) !important;
+  margin-inline: auto !important;
+  overflow-wrap: anywhere;
+}
+
+body.is-translated main :where(
+  p:not(.book-progress):not(.series-label):not(.word-count),
+  li,
+  .characters-subtitle,
+  .page-disclaimer,
+  .section-intro,
+  .hero-subtitle,
+  .tagline,
+  .hero-hook,
+  .book-copy p:not(.series-label):not(.word-count),
+  .pitch-card p,
+  .saga-overview p,
+  .season-structure-box p,
+  .rights-positioning p,
+  .author-final-bio p,
+  .author-miniatures-copy,
+  .direct-inquiries
+) {
+  max-width: var(--translated-reading-width) !important;
+  overflow-wrap: anywhere;
+  word-break: normal;
+  hyphens: auto;
+}
+
+body.is-translated.is-rtl {
+  direction: rtl !important;
+}
+
+body.is-translated.is-rtl main :where(.page-title, h1, h2, h3, h4):not(.open-book-title):not(.book-select-card strong) {
+  direction: rtl !important;
+  text-align: right !important;
+  text-align-last: right !important;
+}
+
+body.is-translated.is-rtl main :where(
+  p:not(.book-progress):not(.series-label):not(.word-count),
+  li,
+  .characters-subtitle,
+  .page-disclaimer,
+  .section-intro,
+  .hero-subtitle,
+  .tagline,
+  .hero-hook,
+  .book-copy p:not(.series-label):not(.word-count),
+  .pitch-card p,
+  .saga-overview p,
+  .season-structure-box p,
+  .rights-positioning p,
+  .author-final-bio p,
+  .author-miniatures-copy,
+  .direct-inquiries
+) {
+  direction: rtl !important;
+  text-align: justify !important;
+  text-align-last: right !important;
+}
+
+body.is-translated.is-ltr {
+  direction: ltr !important;
+}
+
+body.is-translated.is-ltr main :where(.page-title, h1, h2, h3, h4):not(.open-book-title):not(.book-select-card strong) {
+  direction: ltr !important;
+  text-align: left !important;
+  text-align-last: left !important;
+}
+
+body.is-translated.is-ltr main :where(
+  p:not(.book-progress):not(.series-label):not(.word-count),
+  li,
+  .characters-subtitle,
+  .page-disclaimer,
+  .section-intro,
+  .hero-subtitle,
+  .tagline,
+  .hero-hook,
+  .book-copy p:not(.series-label):not(.word-count),
+  .pitch-card p,
+  .saga-overview p,
+  .season-structure-box p,
+  .rights-positioning p,
+  .author-final-bio p,
+  .author-miniatures-copy,
+  .direct-inquiries
+) {
+  direction: ltr !important;
+  text-align: justify !important;
+  text-align-last: left !important;
+}
+
+body.is-translated .site-header,
+body.is-translated .site-header *,
+body.is-translated #persistent-language-switcher,
+body.is-translated #persistent-language-switcher * {
+  direction: ltr !important;
+}
+
+body.is-translated .site-header {
+  max-width: min(100% - 32px, var(--max-page-width, 1160px)) !important;
+  gap: clamp(12px, 2vw, 24px) !important;
+  align-items: center !important;
+}
+
+body.is-translated .brand {
+  flex: 0 1 auto !important;
+  min-width: 0 !important;
+  text-align: left !important;
+  text-align-last: auto !important;
+}
+
+body.is-translated .site-nav {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  justify-content: flex-end !important;
+  gap: clamp(6px, 0.8vw, 10px) !important;
+  overflow: visible !important;
+}
+
+body.is-translated .site-nav a {
+  flex: 0 1 auto !important;
+  min-width: 0 !important;
+  max-width: 11.5rem !important;
+  white-space: normal !important;
+  overflow-wrap: normal !important;
+  line-height: 1.1 !important;
+  text-align: center !important;
+  text-align-last: center !important;
+}
+
+body.is-translated #persistent-language-switcher,
+body.is-translated .translate-floating-control {
+  inset-inline-start: auto !important;
+  inset-inline-end: 24px !important;
+  max-width: calc(100vw - 32px) !important;
+}
+
+body.is-translated .translate-floating-menu {
+  inset-inline-start: auto !important;
+  inset-inline-end: 0 !important;
+}
+
+body.is-translated .contact-form {
+  width: var(--translated-shell-width) !important;
+  max-width: var(--translated-shell-width) !important;
+  margin-inline: auto !important;
+  direction: inherit !important;
+  text-align: start !important;
+}
+
+body.is-translated .contact-form label {
+  direction: inherit !important;
+  text-align: start !important;
+  text-align-last: auto !important;
+  justify-items: stretch;
+  overflow-wrap: anywhere;
+}
+
+body.is-translated .contact-form :where(input, select, textarea) {
+  width: 100% !important;
+  direction: inherit !important;
+  text-align: start !important;
+}
+
+body.is-translated.is-rtl .contact-form :where(input[type="email"], input[name="email"]) {
+  direction: ltr !important;
+  text-align: left !important;
+}
+
+body.is-translated :where(.book-grid, .character-grid, .screen-grid, .season-timeline, .book-selection-grid) {
+  gap: var(--translated-card-gap) !important;
+}
+
+body.is-translated.is-rtl :where(.book-panel, .character-card, .pitch-card, .rights-positioning, .season-structure-box) {
+  direction: rtl !important;
+  text-align: right !important;
+  text-align-last: auto !important;
+}
+
+body.is-translated.is-ltr :where(.book-panel, .character-card, .pitch-card, .rights-positioning, .season-structure-box) {
+  direction: ltr !important;
+  text-align: left !important;
+  text-align-last: auto !important;
+}
+
+body.is-translated.illustrations-page [data-book-reader],
+body.is-translated.illustrations-page .book-viewer,
+body.is-translated.illustrations-page .open-book,
+body.is-translated.illustrations-page .open-book-stage,
+body.is-translated.illustrations-page .book-pages {
+  direction: ltr !important;
+}
+
+body.is-translated.illustrations-page .book-selection-grid {
+  width: var(--translated-shell-width) !important;
+  max-width: var(--translated-shell-width) !important;
+  margin-inline: auto !important;
+  direction: ltr !important;
+  align-items: stretch !important;
+}
+
+body.is-translated.illustrations-page .book-select-card {
+  min-width: 0 !important;
+  pointer-events: auto !important;
+  overflow-wrap: anywhere;
+}
+
+body.is-translated.is-rtl.illustrations-page .book-select-card {
+  direction: rtl !important;
+  text-align: right !important;
+  text-align-last: auto !important;
+}
+
+body.is-translated.is-ltr.illustrations-page .book-select-card {
+  direction: ltr !important;
+  text-align: left !important;
+  text-align-last: auto !important;
+}
+
+body.is-translated.illustrations-page .book-select-card strong,
+body.is-translated.illustrations-page .book-select-kicker {
+  width: 100%;
+  overflow-wrap: anywhere;
+}
+
+body.is-translated.illustrations-page .open-book-title,
+body.is-translated.illustrations-page .book-progress,
+body.is-translated.illustrations-page .book-control,
+body.is-translated.illustrations-page .book-reader-controls,
+body.is-translated.illustrations-page .book-illustration figcaption {
+  text-align: center !important;
+  text-align-last: center !important;
+}
+
+body.is-translated.illustrations-page .book-control,
+body.is-translated.illustrations-page .book-edge,
+body.is-translated.illustrations-page .book-select-card {
+  touch-action: manipulation;
+  user-select: none;
+}
+
+body.is-translated.illustrations-page .book-control-return {
+  inset-inline-start: auto !important;
+  inset-inline-end: 0 !important;
+}
+
+body.is-translated.is-rtl.illustrations-page .page-disclaimer {
+  direction: rtl !important;
+  text-align: justify !important;
+  text-align-last: right !important;
+}
+
+body.is-translated.is-ltr.illustrations-page .page-disclaimer {
+  direction: ltr !important;
+  text-align: justify !important;
+  text-align-last: left !important;
+}
+
+body.is-translated :where([data-protected-name], [data-author-name], .protected-inline-term, .notranslate, .skiptranslate) {
+  unicode-bidi: isolate;
+}
+
+/* Final translated-page overrides for older page-specific rules with high specificity. */
+body.is-translated.is-rtl.characters-page main .characters-subtitle,
+body.is-translated.is-rtl.illustrations-page main .page-disclaimer,
+body.is-translated.is-rtl.adaptation-page main .adaptation-hero > p,
+body.is-translated.is-rtl.novels-page main .book-copy p:not(.series-label):not(.word-count),
+body.is-translated.is-rtl.author-page main .author-final-bio p,
+body.is-translated.is-rtl.rights-page main .rights-positioning p,
+body.is-translated.is-rtl.rights-page main .direct-inquiries {
+  max-width: var(--translated-reading-width) !important;
+  margin-inline: auto !important;
+  direction: rtl !important;
+  text-align: justify !important;
+  text-align-last: right !important;
+}
+
+body.is-translated.is-ltr.characters-page main .characters-subtitle,
+body.is-translated.is-ltr.illustrations-page main .page-disclaimer,
+body.is-translated.is-ltr.adaptation-page main .adaptation-hero > p,
+body.is-translated.is-ltr.novels-page main .book-copy p:not(.series-label):not(.word-count),
+body.is-translated.is-ltr.author-page main .author-final-bio p,
+body.is-translated.is-ltr.rights-page main .rights-positioning p,
+body.is-translated.is-ltr.rights-page main .direct-inquiries {
+  max-width: var(--translated-reading-width) !important;
+  margin-inline: auto !important;
+  direction: ltr !important;
+  text-align: justify !important;
+  text-align-last: left !important;
+}
+
+body.is-translated.is-rtl.rights-page .contact-form label,
+body.is-translated.is-rtl.rights-page .contact-form :where(input, select, textarea) {
+  direction: rtl !important;
+  text-align: right !important;
+  text-align-last: auto !important;
+}
+
+body.is-translated.is-ltr.rights-page .contact-form label,
+body.is-translated.is-ltr.rights-page .contact-form :where(input, select, textarea) {
+  direction: ltr !important;
+  text-align: left !important;
+  text-align-last: auto !important;
+}
+
+html.is-translated.is-rtl body.author-page.author-page-final main .author-final-bio p,
+html.is-translated.is-rtl body.author-page.author-page-final main .author-miniatures-copy,
+body.is-translated.is-rtl.author-page.author-page-final main .author-final-bio p,
+body.is-translated.is-rtl.author-page.author-page-final main .author-miniatures-copy {
+  max-width: var(--translated-reading-width) !important;
+  direction: rtl !important;
+  text-align: justify !important;
+  text-align-last: right !important;
+}
+
+html.is-translated.is-ltr body.author-page.author-page-final main .author-final-bio p,
+html.is-translated.is-ltr body.author-page.author-page-final main .author-miniatures-copy,
+body.is-translated.is-ltr.author-page.author-page-final main .author-final-bio p,
+body.is-translated.is-ltr.author-page.author-page-final main .author-miniatures-copy {
+  max-width: var(--translated-reading-width) !important;
+  direction: ltr !important;
+  text-align: justify !important;
+  text-align-last: left !important;
+}
+
+html[dir="rtl"].is-translated.is-rtl.is-arabic-translation body.lang-ar.author-page.author-page-final main .author-final-row .author-final-bio p,
+html[dir="rtl"].is-translated.is-rtl.is-arabic-translation body.lang-ar.author-page.author-page-final main .author-miniatures-copy,
+body.is-translated.is-rtl.lang-ar.author-page.author-page-final main .author-final-row .author-final-bio p,
+body.is-translated.is-rtl.lang-ar.author-page.author-page-final main .author-miniatures-copy {
+  direction: rtl !important;
+  text-align: justify !important;
+  text-align-last: right !important;
+}
+
+@media (max-width: 900px) {
+  body.is-translated {
+    --translated-shell-width: min(100% - 28px, 760px);
+    --translated-reading-width: min(100% - 28px, 720px);
+  }
+
+  body.is-translated .site-header {
+    max-width: calc(100% - 24px) !important;
+  }
+
+  body.is-translated .site-nav {
+    justify-content: center !important;
+  }
+
+  body.is-translated .site-nav a {
+    max-width: 10rem !important;
+  }
+}
+
+@media (max-width: 640px) {
+  body.is-translated {
+    --translated-shell-width: min(100% - 22px, 420px);
+    --translated-reading-width: min(100% - 22px, 420px);
+  }
+
+  body.is-translated #persistent-language-switcher,
+  body.is-translated .translate-floating-control {
+    inset-inline-end: 14px !important;
+  }
+
+  body.is-translated .contact-form {
+    grid-template-columns: 1fr !important;
+  }
+
+  body.is-translated main :where(.page-title, h1) {
+    font-size: clamp(2.1rem, 12vw, 3.4rem) !important;
+  }
+}
