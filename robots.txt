@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /novels_files/
 
 Sitemap: https://thecalderathrone.com/sitemap.xml

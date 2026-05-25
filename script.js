@@ -232,7 +232,7 @@ if (contactForm) {
 
     const formData = new FormData(contactForm);
 
-    if (contactForm.action.includes(placeholderEndpointToken)) {
+    if (contactForm.action.includes(placeholderEndpointToken) || contactForm.action.startsWith("mailto:")) {
       window.location.href = buildFallbackEmailUrl(formData);
       contactStatus.textContent = contactCopy.fallback;
       contactStatus.classList.add("success");
@@ -556,13 +556,13 @@ const visitorCounter = (() => {
   ];
   const pagePathMappings = {
     index: { local: "/index.html", public: "/" },
-    novels: { local: "/novels.html", public: "/novels" },
-    characters: { local: "/characters.html", public: "/characters" },
-    illustrations: { local: "/illustrations.html", public: "/illustrations" },
-    adaptation: { local: "/adaptation.html", public: "/adaptation" },
-    author: { local: "/author.html", public: "/author" },
-    rights: { local: "/rights.html", public: "/rights" },
-    world: { local: "/world.html", public: "/world" },
+    novels: { local: "/novels.html", public: "/novels.html" },
+    characters: { local: "/characters.html", public: "/characters.html" },
+    illustrations: { local: "/illustrations.html", public: "/illustrations.html" },
+    adaptation: { local: "/adaptation.html", public: "/adaptation.html" },
+    author: { local: "/author.html", public: "/author.html" },
+    rights: { local: "/rights.html", public: "/rights.html" },
+    world: { local: "/world.html", public: "/world.html" },
   };
   const arabicAuthorName = "\u0645\u0635\u0637\u0641\u0649 \u0645\u062d\u0645\u062f \u0627\u0644\u0623\u062d\u0648\u0644";
   const latinAuthorName = "Mustafa EL Ahwal";
@@ -902,20 +902,20 @@ const visitorCounter = (() => {
     const path = pathName || "/";
 
     if (path === "/" || path.endsWith("/index") || path.endsWith("/index.html")) return "/";
-    if (path.endsWith("/novels") || path.endsWith("/novels.html")) return "/novels";
-    if (path.endsWith("/characters") || path.endsWith("/characters.html")) return "/characters";
+    if (path.endsWith("/novels") || path.endsWith("/novels.html")) return "/novels.html";
+    if (path.endsWith("/characters") || path.endsWith("/characters.html")) return "/characters.html";
     if (
       path.endsWith("/illustrations") ||
       path.endsWith("/illustrations.html") ||
       path.endsWith("/book-illustrations") ||
       path.endsWith("/book-illustrations.html")
     ) {
-      return "/illustrations";
+      return "/illustrations.html";
     }
-    if (path.endsWith("/adaptation") || path.endsWith("/adaptation.html")) return "/adaptation";
-    if (path.endsWith("/author") || path.endsWith("/author.html")) return "/author";
-    if (path.endsWith("/rights") || path.endsWith("/rights.html")) return "/rights";
-    if (path.endsWith("/world") || path.endsWith("/world.html")) return "/world";
+    if (path.endsWith("/adaptation") || path.endsWith("/adaptation.html")) return "/adaptation.html";
+    if (path.endsWith("/author") || path.endsWith("/author.html")) return "/author.html";
+    if (path.endsWith("/rights") || path.endsWith("/rights.html")) return "/rights.html";
+    if (path.endsWith("/world") || path.endsWith("/world.html")) return "/world.html";
 
     return path.startsWith("/") ? path : `/${path}`;
   }
