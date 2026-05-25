@@ -6068,6 +6068,293 @@ body.illustrations-page .book-edge-right {
   }
 }
 
+/* =========================================================
+   PHASE 2 LAYOUT / DESIGN SYSTEM STANDARDIZATION
+   Defines reusable tokens and shared structural classes while
+   preserving the current black/gold visual identity.
+   ========================================================= */
+
+:root {
+  --color-bg: var(--obsidian);
+  --color-bg-deep: #020201;
+  --color-panel: var(--panel);
+  --color-panel-soft: rgba(7, 6, 5, 0.52);
+  --color-gold: var(--gold);
+  --color-gold-soft: rgba(216, 183, 102, 0.32);
+  --color-text-main: var(--smoke);
+  --color-text-muted: var(--ash);
+
+  --space-xs: clamp(6px, 0.5vw, 8px);
+  --space-sm: clamp(10px, 0.8vw, 12px);
+  --space-md: clamp(16px, 1.2vw, 20px);
+  --space-lg: clamp(24px, 2vw, 32px);
+  --space-xl: clamp(34px, 4vw, 48px);
+  --space-2xl: clamp(50px, 6vw, 86px);
+
+  --max-page-width: var(--site-max);
+  --max-content-width: var(--content-rail);
+  --max-reading-width: 780px;
+  --max-wide-width: var(--site-max);
+
+  --frame-border-width: 1px;
+  --card-radius: 0px;
+  --button-radius: 999px;
+
+  --font-size-body: 1rem;
+  --font-size-small: 0.875rem;
+  --font-size-h1: var(--page-title-size);
+  --font-size-h2: var(--page-intro-size);
+  --line-height-body: 1.6;
+
+  --shadow-panel: 0 24px 58px rgba(0, 0, 0, 0.32);
+  --shadow-gold-soft: 0 0 26px rgba(216, 183, 102, 0.16);
+  --transition-standard: 180ms ease;
+
+  --card-grid-gap: clamp(16px, 2vw, 26px);
+  --frame-padding: clamp(22px, 3vw, 34px);
+}
+
+.page-shell,
+.section-shell,
+.hero-shell {
+  box-sizing: border-box;
+  width: min(calc(100vw - (var(--site-gutter) * 2)), var(--max-wide-width));
+  max-width: var(--max-wide-width);
+  margin-inline: auto;
+}
+
+.section-shell {
+  padding-block: var(--space-2xl);
+}
+
+.hero-shell {
+  min-height: calc(100dvh - var(--runtime-header-height));
+}
+
+.gold-frame,
+.text-panel,
+.image-frame,
+.feature-card {
+  box-sizing: border-box;
+  min-width: 0;
+  border: var(--frame-border-width) solid var(--gold-frame);
+  border-radius: var(--card-radius);
+}
+
+.text-panel,
+.feature-card {
+  padding: var(--frame-padding);
+  background:
+    linear-gradient(145deg, rgba(216, 183, 102, 0.08), transparent 46%),
+    var(--color-panel-soft);
+  box-shadow: var(--shadow-panel);
+}
+
+.image-frame {
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: rgba(3, 3, 2, 0.58);
+}
+
+.image-frame img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.card-grid {
+  display: grid;
+  align-items: stretch;
+  gap: var(--card-grid-gap);
+}
+
+.card-grid.two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.card-grid.three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.card-grid.four {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.section-title {
+  margin: 0;
+  color: var(--bright-gold);
+  font-family: var(--display);
+  font-size: var(--font-size-h1);
+  line-height: 1;
+  letter-spacing: 0;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+.section-intro {
+  max-width: var(--max-reading-width);
+  color: rgba(255, 240, 215, 0.86);
+  font-family: var(--serif);
+  font-size: var(--font-size-h2);
+  line-height: var(--page-intro-line-height);
+  text-wrap: pretty;
+}
+
+.cta-button {
+  display: inline-grid;
+  place-items: center;
+  min-height: 44px;
+  border-radius: var(--button-radius);
+}
+
+body:is(.novels-page, .characters-page, .illustrations-page, .adaptation-page, .author-page, .rights-page, .world-page) main :where(
+  .shared-page-header,
+  .section-heading,
+  .book-grid,
+  .novel-cover-shortcuts,
+  .character-grid,
+  .adaptation-pitch,
+  .contact-form,
+  .illustration-book-stack,
+  .book-illustrations-shell,
+  .book-selection-grid,
+  .book-viewer,
+  .author-final-shell,
+  .author-final-row,
+  .author-miniatures-section,
+  .world-copy
+) {
+  box-sizing: border-box;
+}
+
+:where(
+  .home-gold-frame,
+  .book-panel,
+  .book-copy,
+  .book-visual,
+  .character-card,
+  .book-select-card,
+  .pitch-card,
+  .saga-overview,
+  .season-structure-box,
+  .season-timeline article,
+  .rights-positioning,
+  .contact-form,
+  .author-final-bio,
+  .author-miniatures-frame,
+  .illustration-book
+) {
+  min-width: 0;
+  border-width: var(--frame-border-width);
+}
+
+:where(
+  .character-card,
+  .book-select-card,
+  .pitch-card,
+  .season-timeline article,
+  .novel-cover-shortcut
+) {
+  height: 100%;
+}
+
+:where(.character-grid, .screen-grid, .book-selection-grid, .novel-cover-shortcuts) > * {
+  min-width: 0;
+}
+
+:where(
+  .book-visual img,
+  .book-select-image img,
+  .character-card img,
+  .illustration-main-frame img,
+  .author-final-photo img,
+  .image-frame img
+) {
+  max-width: 100%;
+}
+
+:where(.book-cover-visual img, .novel-map img, .illustration-main-frame img, .book-illustration img) {
+  object-fit: contain;
+}
+
+@media (max-width: 900px) {
+  .card-grid.two,
+  .card-grid.three,
+  .card-grid.four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .card-grid.two,
+  .card-grid.three,
+  .card-grid.four {
+    grid-template-columns: 1fr;
+  }
+
+  body:is(.novels-page, .characters-page, .illustrations-page, .adaptation-page, .author-page, .rights-page) main :where(
+    .shared-page-header,
+    .section-heading,
+    .book-grid,
+    .novel-cover-shortcuts,
+    .character-grid,
+    .screen-grid,
+    .season-timeline,
+    .series-status,
+    .adaptation-pitch,
+    .contact-form,
+    .author-final-shell,
+    .author-final-row,
+    .author-miniatures-section
+  ) {
+    width: min(100%, calc(100vw - (var(--site-gutter) * 2))) !important;
+    max-width: min(100%, calc(100vw - (var(--site-gutter) * 2))) !important;
+  }
+
+  body:is(.novels-page, .characters-page, .illustrations-page, .adaptation-page, .author-page, .rights-page) main :where(
+    .page-title,
+    .author-final-title,
+    #book-illustrations-title,
+    .shared-page-header > h2,
+    .characters-subtitle,
+    .page-disclaimer,
+    .adaptation-hero h2,
+    .adaptation-hero > p:first-of-type
+  ) {
+    max-width: 100% !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+  }
+
+  body.novels-page .novel-cover-shortcuts,
+  body.characters-page .character-grid,
+  body.adaptation-page .screen-grid,
+  body.adaptation-page .season-timeline,
+  body.adaptation-page .series-status {
+    grid-template-columns: 1fr !important;
+  }
+
+  body.illustrations-page .book-illustrations-heading,
+  body.illustrations-page .book-illustrations-shell,
+  body.illustrations-page .book-selection-grid {
+    width: min(100%, calc(100vw - (var(--site-gutter) * 2))) !important;
+    max-width: min(100%, calc(100vw - (var(--site-gutter) * 2))) !important;
+  }
+
+  body.illustrations-page #book-illustrations-title {
+    max-width: 11ch !important;
+    white-space: normal !important;
+    overflow-wrap: normal !important;
+    text-wrap: balance;
+  }
+
+  body.illustrations-page .book-select-card {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+}
+
 /* Arabic localization polish: curated copy needs compact RTL typography without changing the black/gold identity. */
 .goog-text-highlight,
 .VIpgJd-yAWNEb-VIpgJd-fmcmS-sn54Q {
