@@ -26,7 +26,7 @@
       id: "book-1",
       kicker: "Book 1",
       title: "The Still and the Burning",
-      entryImage: "images/book 1/book1-001-title-page.png",
+      entryImage: "images/optimized/illustrations/book1-001-title-page.webp",
       pages: [
         imagePage("images/book 1/book1-001-title-page.png", "Title Page"),
         imagePage("images/book 1/book1-002-opening-scene.png", "Opening Scene"),
@@ -44,7 +44,7 @@
       id: "book-2",
       kicker: "Book 2",
       title: "The Empire of Ledgers",
-      entryImage: "images/book 2/b2_main_01.png",
+      entryImage: "images/optimized/illustrations/b2_main_01.webp",
       pages: [
         imagePage("images/book 2/b2_main_02.png", "Book 2 Main Illustration"),
         ...Array.from({ length: 33 }, (_, i) => {
@@ -60,7 +60,7 @@
       id: "book-3",
       kicker: "Book 3",
       title: "What the Mountain Kept",
-      entryImage: "images/book 3/b3_main.png",
+      entryImage: "images/optimized/illustrations/b3_main.webp",
       pages: [
         imagePage("images/book 3/b3_main.png", "Book 3 Main Illustration"),
         ...Array.from({ length: 35 }, (_, i) => {
@@ -76,7 +76,7 @@
       id: "book-4",
       kicker: "Book 4",
       title: "The Imperial Capital",
-      entryImage: "images/Book 4/b4_main_01.png",
+      entryImage: "images/optimized/illustrations/b4_main_01.webp",
       pages: [
         imagePage("images/Book 4/b4_main_01.png", "Book 4 Main Illustration"),
         ...Array.from({ length: 10 }, (_, i) => {
