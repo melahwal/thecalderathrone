@@ -1577,10 +1577,10 @@ const visitorCounter = (() => {
 
     if (isRtlLanguage) {
       document.documentElement.setAttribute("lang", normalizedLanguageCode);
-      document.documentElement.setAttribute("dir", "ltr");
-      document.body.setAttribute("dir", "ltr");
+      document.documentElement.setAttribute("dir", "rtl");
+      document.body.setAttribute("dir", "rtl");
       document.querySelectorAll("main, .hero, .home-hero, .home-frame-stack, .home-gold-frame").forEach((element) => {
-        element.style.setProperty("direction", "ltr", "important");
+        element.style.removeProperty("direction");
       });
     } else {
       document.documentElement.setAttribute("lang", normalizedLanguageCode === "en" ? "en" : normalizedLanguageCode);
