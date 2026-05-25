@@ -1,71 +1,127 @@
 # The Caldera Throne Website
 
-Premium static author and intellectual-property website for Mustafa El Ahwal and the adult political war fantasy series **The Caldera Throne**.
+Official static website for **The Caldera Throne**, a premium adult political war fantasy series by **Mustafa EL Ahwal**.
 
-## Project Structure
+This repository currently contains a static HTML/CSS/JavaScript site. It does not use a database, CMS, framework, package manifest, or build step.
+
+## Local Folder
 
 ```text
-.
-|-- index.html
-|-- novels.html
-|-- world.html
-|-- characters.html
-|-- adaptation.html
-|-- author.html
-|-- rights.html
-|-- styles.css
-|-- script.js
-|-- README.md
-`-- assets/
-    |-- book-1-cover.png
-    |-- book-2-cover.png
-    |-- book-3-cover.png
-    |-- world-map.svg
-    |-- author-photo.svg
-    `-- character-*.svg
+C:\Users\DELL\Documents\GitHub\thecalderathrone
 ```
 
-## Replacing Images
+## Run Locally
 
-Replace any placeholder SVG in `assets/` with your final image while keeping the same filename, or update the matching `src` path in the relevant page file.
+Recommended local preview:
 
-Recommended production image sizes:
+```powershell
+python -m http.server 8126 --bind 127.0.0.1
+```
 
-- Book covers: `1200 x 1800px`
-- Character illustrations: `1200 x 1500px`
-- World map: `2400 x 1400px`
-- Author photo: `1200 x 1500px`
+Then open:
 
-Use optimized `.jpg`, `.webp`, or `.png` files for final deployment.
+```text
+http://127.0.0.1:8126/index.html
+```
 
-## Editing Text
+Local source files remain `.html`. The live host resolves public pages as extensionless URLs, so a basic local static server may not resolve `/novels` unless the host provides fallback routing.
 
-Each major section now has its own page:
+## Public URL Policy
 
-- Home: `index.html`
-- Novels: `novels.html`
-- World: `world.html`
-- Characters: `characters.html`
-- TV Adaptation and Series Expansion: `adaptation.html`
-- Author: `author.html`
-- Contact / Rights Inquiry: `rights.html`
+Live public canonical URLs are extensionless with no trailing slash, except the root:
 
-Edit the visible copy directly in the matching page.
+```text
+https://thecalderathrone.com/
+https://thecalderathrone.com/novels
+https://thecalderathrone.com/characters
+https://thecalderathrone.com/illustrations
+https://thecalderathrone.com/adaptation
+https://thecalderathrone.com/author
+https://thecalderathrone.com/rights
+```
 
-## Styling
+Do not change canonical URLs, Open Graph URLs, sitemap URLs, or primary navigation back to `.html`.
 
-The visual system is controlled in `styles.css`. The main color and typography variables are at the top under `:root`.
+## Main Public Pages
 
-## Local Preview
+- `index.html` - home
+- `novels.html` - manuscript novel series
+- `characters.html` - character gallery
+- `illustrations.html` - conceptual visual prototyping
+- `adaptation.html` - screen-rights potential, with no claim of an existing adaptation
+- `author.html` - author profile
+- `rights.html` - rights and contact inquiry
 
-Open `index.html` directly in a browser. No build step is required.
+## Legacy Pages
 
-## Deploying on Netlify
+- `world.html` remains a legacy noindex illustration gallery.
+- `book-illustrations.html` remains a noindex redirect to `/illustrations`.
 
-1. Create a new Netlify site.
-2. Drag and drop the whole project folder into Netlify Drop, or connect the folder through a Git repository.
-3. Leave the build command empty.
-4. Set the publish directory to the project root.
-5. Deploy.
+Do not add legacy pages to `sitemap.xml` or primary navigation.
 
-For a custom domain, add it in Netlify under **Site configuration > Domain management**.
+## Image Policy
+
+Original images are preserved in their existing folders. Optimized derivatives live under:
+
+```text
+images/optimized/
+```
+
+Use optimized derivatives for public-page display where they already exist. Do not overwrite, rename, or delete originals without a separate media-governance plan.
+
+## Translation Notes
+
+The source HTML pages are English with `lang="en"` and `dir="ltr"`. JavaScript manages the current translation flow and Arabic RTL state. Arabic visible author name standard:
+
+```text
+مصطفى محمد الأحول
+```
+
+English visible author name standard:
+
+```text
+Mustafa EL Ahwal
+```
+
+Do not add `hreflang` until real language-specific URLs and translated metadata exist.
+
+## SEO And Schema Notes
+
+Each public page should keep:
+
+- unique title and meta description
+- extensionless canonical URL
+- extensionless `og:url`
+- Open Graph and Twitter/X metadata
+- conservative JSON-LD with no false publication, adaptation, publisher, agent, studio, award, or release claims
+- one H1
+
+## Validation
+
+Run the static validation script before deployment decisions:
+
+```powershell
+python tools\site_audit_check.py
+```
+
+Manual QA checklist:
+
+```text
+CALDERA_THRONE_MANUAL_TEST_CHECKLIST_2026-05-25.md
+```
+
+Pre-deployment checklist:
+
+```text
+CALDERA_THRONE_PRE_DEPLOYMENT_CHECKLIST_2026-05-25.md
+```
+
+Maintenance guide:
+
+```text
+CALDERA_THRONE_MAINTENANCE_GUIDE_2026-05-25.md
+```
+
+## Deployment Rule
+
+No push or deployment should happen until explicitly approved. Before any push, confirm a clean branch, run validation, inspect screenshots, and verify that the live sitemap warning in the pre-deployment checklist has been handled.

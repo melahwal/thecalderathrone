@@ -6892,3 +6892,61 @@ body[dir="rtl"].lang-ar.author-page-final main .author-final-row .author-final-b
   text-justify: auto !important;
   word-spacing: normal !important;
 }
+
+/* Phase 6 accessibility guardrails: keyboard access without changing the visual identity. */
+.skip-link {
+  position: fixed;
+  inset-block-start: 14px;
+  inset-inline-start: 14px;
+  z-index: 2147483647;
+  transform: translateY(-140%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 10px 16px;
+  border: 1px solid rgba(255, 245, 190, 0.92);
+  border-radius: var(--button-radius, 999px);
+  background: linear-gradient(180deg, #fff0aa 0%, #d8b766 48%, #9a672f 100%);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.34), 0 0 22px rgba(216, 183, 102, 0.22);
+  color: #110b05;
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: transform 180ms ease;
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+  transform: translateY(0);
+  outline: 2px solid rgba(255, 250, 220, 0.96);
+  outline-offset: 3px;
+}
+
+main[tabindex="-1"]:focus {
+  outline: none;
+}
+
+:where(a, button, input, select, textarea, [tabindex]:not([tabindex="-1"])):focus-visible {
+  outline: 2px solid rgba(255, 245, 190, 0.96);
+  outline-offset: 3px;
+}
+
+:where(.lightbox-close, .lightbox-nav, .book-control, .book-edge, .book-select-card, .translate-floating-button, .nav-toggle):focus-visible {
+  outline: 2px solid rgba(255, 245, 190, 0.96) !important;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

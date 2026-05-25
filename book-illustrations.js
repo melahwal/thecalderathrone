@@ -132,6 +132,17 @@
   const isArabicView = () => document.body.classList.contains("lang-ar") || document.documentElement.classList.contains("lang-ar");
   const localizedBookKicker = (book) => (isArabicView() ? arabicBookKickers[book.kicker] || book.kicker : book.kicker);
   const titleLine = (book) => `${localizedBookKicker(book)} \u2014 ${book.title}`;
+  const focusElement = (element) => {
+    if (!element || typeof element.focus !== "function") {
+      return;
+    }
+
+    try {
+      element.focus({ preventScroll: true });
+    } catch (error) {
+      element.focus();
+    }
+  };
   const localizedProgress = (leftNumber, rightNumber, total) => {
     if (!isArabicView()) {
       return rightNumber ? `${leftNumber}\u2013${rightNumber} of ${total}` : `${leftNumber} of ${total}`;
@@ -258,7 +269,7 @@
 
   const renderSelection = () => {
     els.selection.innerHTML = books.map((book, index) => `
-      <button class="book-select-card" type="button" data-select-book="${index}">
+      <button class="book-select-card" type="button" data-select-book="${index}" aria-label="${escapeHtml(isArabicView() ? `فتح ${titleLine(book)}` : `Open ${titleLine(book)}`)}">
         <span class="book-select-image">
           <img src="${encodeURI(book.entryImage)}" alt="${escapeHtml(titleLine(book))} entry image" loading="eager" decoding="async">
         </span>
@@ -320,6 +331,10 @@
     if (els.turning) {
       els.turning.className = "turning-page";
     }
+
+    window.requestAnimationFrame(() => {
+      focusElement(els.selection.querySelector("[data-select-book]"));
+    });
   };
 
   const openBook = (index) => {
@@ -342,6 +357,7 @@
       window.requestAnimationFrame(() => {
         scrollViewerIntoPlace();
         queueOpenBookFit();
+        focusElement(els.returns[0] || els.next[0] || els.viewer);
       });
     });
   };

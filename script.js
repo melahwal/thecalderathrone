@@ -98,6 +98,9 @@ if (lightboxImages.length) {
   lightbox.className = "image-lightbox";
   lightbox.setAttribute("role", "dialog");
   lightbox.setAttribute("aria-modal", "true");
+  lightbox.setAttribute("aria-label", "Image preview");
+  lightbox.setAttribute("aria-hidden", "true");
+  lightbox.tabIndex = -1;
   lightbox.innerHTML = `
     <button class="lightbox-close" type="button" aria-label="Close image">&times;</button>
     <button class="lightbox-nav lightbox-prev" type="button" aria-label="Previous image">&#10094;</button>
@@ -113,6 +116,33 @@ if (lightboxImages.length) {
   const nextButton = lightbox.querySelector(".lightbox-next");
 
   let activeImageIndex = 0;
+  let lastFocusedElement = null;
+
+  const focusableLightboxSelector = [
+    "button:not([disabled])",
+    "a[href]",
+    "input:not([disabled])",
+    "select:not([disabled])",
+    "textarea:not([disabled])",
+    "[tabindex]:not([tabindex='-1'])"
+  ].join(",");
+
+  function focusElement(element) {
+    if (!element || typeof element.focus !== "function") {
+      return;
+    }
+
+    try {
+      element.focus({ preventScroll: true });
+    } catch (error) {
+      element.focus();
+    }
+  }
+
+  function getLightboxFocusableElements() {
+    return [...lightbox.querySelectorAll(focusableLightboxSelector)]
+      .filter((element) => element.offsetParent !== null);
+  }
 
   function showLightboxImage(index) {
     activeImageIndex = (index + lightboxImages.length) % lightboxImages.length;
@@ -122,16 +152,46 @@ if (lightboxImages.length) {
     lightboxImage.alt = image.alt || "";
   }
 
+  function openLightbox(index, trigger) {
+    lastFocusedElement = trigger || (document.activeElement instanceof HTMLElement ? document.activeElement : null);
+    showLightboxImage(index);
+    lightbox.classList.add("open");
+    lightbox.setAttribute("aria-hidden", "false");
+    focusElement(closeButton);
+  }
+
   function closeLightbox() {
     lightbox.classList.remove("open");
+    lightbox.setAttribute("aria-hidden", "true");
     lightboxImage.removeAttribute("src");
     lightboxImage.alt = "";
+
+    if (lastFocusedElement && document.contains(lastFocusedElement)) {
+      focusElement(lastFocusedElement);
+    }
+
+    lastFocusedElement = null;
   }
 
   lightboxImages.forEach((image, index) => {
+    const imageAlt = image.getAttribute("alt") || "image";
+    const hadKeyboardAccess = image.hasAttribute("tabindex");
+
+    image.setAttribute("role", "button");
+    image.setAttribute("aria-label", `Open image preview: ${imageAlt}`);
+
+    if (!hadKeyboardAccess) {
+      image.setAttribute("tabindex", "0");
+      image.addEventListener("keydown", (event) => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          openLightbox(index, image);
+        }
+      });
+    }
+
     image.addEventListener("click", () => {
-      showLightboxImage(index);
-      lightbox.classList.add("open");
+      openLightbox(index, image);
     });
   });
 
@@ -158,6 +218,27 @@ if (lightboxImages.length) {
 
     if (event.key === "Escape") {
       closeLightbox();
+    }
+
+    if (event.key === "Tab") {
+      const focusableElements = getLightboxFocusableElements();
+
+      if (!focusableElements.length) {
+        event.preventDefault();
+        focusElement(lightbox);
+        return;
+      }
+
+      const firstFocusable = focusableElements[0];
+      const lastFocusable = focusableElements[focusableElements.length - 1];
+
+      if (event.shiftKey && document.activeElement === firstFocusable) {
+        event.preventDefault();
+        focusElement(lastFocusable);
+      } else if (!event.shiftKey && document.activeElement === lastFocusable) {
+        event.preventDefault();
+        focusElement(firstFocusable);
+      }
     }
 
     if (event.key === "ArrowLeft") {
