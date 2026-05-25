@@ -5,9 +5,21 @@
     return;
   }
 
+  if (bookReader.dataset.bookReaderInitialized === "true") {
+    return;
+  }
+
+  bookReader.dataset.bookReaderInitialized = "true";
+
   const imagePage = (src, caption) => ({ src, caption });
   const pad2 = (n) => String(n).padStart(2, "0");
   const pad3 = (n) => String(n).padStart(3, "0");
+  const optimizedViewerBase = "images/optimized/illustrations/viewer";
+  const optimizedSrcFor = (src) => {
+    const fileName = String(src).replace(/\\/g, "/").split("/").pop();
+
+    return `${optimizedViewerBase}/${fileName.replace(/\.(png|jpe?g)$/i, ".webp")}`;
+  };
   const arabicBookKickers = {
     "Book 1": "الكتاب الأول",
     "Book 2": "الكتاب الثاني",
@@ -118,7 +130,10 @@
   let isTurning = false;
   let openFrame = 0;
   let resizeFrame = 0;
+  let resizeTimer = 0;
   let turnTimer = 0;
+  let lastSpreadSize = 0;
+  const prefetchedImages = new Set();
 
   const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (character) => ({
     "&": "&amp;",
@@ -174,30 +189,22 @@
   const currentSpreadSize = () => (isMobileView() ? 1 : 2);
   const openBookElement = bookReader.querySelector(".open-book");
   let fitFrame = 0;
+  const runWhenIdle = (callback) => {
+    if ("requestIdleCallback" in window) {
+      window.requestIdleCallback(callback, { timeout: 900 });
+      return;
+    }
+
+    window.setTimeout(callback, 120);
+  };
 
   const fitOpenBookToViewport = () => {
     if (!openBookElement || els.viewer.hidden) {
       return;
     }
 
-    if (isMobileView()) {
-      els.viewer.style.setProperty("--book-fit-scale", "1");
-      els.viewer.style.removeProperty("--book-fit-height");
-      return;
-    }
-
-    const header = document.querySelector("[data-header]");
-    const headerHeight = header ? header.getBoundingClientRect().height : 0;
-    const naturalWidth = openBookElement.offsetWidth || 1;
-    const naturalHeight = openBookElement.offsetHeight || 1;
-    const top = openBookElement.getBoundingClientRect().top;
-    const horizontalAllowance = Math.max(360, window.innerWidth - 36);
-    const verticalAllowance = Math.max(420, window.innerHeight - Math.max(top, headerHeight + 12) - 14);
-    const scale = Math.min(1, horizontalAllowance / naturalWidth, verticalAllowance / naturalHeight);
-    const roundedScale = Math.max(0.62, Math.floor(scale * 1000) / 1000);
-
-    els.viewer.style.setProperty("--book-fit-scale", String(roundedScale));
-    els.viewer.style.setProperty("--book-fit-height", `${Math.ceil(naturalHeight * roundedScale)}px`);
+    els.viewer.style.setProperty("--book-fit-scale", "1");
+    els.viewer.style.removeProperty("--book-fit-height");
   };
 
   const queueOpenBookFit = () => {
@@ -258,10 +265,11 @@
     }
 
     const caption = localizedCaption(page.caption);
+    const optimizedSrc = optimizedSrcFor(page.src);
 
     return `
       <figure class="book-illustration book-illustration-${side}">
-        <img src="${encodeURI(page.src)}" alt="${escapeHtml(caption)} illustration from The Caldera Throne." loading="eager" decoding="async">
+        <img src="${encodeURI(optimizedSrc)}" data-fallback-src="${encodeURI(page.src)}" alt="${escapeHtml(caption)} illustration from The Caldera Throne." loading="eager" decoding="async">
         <figcaption>${escapeHtml(caption)}</figcaption>
       </figure>
     `;
@@ -271,7 +279,7 @@
     els.selection.innerHTML = books.map((book, index) => `
       <button class="book-select-card" type="button" data-select-book="${index}" aria-label="${escapeHtml(isArabicView() ? `فتح ${titleLine(book)}` : `Open ${titleLine(book)}`)}">
         <span class="book-select-image">
-          <img src="${encodeURI(book.entryImage)}" alt="${escapeHtml(titleLine(book))} entry image" loading="eager" decoding="async">
+          <img src="${encodeURI(book.entryImage)}" alt="${escapeHtml(titleLine(book))} entry image" loading="${index === 0 ? "eager" : "lazy"}" decoding="async">
         </span>
         <span class="book-select-kicker">${escapeHtml(localizedBookKicker(book))}</span>
         <strong>${protectedTitleMarkup(book.title)}</strong>
@@ -317,11 +325,54 @@
     els.last.forEach((button) => { button.disabled = atEnd; });
     watchCurrentImagesForFit();
     queueOpenBookFit();
+    prefetchAdjacentPages();
   };
+
+  const prefetchImage = (page) => {
+    if (!page) {
+      return;
+    }
+
+    const src = optimizedSrcFor(page.src);
+
+    if (prefetchedImages.has(src)) {
+      return;
+    }
+
+    prefetchedImages.add(src);
+    const image = new Image();
+    image.decoding = "async";
+    image.loading = "lazy";
+    image.src = src;
+  };
+
+  function prefetchAdjacentPages() {
+    const book = books[bookIndex];
+
+    if (!book || els.viewer.hidden) {
+      return;
+    }
+
+    const spreadSize = currentSpreadSize();
+    const candidates = [
+      pageIndex - spreadSize,
+      pageIndex + spreadSize,
+      pageIndex + spreadSize + 1,
+    ];
+
+    runWhenIdle(() => {
+      candidates.forEach((candidateIndex) => {
+        if (candidateIndex >= 0 && candidateIndex < book.pages.length) {
+          prefetchImage(book.pages[candidateIndex]);
+        }
+      });
+    });
+  }
 
   const showSelection = () => {
     window.cancelAnimationFrame(openFrame);
     window.cancelAnimationFrame(resizeFrame);
+    window.clearTimeout(resizeTimer);
     window.clearTimeout(turnTimer);
     isTurning = false;
     els.viewer.hidden = true;
@@ -349,6 +400,7 @@
     isTurning = false;
     bookIndex = nextBookIndex;
     pageIndex = 0;
+    lastSpreadSize = currentSpreadSize();
     els.selection.hidden = true;
     els.viewer.hidden = false;
 
@@ -422,6 +474,24 @@
     }
   });
 
+  bookReader.addEventListener("error", (event) => {
+    const image = event.target;
+
+    if (!(image instanceof HTMLImageElement)) {
+      return;
+    }
+
+    const fallbackSrc = image.dataset.fallbackSrc;
+
+    if (!fallbackSrc || image.dataset.fallbackActive === "true") {
+      image.closest(".book-illustration")?.classList.add("book-illustration-missing");
+      return;
+    }
+
+    image.dataset.fallbackActive = "true";
+    image.src = fallbackSrc;
+  }, true);
+
   els.first.forEach((button) => button.addEventListener("click", firstView));
   els.prev.forEach((button) => button.addEventListener("click", previousView));
   els.next.forEach((button) => button.addEventListener("click", nextView));
@@ -441,17 +511,36 @@
   window.addEventListener("resize", () => {
     if (!els.viewer.hidden) {
       window.cancelAnimationFrame(resizeFrame);
-      resizeFrame = window.requestAnimationFrame(() => {
-        renderCurrent();
-        queueOpenBookFit();
-      });
+      window.clearTimeout(resizeTimer);
+      resizeTimer = window.setTimeout(() => {
+        resizeFrame = window.requestAnimationFrame(() => {
+          const nextSpreadSize = currentSpreadSize();
+
+          if (nextSpreadSize !== lastSpreadSize) {
+            lastSpreadSize = nextSpreadSize;
+            renderCurrent();
+          }
+
+          queueOpenBookFit();
+        });
+      }, 140);
     }
   });
 
   window.calderaBookIllustrations = {
     books,
     openBook,
-    showSelection
+    showSelection,
+    getState() {
+      return {
+        bookIndex,
+        pageIndex,
+        spreadSize: currentSpreadSize(),
+        viewerHidden: els.viewer.hidden,
+        selectionHidden: els.selection.hidden,
+        totalPages: books[bookIndex]?.pages.length || 0
+      };
+    }
   };
 
   renderSelection();

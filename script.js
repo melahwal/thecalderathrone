@@ -104,7 +104,7 @@ if (lightboxImages.length) {
   lightbox.innerHTML = `
     <button class="lightbox-close" type="button" aria-label="Close image">&times;</button>
     <button class="lightbox-nav lightbox-prev" type="button" aria-label="Previous image">&#10094;</button>
-    <img alt="">
+    <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="">
     <button class="lightbox-nav lightbox-next" type="button" aria-label="Next image">&#10095;</button>
   `;
 
@@ -622,6 +622,7 @@ const visitorCounter = (() => {
 (() => {
   const publicSiteOrigin = "https://thecalderathrone.com";
   const translateEntryUrl = "https://translate.google.com/translate";
+  const rtlLanguageCodes = new Set(["ar", "fa", "ur", "he", "ps"]);
   const languageChoices = [
     { code: "en", label: "English" },
     { code: "ar", label: "\u0627\u0644\u0639\u0631\u0628\u064a\u0629" },
@@ -801,6 +802,8 @@ const visitorCounter = (() => {
   };
 
   let repairQueued = false;
+  let repairRunning = false;
+  let translationRepairObserver = null;
   let languageSwitcherEventsInstalled = false;
 
   function getFloatingLanguageSwitcher() {
@@ -956,7 +959,7 @@ const visitorCounter = (() => {
   }
 
   function isRtlLanguageCode(languageCode) {
-    return ["ar", "fa", "he", "ur"].includes(normalizeLanguageCode(languageCode));
+    return rtlLanguageCodes.has(normalizeLanguageCode(languageCode));
   }
 
   function getUrl(urlValue) {
@@ -1061,12 +1064,27 @@ const visitorCounter = (() => {
     return `${publicSiteOrigin}${normalizePublicPath(sourceUrl.pathname)}`;
   }
 
+  function getSearchLanguage(currentUrl) {
+    if (!currentUrl) {
+      return "";
+    }
+
+    return (
+      currentUrl.searchParams.get("_x_tr_tl") ||
+      currentUrl.searchParams.get("tl") ||
+      currentUrl.searchParams.get("lang") ||
+      currentUrl.searchParams.get("hl") ||
+      ""
+    );
+  }
+
   function getCurrentLanguage() {
     const currentUrl = getUrl(window.location.href);
     const explicitLanguage =
-      currentUrl?.searchParams.get("_x_tr_tl") ||
-      currentUrl?.searchParams.get("tl") ||
-      document.documentElement.lang;
+      getSearchLanguage(currentUrl) ||
+      document.documentElement.getAttribute("lang") ||
+      document.body.getAttribute("lang") ||
+      "en";
 
     return normalizeLanguageCode(explicitLanguage);
   }
@@ -1078,7 +1096,9 @@ const visitorCounter = (() => {
       currentUrl &&
         (isTranslateProxyUrl(currentUrl) ||
           currentUrl.searchParams.has("_x_tr_tl") ||
-          currentUrl.searchParams.has("tl"))
+          currentUrl.searchParams.has("tl") ||
+          currentUrl.searchParams.has("lang") ||
+          currentUrl.searchParams.has("hl"))
     );
   }
 
@@ -1637,11 +1657,14 @@ const visitorCounter = (() => {
     const isRtlLanguage = isRtlLanguageCode(normalizedLanguageCode);
     const translated = isTranslatedPage() || normalizedLanguageCode !== "en";
     const currentUrl = getUrl(window.location.href);
+    const languageClassName = `lang-${normalizedLanguageCode.toLowerCase()}`;
 
     document.documentElement.classList.toggle("translated-ltr", translated && !isRtlLanguage);
     document.documentElement.classList.toggle("translated-rtl", translated && isRtlLanguage);
     document.documentElement.classList.toggle("is-arabic-translation", isArabic);
     document.documentElement.classList.toggle("is-google-translated", translated);
+    document.documentElement.classList.toggle("is-rtl", isRtlLanguage);
+    document.documentElement.classList.toggle("is-ltr", !isRtlLanguage);
     document.body.classList.toggle("translated-ltr", translated && !isRtlLanguage);
     document.body.classList.toggle("translated-rtl", translated && isRtlLanguage);
     document.body.classList.toggle("google-translated", translated);
@@ -1650,15 +1673,18 @@ const visitorCounter = (() => {
     document.body.classList.toggle("rtl-lang", isRtlLanguage);
     document.body.classList.toggle("lang-ar", isArabic);
     document.body.classList.toggle("is-arabic-translation", isArabic);
+    document.body.classList.toggle("is-rtl", isRtlLanguage);
+    document.body.classList.toggle("is-ltr", !isRtlLanguage);
     document.body.classList.toggle("google-proxy-page", Boolean(currentUrl && isTranslateProxyUrl(currentUrl)));
     document.documentElement.classList.remove(...Array.from(document.documentElement.classList).filter((className) => className.startsWith("lang-")));
     document.body.classList.remove(...Array.from(document.body.classList).filter((className) => className.startsWith("lang-")));
-    document.documentElement.classList.add(`lang-${normalizedLanguageCode.toLowerCase()}`);
-    document.body.classList.add(`lang-${normalizedLanguageCode.toLowerCase()}`);
+    document.documentElement.classList.add(languageClassName);
+    document.body.classList.add(languageClassName);
 
     if (isRtlLanguage) {
       document.documentElement.setAttribute("lang", normalizedLanguageCode);
       document.documentElement.setAttribute("dir", "rtl");
+      document.body.setAttribute("lang", normalizedLanguageCode);
       document.body.setAttribute("dir", "rtl");
       document.querySelectorAll("main, .hero, .home-hero, .home-frame-stack, .home-gold-frame").forEach((element) => {
         element.style.removeProperty("direction");
@@ -1666,6 +1692,7 @@ const visitorCounter = (() => {
     } else {
       document.documentElement.setAttribute("lang", normalizedLanguageCode === "en" ? "en" : normalizedLanguageCode);
       document.documentElement.setAttribute("dir", "ltr");
+      document.body.setAttribute("lang", normalizedLanguageCode === "en" ? "en" : normalizedLanguageCode);
       document.body.setAttribute("dir", "ltr");
       document.querySelectorAll("main, .hero, .home-hero, .home-frame-stack, .home-gold-frame").forEach((element) => {
         element.style.removeProperty("direction");
@@ -1755,24 +1782,76 @@ const visitorCounter = (() => {
   }
 
   function applyTranslationRepairs() {
+    if (repairRunning) {
+      return;
+    }
+
+    repairRunning = true;
+    if (translationRepairObserver) {
+      translationRepairObserver.disconnect();
+    }
+
     const languageCode = getCurrentLanguage();
     const isArabic = applyDocumentLanguageMode(languageCode);
 
-    protectHeaderTranslation();
-    protectVisibleAuthorNames();
-    protectCharacterNameHeadings();
-    protectVisibleTerms();
-    repairProtectedElements(isArabic);
-    repairLooseText(isArabic);
-    ensureProtectedAuthorNameSpacing();
-    applyArabicNavLabels(isArabic);
-    updateExistingLanguageLinks();
-    createFloatingLanguageSwitcher();
-    applyArabicLocalizations(isArabic);
-    syncHeaderMetrics();
+    try {
+      protectHeaderTranslation();
+      protectVisibleAuthorNames();
+      protectCharacterNameHeadings();
+      protectVisibleTerms();
+      repairProtectedElements(isArabic);
+      repairLooseText(isArabic);
+      ensureProtectedAuthorNameSpacing();
+      applyArabicNavLabels(isArabic);
+      updateExistingLanguageLinks();
+      createFloatingLanguageSwitcher();
+      applyArabicLocalizations(isArabic);
+      syncHeaderMetrics();
+    } finally {
+      repairRunning = false;
+      observeTranslationRepairMutations();
+    }
   }
 
-  function queueTranslationRepairs() {
+  function isIgnoredTranslationRepairNode(node) {
+    if (!node) {
+      return true;
+    }
+
+    const element = node instanceof Element ? node : node.parentElement;
+
+    return Boolean(
+      element?.closest?.(
+        "[data-book-reader], [data-book-viewer], [data-book-selection], [data-book-status], #persistent-language-switcher, script, style, noscript"
+      )
+    );
+  }
+
+  function shouldRunTranslationRepairs(mutations = []) {
+    if (!mutations.length) {
+      return true;
+    }
+
+    return mutations.some((mutation) => {
+      if (mutation.target === document.body || mutation.target === document.documentElement) {
+        return true;
+      }
+
+      if (isIgnoredTranslationRepairNode(mutation.target)) {
+        return false;
+      }
+
+      const changedNodes = [...mutation.addedNodes, ...mutation.removedNodes];
+
+      return !changedNodes.length || changedNodes.some((node) => !isIgnoredTranslationRepairNode(node));
+    });
+  }
+
+  function queueTranslationRepairs(mutations = []) {
+    if (!shouldRunTranslationRepairs(mutations)) {
+      return;
+    }
+
     if (repairQueued) {
       return;
     }
@@ -1781,17 +1860,28 @@ const visitorCounter = (() => {
     window.setTimeout(() => {
       repairQueued = false;
       applyTranslationRepairs();
-    }, 80);
+    }, 140);
   }
 
-  function installTranslationRepairObserver() {
-    const observer = new MutationObserver(queueTranslationRepairs);
+  function observeTranslationRepairMutations() {
+    if (!translationRepairObserver || !document.body || repairRunning) {
+      return;
+    }
 
-    observer.observe(document.body, {
+    translationRepairObserver.observe(document.body, {
       childList: true,
       subtree: true,
       characterData: true,
     });
+  }
+
+  function installTranslationRepairObserver() {
+    if (!("MutationObserver" in window) || translationRepairObserver) {
+      return;
+    }
+
+    translationRepairObserver = new MutationObserver(queueTranslationRepairs);
+    observeTranslationRepairMutations();
   }
 
   if (document.body) {

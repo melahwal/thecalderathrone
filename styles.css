@@ -6930,6 +6930,273 @@ main[tabindex="-1"]:focus {
   outline: none;
 }
 
+/* Translation and RTL/LTR stability layer: keeps Google-translated pages readable without moving the shell. */
+html.is-rtl,
+body.is-rtl {
+  direction: rtl !important;
+}
+
+html.is-ltr,
+body.is-ltr {
+  direction: ltr !important;
+}
+
+body.is-ltr:not(.is-rtl),
+body.is-ltr:not(.is-rtl) main,
+body.is-ltr:not(.is-rtl) section,
+body.is-ltr:not(.is-rtl) article,
+body.is-ltr:not(.is-rtl) .hero,
+body.is-ltr:not(.is-rtl) .home-hero,
+body.is-ltr:not(.is-rtl) .home-frame-stack,
+body.is-ltr:not(.is-rtl) .home-gold-frame,
+body.is-ltr:not(.is-rtl) .book-grid,
+body.is-ltr:not(.is-rtl) .book-panel,
+body.is-ltr:not(.is-rtl) .book-copy,
+body.is-ltr:not(.is-rtl) .character-grid,
+body.is-ltr:not(.is-rtl) .character-card,
+body.is-ltr:not(.is-rtl) .adaptation-pitch,
+body.is-ltr:not(.is-rtl) .rights-positioning,
+body.is-ltr:not(.is-rtl) .contact-form,
+body.is-ltr:not(.is-rtl) .author-final-bio,
+body.is-ltr:not(.is-rtl) .book-illustrations-shell {
+  direction: ltr !important;
+}
+
+body.is-ltr:not(.is-rtl) main :where(
+  p:not(.eyebrow):not(.series-label):not(.word-count):not(.book-current-title):not(.spread-counter),
+  li,
+  label,
+  .section-intro,
+  .shared-page-header > h2,
+  .characters-subtitle,
+  .page-disclaimer,
+  .home-copy-frame p,
+  .hero-hook,
+  .book-copy p:not(.series-label):not(.word-count),
+  .character-card p,
+  .pitch-card p,
+  .saga-overview p,
+  .season-structure-box p,
+  .rights-positioning p,
+  .author-final-bio p,
+  .author-miniatures-copy
+) {
+  direction: ltr !important;
+  text-align: justify !important;
+  text-align-last: left !important;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+body.is-ltr:not(.is-rtl) main :where(.page-title, h1, h2, h3, h4):not(.open-book-title) {
+  direction: ltr !important;
+  text-align: left !important;
+  text-align-last: left !important;
+}
+
+body.is-ltr:not(.is-rtl).home-page main .home-hero :where(h1, .eyebrow, .hero-subtitle, .tagline, .hero-actions),
+body.is-ltr:not(.is-rtl) main :where(.button, .text-button, .book-control, .book-progress, .open-book-title, .book-select-card, .book-illustration figcaption) {
+  text-align: center !important;
+  text-align-last: center !important;
+}
+
+body.is-rtl main,
+body.is-rtl section,
+body.is-rtl article,
+body.is-rtl .hero,
+body.is-rtl .home-hero,
+body.is-rtl .home-frame-stack,
+body.is-rtl .home-gold-frame,
+body.is-rtl .book-grid,
+body.is-rtl .book-panel,
+body.is-rtl .book-copy,
+body.is-rtl .character-grid,
+body.is-rtl .character-card,
+body.is-rtl .adaptation-pitch,
+body.is-rtl .rights-positioning,
+body.is-rtl .contact-form,
+body.is-rtl .author-final-bio,
+body.is-rtl .book-illustrations-shell {
+  direction: rtl !important;
+}
+
+body.is-rtl main :where(
+  p:not(.eyebrow):not(.series-label):not(.word-count):not(.book-current-title):not(.spread-counter),
+  li,
+  label,
+  .section-intro,
+  .shared-page-header > h2,
+  .characters-subtitle,
+  .page-disclaimer,
+  .home-copy-frame p,
+  .hero-hook,
+  .book-copy p:not(.series-label):not(.word-count),
+  .character-card p,
+  .pitch-card p,
+  .saga-overview p,
+  .season-structure-box p,
+  .rights-positioning p,
+  .author-final-bio p,
+  .author-miniatures-copy
+) {
+  direction: rtl !important;
+  text-align: justify !important;
+  text-align-last: right !important;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+body.is-rtl main :where(.page-title, h1, h2, h3, h4):not(.open-book-title) {
+  direction: rtl !important;
+  text-align: right !important;
+  text-align-last: right !important;
+}
+
+body.is-rtl.home-page main .home-hero :where(h1, .eyebrow, .hero-subtitle, .tagline, .hero-actions),
+body.is-rtl main :where(.button, .text-button, .book-control, .book-progress, .open-book-title, .book-select-card, .book-illustration figcaption) {
+  text-align: center !important;
+  text-align-last: center !important;
+}
+
+body.is-rtl :where(.site-header, .site-header *, #persistent-language-switcher, #persistent-language-switcher *),
+body.is-ltr :where(.site-header, .site-header *, #persistent-language-switcher, #persistent-language-switcher *) {
+  direction: ltr !important;
+}
+
+body.is-rtl .site-header,
+body.is-ltr .site-header {
+  justify-content: space-between;
+  align-items: center;
+}
+
+body.is-rtl .brand,
+body.is-ltr .brand {
+  text-align: left !important;
+  text-align-last: auto !important;
+}
+
+body.is-rtl .site-nav,
+body.is-ltr .site-nav {
+  justify-content: flex-end;
+  min-width: 0;
+  max-width: 100%;
+}
+
+body.is-rtl .site-nav a,
+body.is-ltr .site-nav a {
+  direction: ltr !important;
+  text-align: center !important;
+  text-align-last: center !important;
+  overflow-wrap: normal;
+}
+
+body.is-rtl #persistent-language-switcher,
+body.is-rtl .translate-floating-control,
+body.is-ltr #persistent-language-switcher,
+body.is-ltr .translate-floating-control {
+  right: 24px !important;
+  left: auto !important;
+}
+
+body.is-rtl .translate-floating-menu,
+body.is-ltr .translate-floating-menu {
+  right: 0 !important;
+  left: auto !important;
+}
+
+body.is-rtl :where([data-protected-name], [data-author-name], .protected-inline-term, .notranslate[lang="en"]),
+body.is-ltr :where([data-protected-name], [data-author-name], .protected-inline-term, .notranslate[lang="en"]) {
+  unicode-bidi: isolate;
+}
+
+body.is-rtl.illustrations-page :where(.book-selection-grid, .book-viewer, .open-book, .open-book-stage, .book-pages, .book-reader-controls),
+body.is-ltr.illustrations-page :where(.book-selection-grid, .book-viewer, .open-book, .open-book-stage, .book-pages, .book-reader-controls) {
+  direction: ltr !important;
+}
+
+body.is-rtl.illustrations-page :where(.page-disclaimer, .book-select-card strong, .book-illustration figcaption) {
+  direction: rtl !important;
+}
+
+body.is-rtl.illustrations-page .book-control-return,
+body.is-ltr.illustrations-page .book-control-return {
+  right: 0 !important;
+  left: auto !important;
+}
+
+body.is-rtl.illustrations-page .book-edge-left,
+body.is-ltr.illustrations-page .book-edge-left {
+  left: clamp(-22px, -1.6vw, -14px) !important;
+  right: auto !important;
+}
+
+body.is-rtl.illustrations-page .book-edge-right,
+body.is-ltr.illustrations-page .book-edge-right {
+  right: clamp(-22px, -1.6vw, -14px) !important;
+  left: auto !important;
+}
+
+body.is-google-translated main :where(.shared-page-header, .book-illustrations-shell, .book-selection-grid, .book-viewer, .character-grid, .contact-form) {
+  max-width: min(100%, var(--translated-shell-width)) !important;
+  margin-inline: auto !important;
+}
+
+/* Illustration viewer stability: avoid nested 100%-height grid/image layout cycles. */
+body.illustrations-page .book-pages {
+  contain: layout paint;
+}
+
+body.illustrations-page .book-illustration {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+}
+
+body.illustrations-page .book-illustration img {
+  flex: 1 1 auto !important;
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  max-width: 100% !important;
+  max-height: calc(100% - 28px) !important;
+  min-height: 0 !important;
+  object-fit: contain !important;
+}
+
+body.illustrations-page .book-illustration figcaption {
+  flex: 0 0 auto !important;
+  width: 100% !important;
+  min-height: 20px !important;
+}
+
+@media (max-width: 760px) {
+  body.is-rtl #persistent-language-switcher,
+  body.is-rtl .translate-floating-control,
+  body.is-ltr #persistent-language-switcher,
+  body.is-ltr .translate-floating-control {
+    right: 14px !important;
+    left: auto !important;
+  }
+
+  body.is-rtl .site-nav,
+  body.is-ltr .site-nav {
+    justify-content: center;
+  }
+
+  body.is-rtl.illustrations-page .book-edge-left,
+  body.is-ltr.illustrations-page .book-edge-left {
+    left: 7px !important;
+  }
+
+  body.is-rtl.illustrations-page .book-edge-right,
+  body.is-ltr.illustrations-page .book-edge-right {
+    right: 7px !important;
+  }
+}
+
 :where(a, button, input, select, textarea, [tabindex]:not([tabindex="-1"])):focus-visible {
   outline: 2px solid rgba(255, 245, 190, 0.96);
   outline-offset: 3px;

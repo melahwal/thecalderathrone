@@ -1,0 +1,1122 @@
+{
+  "screenshotDir": "C:\\Users\\DELL\\Documents\\GitHub\\thecalderathrone\\translation-illustrations-fix-screenshots",
+  "languageTests": [
+    {
+      "state": {
+        "label": "rights ar",
+        "href": "http://127.0.0.1:8000/rights.html?_x_tr_tl=ar",
+        "lang": "ar",
+        "dir": "rtl",
+        "bodyLang": "ar",
+        "bodyDir": "rtl",
+        "bodyClass": "rights-page translated-rtl google-translated is-google-translated translated-ar rtl-lang is-arabic-translation is-rtl lang-ar",
+        "htmlClass": "translated-rtl is-arabic-translation is-google-translated is-rtl lang-ar",
+        "bodyDirection": "rtl",
+        "sampleDirection": "rtl",
+        "sampleAlign": "right",
+        "sampleTextAlignLast": "right",
+        "headerPresent": true,
+        "navPresent": true,
+        "switcherVisible": true,
+        "headerInsideViewport": true,
+        "navInsideViewport": true,
+        "switcherInsideViewport": true,
+        "horizontalOverflow": false,
+        "scrollWidth": 1425,
+        "clientWidth": 1425,
+        "brokenImages": [],
+        "imageCount": 0
+      },
+      "events": {
+        "exceptions": [],
+        "logEntries": [],
+        "networkFailures": [],
+        "badResponses": []
+      }
+    },
+    {
+      "state": {
+        "label": "rights fr",
+        "href": "http://127.0.0.1:8000/rights.html?_x_tr_tl=fr",
+        "lang": "fr",
+        "dir": "ltr",
+        "bodyLang": "fr",
+        "bodyDir": "ltr",
+        "bodyClass": "rights-page translated-ltr google-translated is-google-translated is-ltr lang-fr",
+        "htmlClass": "translated-ltr is-google-translated is-ltr lang-fr",
+        "bodyDirection": "ltr",
+        "sampleDirection": "ltr",
+        "sampleAlign": "justify",
+        "sampleTextAlignLast": "left",
+        "headerPresent": true,
+        "navPresent": true,
+        "switcherVisible": true,
+        "headerInsideViewport": true,
+        "navInsideViewport": true,
+        "switcherInsideViewport": true,
+        "horizontalOverflow": false,
+        "scrollWidth": 1425,
+        "clientWidth": 1425,
+        "brokenImages": [],
+        "imageCount": 0
+      },
+      "events": {
+        "exceptions": [],
+        "logEntries": [],
+        "networkFailures": [],
+        "badResponses": []
+      }
+    },
+    {
+      "state": {
+        "label": "rights hi",
+        "href": "http://127.0.0.1:8000/rights.html?_x_tr_tl=hi",
+        "lang": "hi",
+        "dir": "ltr",
+        "bodyLang": "hi",
+        "bodyDir": "ltr",
+        "bodyClass": "rights-page translated-ltr google-translated is-google-translated is-ltr lang-hi",
+        "htmlClass": "translated-ltr is-google-translated is-ltr lang-hi",
+        "bodyDirection": "ltr",
+        "sampleDirection": "ltr",
+        "sampleAlign": "justify",
+        "sampleTextAlignLast": "left",
+        "headerPresent": true,
+        "navPresent": true,
+        "switcherVisible": true,
+        "headerInsideViewport": true,
+        "navInsideViewport": true,
+        "switcherInsideViewport": true,
+        "horizontalOverflow": false,
+        "scrollWidth": 1425,
+        "clientWidth": 1425,
+        "brokenImages": [],
+        "imageCount": 0
+      },
+      "events": {
+        "exceptions": [],
+        "logEntries": [],
+        "networkFailures": [],
+        "badResponses": []
+      }
+    },
+    {
+      "state": {
+        "label": "rights zh",
+        "href": "http://127.0.0.1:8000/rights.html?_x_tr_tl=zh-CN",
+        "lang": "zh-cn",
+        "dir": "ltr",
+        "bodyLang": "zh-cn",
+        "bodyDir": "ltr",
+        "bodyClass": "rights-page translated-ltr google-translated is-google-translated is-ltr lang-zh-cn",
+        "htmlClass": "translated-ltr is-google-translated is-ltr lang-zh-cn",
+        "bodyDirection": "ltr",
+        "sampleDirection": "ltr",
+        "sampleAlign": "justify",
+        "sampleTextAlignLast": "left",
+        "headerPresent": true,
+        "navPresent": true,
+        "switcherVisible": true,
+        "headerInsideViewport": true,
+        "navInsideViewport": true,
+        "switcherInsideViewport": true,
+        "horizontalOverflow": false,
+        "scrollWidth": 1425,
+        "clientWidth": 1425,
+        "brokenImages": [],
+        "imageCount": 0
+      },
+      "events": {
+        "exceptions": [],
+        "logEntries": [],
+        "networkFailures": [],
+        "badResponses": []
+      }
+    },
+    {
+      "state": {
+        "label": "characters ar",
+        "href": "http://127.0.0.1:8000/characters.html?_x_tr_tl=ar",
+        "lang": "ar",
+        "dir": "rtl",
+        "bodyLang": "ar",
+        "bodyDir": "rtl",
+        "bodyClass": "characters-page translated-rtl google-translated is-google-translated translated-ar rtl-lang is-arabic-translation is-rtl lang-ar",
+        "htmlClass": "translated-rtl is-arabic-translation is-google-translated is-rtl lang-ar",
+        "bodyDirection": "rtl",
+        "sampleDirection": "rtl",
+        "sampleAlign": "center",
+        "sampleTextAlignLast": "center",
+        "headerPresent": true,
+        "navPresent": true,
+        "switcherVisible": true,
+        "headerInsideViewport": true,
+        "navInsideViewport": true,
+        "switcherInsideViewport": true,
+        "horizontalOverflow": false,
+        "scrollWidth": 1425,
+        "clientWidth": 1425,
+        "brokenImages": [],
+        "imageCount": 41
+      },
+      "events": {
+        "exceptions": [],
+        "logEntries": [],
+        "networkFailures": [],
+        "badResponses": []
+      }
+    },
+    {
+      "state": {
+        "label": "characters fr",
+        "href": "http://127.0.0.1:8000/characters.html?_x_tr_tl=fr",
+        "lang": "fr",
+        "dir": "ltr",
+        "bodyLang": "fr",
+        "bodyDir": "ltr",
+        "bodyClass": "characters-page translated-ltr google-translated is-google-translated is-ltr lang-fr",
+        "htmlClass": "translated-ltr is-google-translated is-ltr lang-fr",
+        "bodyDirection": "ltr",
+        "sampleDirection": "ltr",
+        "sampleAlign": "justify",
+        "sampleTextAlignLast": "left",
+        "headerPresent": true,
+        "navPresent": true,
+        "switcherVisible": true,
+        "headerInsideViewport": true,
+        "navInsideViewport": true,
+        "switcherInsideViewport": true,
+        "horizontalOverflow": false,
+        "scrollWidth": 1425,
+        "clientWidth": 1425,
+        "brokenImages": [],
+        "imageCount": 41
+      },
+      "events": {
+        "exceptions": [],
+        "logEntries": [],
+        "networkFailures": [],
+        "badResponses": []
+      }
+    },
+    {
+      "state": {
+        "label": "characters hi",
+        "href": "http://127.0.0.1:8000/characters.html?_x_tr_tl=hi",
+        "lang": "hi",
+        "dir": "ltr",
+        "bodyLang": "hi",
+        "bodyDir": "ltr",
+        "bodyClass": "characters-page translated-ltr google-translated is-google-translated is-ltr lang-hi",
+        "htmlClass": "translated-ltr is-google-translated is-ltr lang-hi",
+        "bodyDirection": "ltr",
+        "sampleDirection": "ltr",
+        "sampleAlign": "justify",
+        "sampleTextAlignLast": "left",
+        "headerPresent": true,
+        "navPresent": true,
+        "switcherVisible": true,
+        "headerInsideViewport": true,
+        "navInsideViewport": true,
+        "switcherInsideViewport": true,
+        "horizontalOverflow": false,
+        "scrollWidth": 1425,
+        "clientWidth": 1425,
+        "brokenImages": [],
+        "imageCount": 41
+      },
+      "events": {
+        "exceptions": [],
+        "logEntries": [],
+        "networkFailures": [],
+        "badResponses": []
+      }
+    },
+    {
+      "state": {
+        "label": "characters zh",
+        "href": "http://127.0.0.1:8000/characters.html?_x_tr_tl=zh-CN",
+        "lang": "zh-cn",
+        "dir": "ltr",
+        "bodyLang": "zh-cn",
+        "bodyDir": "ltr",
+        "bodyClass": "characters-page translated-ltr google-translated is-google-translated is-ltr lang-zh-cn",
+        "htmlClass": "translated-ltr is-google-translated is-ltr lang-zh-cn",
+        "bodyDirection": "ltr",
+        "sampleDirection": "ltr",
+        "sampleAlign": "justify",
+        "sampleTextAlignLast": "left",
+        "headerPresent": true,
+        "navPresent": true,
+        "switcherVisible": true,
+        "headerInsideViewport": true,
+        "navInsideViewport": true,
+        "switcherInsideViewport": true,
+        "horizontalOverflow": false,
+        "scrollWidth": 1425,
+        "clientWidth": 1425,
+        "brokenImages": [],
+        "imageCount": 41
+      },
+      "events": {
+        "exceptions": [],
+        "logEntries": [],
+        "networkFailures": [],
+        "badResponses": []
+      }
+    },
+    {
+      "state": {
+        "label": "illustrations ar",
+        "href": "http://127.0.0.1:8000/illustrations.html?_x_tr_tl=ar",
+        "lang": "ar",
+        "dir": "rtl",
+        "bodyLang": "ar",
+        "bodyDir": "rtl",
+        "bodyClass": "illustrations-page translated-rtl google-translated is-google-translated translated-ar rtl-lang is-arabic-translation is-rtl lang-ar",
+        "htmlClass": "translated-rtl is-arabic-translation is-google-translated is-rtl lang-ar",
+        "bodyDirection": "rtl",
+        "sampleDirection": "rtl",
+        "sampleAlign": "center",
+        "sampleTextAlignLast": "right",
+        "headerPresent": true,
+        "navPresent": true,
+        "switcherVisible": true,
+        "headerInsideViewport": true,
+        "navInsideViewport": true,
+        "switcherInsideViewport": true,
+        "horizontalOverflow": false,
+        "scrollWidth": 1425,
+        "clientWidth": 1425,
+        "brokenImages": [],
+        "imageCount": 4
+      },
+      "events": {
+        "exceptions": [],
+        "logEntries": [],
+        "networkFailures": [],
+        "badResponses": []
+      }
+    },
+    {
+      "state": {
+        "label": "illustrations fr",
+        "href": "http://127.0.0.1:8000/illustrations.html?_x_tr_tl=fr",
+        "lang": "fr",
+        "dir": "ltr",
+        "bodyLang": "fr",
+        "bodyDir": "ltr",
+        "bodyClass": "illustrations-page translated-ltr google-translated is-google-translated is-ltr lang-fr",
+        "htmlClass": "translated-ltr is-google-translated is-ltr lang-fr",
+        "bodyDirection": "ltr",
+        "sampleDirection": "ltr",
+        "sampleAlign": "justify",
+        "sampleTextAlignLast": "left",
+        "headerPresent": true,
+        "navPresent": true,
+        "switcherVisible": true,
+        "headerInsideViewport": true,
+        "navInsideViewport": true,
+        "switcherInsideViewport": true,
+        "horizontalOverflow": false,
+        "scrollWidth": 1425,
+        "clientWidth": 1425,
+        "brokenImages": [],
+        "imageCount": 4
+      },
+      "events": {
+        "exceptions": [],
+        "logEntries": [],
+        "networkFailures": [],
+        "badResponses": []
+      }
+    },
+    {
+      "state": {
+        "label": "illustrations en",
+        "href": "http://127.0.0.1:8000/illustrations.html",
+        "lang": "en",
+        "dir": "ltr",
+        "bodyLang": "en",
+        "bodyDir": "ltr",
+        "bodyClass": "illustrations-page is-ltr lang-en",
+        "htmlClass": "is-ltr lang-en",
+        "bodyDirection": "ltr",
+        "sampleDirection": "ltr",
+        "sampleAlign": "justify",
+        "sampleTextAlignLast": "left",
+        "headerPresent": true,
+        "navPresent": true,
+        "switcherVisible": true,
+        "headerInsideViewport": true,
+        "navInsideViewport": true,
+        "switcherInsideViewport": true,
+        "horizontalOverflow": false,
+        "scrollWidth": 1425,
+        "clientWidth": 1425,
+        "brokenImages": [],
+        "imageCount": 4
+      },
+      "events": {
+        "exceptions": [],
+        "logEntries": [],
+        "networkFailures": [],
+        "badResponses": []
+      }
+    }
+  ],
+  "bookTests": [
+    {
+      "index": 0,
+      "mode": "en",
+      "openResult": {
+        "clicked": true
+      },
+      "afterOpen": {
+        "viewerHidden": false,
+        "selectionHidden": true,
+        "progress": "1–2 of 47",
+        "leftSrc": "http://127.0.0.1:8000/images/optimized/illustrations/viewer/book1-001-title-page.webp",
+        "rightSrc": "http://127.0.0.1:8000/images/optimized/illustrations/viewer/book1-002-opening-scene.webp",
+        "state": {
+          "bookIndex": 0,
+          "pageIndex": 0,
+          "spreadSize": 2,
+          "viewerHidden": false,
+          "selectionHidden": true,
+          "totalPages": 47
+        }
+      },
+      "afterNext": {
+        "progress": "3–4 of 47",
+        "state": {
+          "bookIndex": 0,
+          "pageIndex": 2,
+          "spreadSize": 2,
+          "viewerHidden": false,
+          "selectionHidden": true,
+          "totalPages": 47
+        }
+      },
+      "afterLast": {
+        "progress": "47 of 47",
+        "state": {
+          "bookIndex": 0,
+          "pageIndex": 46,
+          "spreadSize": 2,
+          "viewerHidden": false,
+          "selectionHidden": true,
+          "totalPages": 47
+        }
+      },
+      "afterPrev": {
+        "progress": "45–46 of 47",
+        "state": {
+          "bookIndex": 0,
+          "pageIndex": 44,
+          "spreadSize": 2,
+          "viewerHidden": false,
+          "selectionHidden": true,
+          "totalPages": 47
+        }
+      },
+      "afterFirst": {
+        "progress": "1–2 of 47",
+        "state": {
+          "bookIndex": 0,
+          "pageIndex": 0,
+          "spreadSize": 2,
+          "viewerHidden": false,
+          "selectionHidden": true,
+          "totalPages": 47
+        }
+      },
+      "afterReturn": {
+        "viewerHidden": true,
+        "selectionHidden": false,
+        "state": {
+          "bookIndex": 0,
+          "pageIndex": 0,
+          "spreadSize": 2,
+          "viewerHidden": true,
+          "selectionHidden": false,
+          "totalPages": 47
+        }
+      },
+      "events": {
+        "exceptions": [],
+        "logEntries": [],
+        "networkFailures": [],
+        "badResponses": []
+      }
+    },
+    {
+      "index": 1,
+      "mode": "en",
+      "openResult": {
+        "clicked": true
+      },
+      "afterOpen": {
+        "viewerHidden": false,
+        "selectionHidden": true,
+        "progress": "1–2 of 34",
+        "leftSrc": "http://127.0.0.1:8000/images/optimized/illustrations/viewer/b2_main_02.webp",
+        "rightSrc": "http://127.0.0.1:8000/images/optimized/illustrations/viewer/b2_01.webp",
+        "state": {
+          "bookIndex": 1,
+          "pageIndex": 0,
+          "spreadSize": 2,
+          "viewerHidden": false,
+          "selectionHidden": true,
+          "totalPages": 34
+        }
+      },
+      "afterNext": {
+        "progress": "3–4 of 34",
+        "state": {
+          "bookIndex": 1,
+          "pageIndex": 2,
+          "spreadSize": 2,
+          "viewerHidden": false,
+          "selectionHidden": true,
+          "totalPages": 34
+        }
+      },
+      "afterLast": {
+        "progress": "33–34 of 34",
+        "state": {
+          "bookIndex": 1,
+          "pageIndex": 32,
+          "spreadSize": 2,
+          "viewerHidden": false,
+          "selectionHidden": true,
+          "totalPages": 34
+        }
+      },
+      "afterPrev": {
+        "progress": "31–32 of 34",
+        "state": {
+          "bookIndex": 1,
+          "pageIndex": 30,
+          "spreadSize": 2,
+          "viewerHidden": false,
+          "selectionHidden": true,
+          "totalPages": 34
+        }
+      },
+      "afterFirst": {
+        "progress": "1–2 of 34",
+        "state": {
+          "bookIndex": 1,
+          "pageIndex": 0,
+          "spreadSize": 2,
+          "viewerHidden": false,
+          "selectionHidden": true,
+          "totalPages": 34
+        }
+      },
+      "afterReturn": {
+        "viewerHidden": true,
+        "selectionHidden": false,
+        "state": {
+          "bookIndex": 1,
+          "pageIndex": 0,
+          "spreadSize": 2,
+          "viewerHidden": true,
+          "selectionHidden": false,
+          "totalPages": 34
+        }
+      },
+      "events": {
+        "exceptions": [],
+        "logEntries": [],
+        "networkFailures": [],
+        "badResponses": []
+      }
+    },
+    {
+      "index": 2,
+      "mode": "en",
+      "openResult": {
+        "clicked": true
+      },
+      "afterOpen": {
+        "viewerHidden": false,
+        "selectionHidden": true,
+        "progress": "1–2 of 36",
+        "leftSrc": "http://127.0.0.1:8000/images/optimized/illustrations/viewer/b3_main.webp",
+        "rightSrc": "http://127.0.0.1:8000/images/optimized/illustrations/viewer/b3_01.webp",
+        "state": {
+          "bookIndex": 2,
+          "pageIndex": 0,
+          "spreadSize": 2,
+          "viewerHidden": false,
+          "selectionHidden": true,
+          "totalPages": 36
+        }
+      },
+      "afterNext": {
+        "progress": "3–4 of 36",
+        "state": {
+          "bookIndex": 2,
+          "pageIndex": 2,
+          "spreadSize": 2,
+          "viewerHidden": false,
+          "selectionHidden": true,
+          "totalPages": 36
+        }
+      },
+      "afterLast": {
+        "progress": "35–36 of 36",
+        "state": {
+          "bookIndex": 2,
+          "pageIndex": 34,
+          "spreadSize": 2,
+          "viewerHidden": false,
+          "selectionHidden": true,
+          "totalPages": 36
+        }
+      },
+      "afterPrev": {
+        "progress": "33–34 of 36",
+        "state": {
+          "bookIndex": 2,
+          "pageIndex": 32,
+          "spreadSize": 2,
+          "viewerHidden": false,
+          "selectionHidden": true,
+          "totalPages": 36
+        }
+      },
+      "afterFirst": {
+        "progress": "1–2 of 36",
+        "state": {
+          "bookIndex": 2,
+          "pageIndex": 0,
+          "spreadSize": 2,
+          "viewerHidden": false,
+          "selectionHidden": true,
+          "totalPages": 36
+        }
+      },
+      "afterReturn": {
+        "viewerHidden": true,
+        "selectionHidden": false,
+        "state": {
+          "bookIndex": 2,
+          "pageIndex": 0,
+          "spreadSize": 2,
+          "viewerHidden": true,
+          "selectionHidden": false,
+          "totalPages": 36
+        }
+      },
+      "events": {
+        "exceptions": [],
+        "logEntries": [],
+        "networkFailures": [],
+        "badResponses": []
+      }
+    },
+    {
+      "index": 3,
+      "mode": "en",
+      "openResult": {
+        "clicked": true
+      },
+      "afterOpen": {
+        "viewerHidden": false,
+        "selectionHidden": true,
+        "progress": "1–2 of 11",
+        "leftSrc": "http://127.0.0.1:8000/images/optimized/illustrations/viewer/b4_main_01.webp",
+        "rightSrc": "http://127.0.0.1:8000/images/optimized/illustrations/viewer/b4_01.webp",
+        "state": {
+          "bookIndex": 3,
+          "pageIndex": 0,
+          "spreadSize": 2,
+          "viewerHidden": false,
+          "selectionHidden": true,
+          "totalPages": 11
+        }
+      },
+      "afterNext": {
+        "progress": "3–4 of 11",
+        "state": {
+          "bookIndex": 3,
+          "pageIndex": 2,
+          "spreadSize": 2,
+          "viewerHidden": false,
+          "selectionHidden": true,
+          "totalPages": 11
+        }
+      },
+      "afterLast": {
+        "progress": "11 of 11",
+        "state": {
+          "bookIndex": 3,
+          "pageIndex": 10,
+          "spreadSize": 2,
+          "viewerHidden": false,
+          "selectionHidden": true,
+          "totalPages": 11
+        }
+      },
+      "afterPrev": {
+        "progress": "9–10 of 11",
+        "state": {
+          "bookIndex": 3,
+          "pageIndex": 8,
+          "spreadSize": 2,
+          "viewerHidden": false,
+          "selectionHidden": true,
+          "totalPages": 11
+        }
+      },
+      "afterFirst": {
+        "progress": "1–2 of 11",
+        "state": {
+          "bookIndex": 3,
+          "pageIndex": 0,
+          "spreadSize": 2,
+          "viewerHidden": false,
+          "selectionHidden": true,
+          "totalPages": 11
+        }
+      },
+      "afterReturn": {
+        "viewerHidden": true,
+        "selectionHidden": false,
+        "state": {
+          "bookIndex": 3,
+          "pageIndex": 0,
+          "spreadSize": 2,
+          "viewerHidden": true,
+          "selectionHidden": false,
+          "totalPages": 11
+        }
+      },
+      "events": {
+        "exceptions": [],
+        "logEntries": [],
+        "networkFailures": [],
+        "badResponses": []
+      }
+    },
+    {
+      "index": 0,
+      "mode": "ar",
+      "openResult": {
+        "clicked": true
+      },
+      "afterOpen": {
+        "viewerHidden": false,
+        "selectionHidden": true,
+        "progress": "1–2 من 47",
+        "leftSrc": "http://127.0.0.1:8000/images/optimized/illustrations/viewer/book1-001-title-page.webp",
+        "rightSrc": "http://127.0.0.1:8000/images/optimized/illustrations/viewer/book1-002-opening-scene.webp",
+        "state": {
+          "bookIndex": 0,
+          "pageIndex": 0,
+          "spreadSize": 2,
+          "viewerHidden": false,
+          "selectionHidden": true,
+          "totalPages": 47
+        }
+      },
+      "afterNext": {
+        "progress": "3–4 من 47",
+        "state": {
+          "bookIndex": 0,
+          "pageIndex": 2,
+          "spreadSize": 2,
+          "viewerHidden": false,
+          "selectionHidden": true,
+          "totalPages": 47
+        }
+      },
+      "afterLast": {
+        "progress": "47 من 47",
+        "state": {
+          "bookIndex": 0,
+          "pageIndex": 46,
+          "spreadSize": 2,
+          "viewerHidden": false,
+          "selectionHidden": true,
+          "totalPages": 47
+        }
+      },
+      "afterPrev": {
+        "progress": "45–46 من 47",
+        "state": {
+          "bookIndex": 0,
+          "pageIndex": 44,
+          "spreadSize": 2,
+          "viewerHidden": false,
+          "selectionHidden": true,
+          "totalPages": 47
+        }
+      },
+      "afterFirst": {
+        "progress": "1–2 من 47",
+        "state": {
+          "bookIndex": 0,
+          "pageIndex": 0,
+          "spreadSize": 2,
+          "viewerHidden": false,
+          "selectionHidden": true,
+          "totalPages": 47
+        }
+      },
+      "afterReturn": {
+        "viewerHidden": true,
+        "selectionHidden": false,
+        "state": {
+          "bookIndex": 0,
+          "pageIndex": 0,
+          "spreadSize": 2,
+          "viewerHidden": true,
+          "selectionHidden": false,
+          "totalPages": 47
+        }
+      },
+      "events": {
+        "exceptions": [],
+        "logEntries": [],
+        "networkFailures": [],
+        "badResponses": []
+      }
+    },
+    {
+      "index": 1,
+      "mode": "fr",
+      "openResult": {
+        "clicked": true
+      },
+      "afterOpen": {
+        "viewerHidden": false,
+        "selectionHidden": true,
+        "progress": "1–2 of 34",
+        "leftSrc": "http://127.0.0.1:8000/images/optimized/illustrations/viewer/b2_main_02.webp",
+        "rightSrc": "http://127.0.0.1:8000/images/optimized/illustrations/viewer/b2_01.webp",
+        "state": {
+          "bookIndex": 1,
+          "pageIndex": 0,
+          "spreadSize": 2,
+          "viewerHidden": false,
+          "selectionHidden": true,
+          "totalPages": 34
+        }
+      },
+      "afterNext": {
+        "progress": "3–4 of 34",
+        "state": {
+          "bookIndex": 1,
+          "pageIndex": 2,
+          "spreadSize": 2,
+          "viewerHidden": false,
+          "selectionHidden": true,
+          "totalPages": 34
+        }
+      },
+      "afterLast": {
+        "progress": "33–34 of 34",
+        "state": {
+          "bookIndex": 1,
+          "pageIndex": 32,
+          "spreadSize": 2,
+          "viewerHidden": false,
+          "selectionHidden": true,
+          "totalPages": 34
+        }
+      },
+      "afterPrev": {
+        "progress": "31–32 of 34",
+        "state": {
+          "bookIndex": 1,
+          "pageIndex": 30,
+          "spreadSize": 2,
+          "viewerHidden": false,
+          "selectionHidden": true,
+          "totalPages": 34
+        }
+      },
+      "afterFirst": {
+        "progress": "1–2 of 34",
+        "state": {
+          "bookIndex": 1,
+          "pageIndex": 0,
+          "spreadSize": 2,
+          "viewerHidden": false,
+          "selectionHidden": true,
+          "totalPages": 34
+        }
+      },
+      "afterReturn": {
+        "viewerHidden": true,
+        "selectionHidden": false,
+        "state": {
+          "bookIndex": 1,
+          "pageIndex": 0,
+          "spreadSize": 2,
+          "viewerHidden": true,
+          "selectionHidden": false,
+          "totalPages": 34
+        }
+      },
+      "events": {
+        "exceptions": [],
+        "logEntries": [],
+        "networkFailures": [],
+        "badResponses": []
+      }
+    }
+  ],
+  "publicPageTests": [
+    {
+      "state": {
+        "label": "/",
+        "href": "http://127.0.0.1:8000/",
+        "lang": "en",
+        "dir": "ltr",
+        "bodyLang": "en",
+        "bodyDir": "ltr",
+        "bodyClass": "home-page is-ltr lang-en",
+        "htmlClass": "is-ltr lang-en",
+        "bodyDirection": "ltr",
+        "sampleDirection": "ltr",
+        "sampleAlign": "center",
+        "sampleTextAlignLast": "center",
+        "headerPresent": true,
+        "navPresent": true,
+        "switcherVisible": true,
+        "headerInsideViewport": true,
+        "navInsideViewport": true,
+        "switcherInsideViewport": true,
+        "horizontalOverflow": false,
+        "scrollWidth": 1366,
+        "clientWidth": 1366,
+        "brokenImages": [],
+        "imageCount": 0
+      },
+      "events": {
+        "exceptions": [],
+        "logEntries": [],
+        "networkFailures": [],
+        "badResponses": []
+      }
+    },
+    {
+      "state": {
+        "label": "/novels.html",
+        "href": "http://127.0.0.1:8000/novels.html",
+        "lang": "en",
+        "dir": "ltr",
+        "bodyLang": "en",
+        "bodyDir": "ltr",
+        "bodyClass": "novels-page is-ltr lang-en",
+        "htmlClass": "is-ltr lang-en",
+        "bodyDirection": "ltr",
+        "sampleDirection": "ltr",
+        "sampleAlign": "left",
+        "sampleTextAlignLast": "auto",
+        "headerPresent": true,
+        "navPresent": true,
+        "switcherVisible": true,
+        "headerInsideViewport": true,
+        "navInsideViewport": true,
+        "switcherInsideViewport": true,
+        "horizontalOverflow": false,
+        "scrollWidth": 1366,
+        "clientWidth": 1366,
+        "brokenImages": [],
+        "imageCount": 10
+      },
+      "events": {
+        "exceptions": [],
+        "logEntries": [],
+        "networkFailures": [],
+        "badResponses": []
+      }
+    },
+    {
+      "state": {
+        "label": "/characters.html",
+        "href": "http://127.0.0.1:8000/characters.html",
+        "lang": "en",
+        "dir": "ltr",
+        "bodyLang": "en",
+        "bodyDir": "ltr",
+        "bodyClass": "characters-page is-ltr lang-en",
+        "htmlClass": "is-ltr lang-en",
+        "bodyDirection": "ltr",
+        "sampleDirection": "ltr",
+        "sampleAlign": "justify",
+        "sampleTextAlignLast": "left",
+        "headerPresent": true,
+        "navPresent": true,
+        "switcherVisible": true,
+        "headerInsideViewport": true,
+        "navInsideViewport": true,
+        "switcherInsideViewport": true,
+        "horizontalOverflow": false,
+        "scrollWidth": 1366,
+        "clientWidth": 1366,
+        "brokenImages": [],
+        "imageCount": 41
+      },
+      "events": {
+        "exceptions": [],
+        "logEntries": [],
+        "networkFailures": [],
+        "badResponses": []
+      }
+    },
+    {
+      "state": {
+        "label": "/illustrations.html",
+        "href": "http://127.0.0.1:8000/illustrations.html",
+        "lang": "en",
+        "dir": "ltr",
+        "bodyLang": "en",
+        "bodyDir": "ltr",
+        "bodyClass": "illustrations-page is-ltr lang-en",
+        "htmlClass": "is-ltr lang-en",
+        "bodyDirection": "ltr",
+        "sampleDirection": "ltr",
+        "sampleAlign": "justify",
+        "sampleTextAlignLast": "left",
+        "headerPresent": true,
+        "navPresent": true,
+        "switcherVisible": true,
+        "headerInsideViewport": true,
+        "navInsideViewport": true,
+        "switcherInsideViewport": true,
+        "horizontalOverflow": false,
+        "scrollWidth": 1366,
+        "clientWidth": 1366,
+        "brokenImages": [],
+        "imageCount": 4
+      },
+      "events": {
+        "exceptions": [],
+        "logEntries": [],
+        "networkFailures": [],
+        "badResponses": []
+      }
+    },
+    {
+      "state": {
+        "label": "/adaptation.html",
+        "href": "http://127.0.0.1:8000/adaptation.html",
+        "lang": "en",
+        "dir": "ltr",
+        "bodyLang": "en",
+        "bodyDir": "ltr",
+        "bodyClass": "adaptation-page is-ltr lang-en",
+        "htmlClass": "is-ltr lang-en",
+        "bodyDirection": "ltr",
+        "sampleDirection": "ltr",
+        "sampleAlign": "justify",
+        "sampleTextAlignLast": "left",
+        "headerPresent": true,
+        "navPresent": true,
+        "switcherVisible": true,
+        "headerInsideViewport": true,
+        "navInsideViewport": true,
+        "switcherInsideViewport": true,
+        "horizontalOverflow": false,
+        "scrollWidth": 1366,
+        "clientWidth": 1366,
+        "brokenImages": [],
+        "imageCount": 0
+      },
+      "events": {
+        "exceptions": [],
+        "logEntries": [],
+        "networkFailures": [],
+        "badResponses": []
+      }
+    },
+    {
+      "state": {
+        "label": "/author.html",
+        "href": "http://127.0.0.1:8000/author.html",
+        "lang": "en",
+        "dir": "ltr",
+        "bodyLang": "en",
+        "bodyDir": "ltr",
+        "bodyClass": "author-page author-page-final is-ltr lang-en",
+        "htmlClass": "is-ltr lang-en",
+        "bodyDirection": "ltr",
+        "sampleDirection": "ltr",
+        "sampleAlign": "justify",
+        "sampleTextAlignLast": "left",
+        "headerPresent": true,
+        "navPresent": true,
+        "switcherVisible": true,
+        "headerInsideViewport": true,
+        "navInsideViewport": true,
+        "switcherInsideViewport": true,
+        "horizontalOverflow": false,
+        "scrollWidth": 1351,
+        "clientWidth": 1351,
+        "brokenImages": [],
+        "imageCount": 14
+      },
+      "events": {
+        "exceptions": [],
+        "logEntries": [],
+        "networkFailures": [],
+        "badResponses": []
+      }
+    },
+    {
+      "state": {
+        "label": "/rights.html",
+        "href": "http://127.0.0.1:8000/rights.html",
+        "lang": "en",
+        "dir": "ltr",
+        "bodyLang": "en",
+        "bodyDir": "ltr",
+        "bodyClass": "rights-page is-ltr lang-en",
+        "htmlClass": "is-ltr lang-en",
+        "bodyDirection": "ltr",
+        "sampleDirection": "ltr",
+        "sampleAlign": "justify",
+        "sampleTextAlignLast": "left",
+        "headerPresent": true,
+        "navPresent": true,
+        "switcherVisible": true,
+        "headerInsideViewport": true,
+        "navInsideViewport": true,
+        "switcherInsideViewport": true,
+        "horizontalOverflow": false,
+        "scrollWidth": 1351,
+        "clientWidth": 1351,
+        "brokenImages": [],
+        "imageCount": 0
+      },
+      "events": {
+        "exceptions": [],
+        "logEntries": [],
+        "networkFailures": [],
+        "badResponses": []
+      }
+    }
+  ],
+  "files": [
+    "characters-arabic-rtl.png",
+    "characters-french-ltr.png",
+    "illustrations-arabic-rtl.png",
+    "illustrations-book-open.png",
+    "illustrations-book-selection.png",
+    "illustrations-mobile.png",
+    "rights-arabic-rtl.png",
+    "rights-french-ltr.png",
+    "rights-hindi-ltr.png"
+  ],
+  "screenshotCount": 9,
+  "postFixValidationNote": "Empty lightbox preview image warning removed after adding a valid transparent placeholder source in script.js.",
+  "emptyBrokenImageWarningsRemoved": 7,
+  "summaryUpdatedAt": "2026-05-25T21:14:22Z"
+}
