@@ -134,6 +134,8 @@ Created screenshots:
 - `illustrations-french-open-book.png`
 - `illustrations-english-open-book.png`
 
+Additional post-live validation screenshots were captured during production testing, but the required committed evidence for this phase is the screenshot set above.
+
 ## 11. Tests Performed
 
 Local simulated translation validation:
@@ -161,7 +163,9 @@ All passed before commit.
 
 During pre-commit preview testing, Google Translate did not block with reCAPTCHA. Actual proxy pages loaded for Arabic, French, and Chinese preview checks.
 
-Post-live Google Translate checks must still be repeated after production deployment because Google Translate can cache or vary proxy output by URL.
+During post-live production testing, Google Translate also did not block with reCAPTCHA for the tested Arabic and French production proxy URLs.
+
+Google Translate proxy pages did emit browser console messages from Google-controlled framing/storage behavior, including storage-access denial and report-only CSP notices. These were external proxy/browser messages, not site JavaScript failures. Functional interaction on the translated illustrations page still passed.
 
 ## 13. Remaining Risks
 
@@ -171,7 +175,7 @@ Post-live Google Translate checks must still be repeated after production deploy
 
 ## 14. Exact Git Status
 
-Pre-commit status:
+Pre-fix-commit status:
 
 ```text
 ## phase-13-google-translate-proxy-hardening-live
@@ -181,14 +185,94 @@ Pre-commit status:
 ?? translation-google-proxy-hardening-screenshots/
 ```
 
+Post-deployment status is recorded in the final response after the documentation update commit.
+
 ## 15. Whether Live Deployment Was Performed
 
-Pending at the time this report was first created. This section must be updated after the production push and Cloudflare deployment verification.
+Yes.
+
+The fix was merged into local `main` with a fast-forward merge and pushed to GitHub `origin/main`.
+
+Commands performed:
+
+- `git switch main`
+- `git pull --ff-only origin main`
+- `git merge --ff-only phase-13-google-translate-proxy-hardening-live`
+- `git push origin main`
+
+No force push was used. No `master` push was performed. No DNS or Cloudflare production settings were changed.
 
 ## 16. Production Deployment Details
 
-Pending at the time this report was first created.
+Production code commit:
+
+`7d6d7debb85583ed1b407303c622fc787d603d51 Harden Google Translate proxy layout and illustration controls`
+
+GitHub production branch:
+
+`main`
+
+Production push result:
+
+`origin/main` advanced from `646a2fa040f92015d81ee7103edc505aaff78100` to `7d6d7debb85583ed1b407303c622fc787d603d51`.
+
+Cloudflare production deployment confirmation:
+
+- The live production domain began serving the updated `script.js` and `css/language-layout.css` content after propagation.
+- Live response headers confirmed the site is served through Cloudflare.
+- Dashboard-level visual confirmation inside Cloudflare Workers & Pages was not performed from this environment. No Cloudflare settings were changed.
 
 ## 17. Post-Live Verification Results
 
-Pending at the time this report was first created.
+Production URLs tested:
+
+- `https://thecalderathrone.com/`
+- `https://thecalderathrone.com/novels`
+- `https://thecalderathrone.com/characters`
+- `https://thecalderathrone.com/illustrations`
+- `https://thecalderathrone.com/adaptation`
+- `https://thecalderathrone.com/author`
+- `https://thecalderathrone.com/rights`
+- `https://thecalderathrone.com/sitemap.xml`
+- `https://thecalderathrone.com/robots.txt`
+
+Simulated production translation URLs tested:
+
+- Arabic: `/novels?_x_tr_tl=ar`, `/characters?_x_tr_tl=ar`, `/adaptation?_x_tr_tl=ar`, `/rights?_x_tr_tl=ar`, `/illustrations?_x_tr_tl=ar`
+- French: `/adaptation?_x_tr_tl=fr`, `/rights?_x_tr_tl=fr`, `/illustrations?_x_tr_tl=fr`
+- Chinese: `/adaptation?_x_tr_tl=zh-CN`, `/rights?_x_tr_tl=zh-CN`
+
+Actual Google Translate production proxy URLs tested:
+
+- Arabic adaptation: passed
+- Arabic illustrations: passed
+- French adaptation: passed
+- French illustrations: passed
+
+Post-live validation findings:
+
+- English pages loaded successfully.
+- Arabic simulated and actual proxy pages used RTL direction and right-aligned readable body text.
+- French and Chinese simulated pages used LTR direction and left-aligned readable body text.
+- Actual Google Translate French pages used LTR direction and left-aligned readable body text.
+- Header/navigation remained contained.
+- Rights/contact form alignment remained readable.
+- No horizontal overflow was detected in tested pages.
+- Sitemap now contains only extensionless canonical production URLs and includes `characters`.
+- Robots points to `https://thecalderathrone.com/sitemap.xml`.
+- No live `.html` sitemap regression was detected.
+
+Illustrations post-live validation:
+
+- English, Arabic simulated, French simulated, actual Google Translate Arabic, and actual Google Translate French all exposed four selectable books.
+- Visible Book 1 opened with `47` pages.
+- Visible Book 2 opened with `34` pages.
+- Visible Book 3 opened with `36` pages.
+- Visible Book 4 opened with `11` pages.
+- Next, Previous, First, Last, and Return controls worked in the live tested modes.
+- Open-book images loaded.
+- No viewer freeze was detected.
+
+Remaining caution:
+
+Google Translate remains an external proxy and can change DOM mutation behavior over time. The current production implementation is data-attribute driven and protected against the observed proxy behavior.
