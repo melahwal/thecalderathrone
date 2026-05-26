@@ -648,3 +648,173 @@ body.is-translated.is-ltr:is(.home-page, .novels-page, .characters-page, .illust
   text-align: justify !important;
   text-align-last: left !important;
 }
+
+/* Phase 16: translated text flows inside the parent box, not inside separately centered child boxes. */
+body.is-translated {
+  --translated-flow-padding-inline: clamp(24px, 2.85vw, 39px);
+}
+
+body.is-translated:is(.novels-page, .characters-page, .illustrations-page, .adaptation-page, .author-page, .rights-page) main :is(
+  .shared-page-header,
+  .book-illustrations-heading,
+  .adaptation-hero.shared-page-header,
+  .author-final-heading
+) {
+  box-sizing: border-box !important;
+  padding-inline: var(--translated-flow-padding-inline) !important;
+}
+
+body.is-translated main :where(
+  .shared-page-header,
+  .book-copy,
+  .saga-overview,
+  .season-structure-box,
+  .rights-positioning,
+  .author-final-bio,
+  .author-miniatures-frame,
+  .pitch-card,
+  .character-card,
+  .contact-form,
+  .book-select-card
+) {
+  box-sizing: border-box !important;
+}
+
+body.is-translated main :where(
+  .shared-page-header,
+  .book-copy,
+  .saga-overview,
+  .season-structure-box,
+  .rights-positioning,
+  .author-final-bio,
+  .author-miniatures-frame,
+  .pitch-card,
+  .character-card,
+  .contact-form,
+  .book-select-card
+) :where(
+  .page-title,
+  .author-final-title,
+  .author-final-name,
+  .author-miniatures-heading,
+  h1,
+  h2,
+  h3,
+  h4,
+  p,
+  li,
+  .characters-subtitle,
+  .page-disclaimer,
+  .section-intro,
+  .hero-subtitle,
+  .tagline,
+  .hero-hook,
+  .season-format,
+  .author-miniatures-copy,
+  .direct-inquiries
+):not(.book-progress):not(.book-control):not(.series-label):not(.word-count):not(.open-book-title) {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-inline: 0 !important;
+  letter-spacing: 0 !important;
+  word-spacing: normal !important;
+}
+
+body.is-translated.is-rtl main :where(
+  .shared-page-header,
+  .book-copy,
+  .saga-overview,
+  .season-structure-box,
+  .rights-positioning,
+  .author-final-bio,
+  .author-miniatures-frame,
+  .pitch-card,
+  .character-card,
+  .contact-form,
+  .book-select-card
+) :where(.page-title, .author-final-title, .author-final-name, h1, h2, h3, h4):not(.open-book-title) {
+  direction: rtl !important;
+  text-align: right !important;
+  text-align-last: right !important;
+}
+
+body.is-translated.is-ltr main :where(
+  .shared-page-header,
+  .book-copy,
+  .saga-overview,
+  .season-structure-box,
+  .rights-positioning,
+  .author-final-bio,
+  .author-miniatures-frame,
+  .pitch-card,
+  .character-card,
+  .contact-form,
+  .book-select-card
+) :where(.page-title, .author-final-title, .author-final-name, h1, h2, h3, h4):not(.open-book-title) {
+  direction: ltr !important;
+  text-align: left !important;
+  text-align-last: left !important;
+}
+
+body.is-translated.is-rtl main :where(
+  .shared-page-header,
+  .book-copy,
+  .saga-overview,
+  .season-structure-box,
+  .rights-positioning,
+  .author-final-bio,
+  .author-miniatures-frame,
+  .contact-form
+) :where(
+  p:not(.series-label):not(.word-count):not(.book-progress),
+  li,
+  .characters-subtitle,
+  .page-disclaimer,
+  .section-intro,
+  .hero-hook,
+  .season-format,
+  .author-miniatures-copy,
+  .direct-inquiries
+) {
+  direction: rtl !important;
+  text-align: justify !important;
+  text-align-last: right !important;
+}
+
+body.is-translated.is-ltr main :where(
+  .shared-page-header,
+  .book-copy,
+  .saga-overview,
+  .season-structure-box,
+  .rights-positioning,
+  .author-final-bio,
+  .author-miniatures-frame,
+  .contact-form
+) :where(
+  p:not(.series-label):not(.word-count):not(.book-progress),
+  li,
+  .characters-subtitle,
+  .page-disclaimer,
+  .section-intro,
+  .hero-hook,
+  .season-format,
+  .author-miniatures-copy,
+  .direct-inquiries
+) {
+  direction: ltr !important;
+  text-align: justify !important;
+  text-align-last: left !important;
+}
+
+body.is-translated.is-rtl main :where(.character-card, .pitch-card, .book-select-card) :where(p, strong, span) {
+  direction: rtl !important;
+  text-align: right !important;
+  text-align-last: auto !important;
+}
+
+body.is-translated.is-ltr main :where(.character-card, .pitch-card, .book-select-card) :where(p, strong, span) {
+  direction: ltr !important;
+  text-align: left !important;
+  text-align-last: auto !important;
+}
