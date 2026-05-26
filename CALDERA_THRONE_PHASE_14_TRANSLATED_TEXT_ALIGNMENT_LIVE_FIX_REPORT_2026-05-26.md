@@ -205,19 +205,82 @@ Both point to:
 
 ## 13. Whether Live Deployment Was Performed
 
-Pending at initial report creation. This section will be updated after production deployment and post-live verification.
+Yes.
+
+Deployment path:
+
+- Pushed traceability branch: `preview/caldera-translated-text-alignment-polish-2026-05-26`
+- Switched to `main`
+- Pulled `origin/main` with fast-forward only
+- Fast-forward merged `phase-14-translated-text-alignment-live-fix`
+- Pushed `main` to GitHub
+
+No force push was used. No DNS or Cloudflare settings were changed manually.
 
 ## 14. Production Commit
 
-Pending at initial report creation.
+Code production commit:
+
+`e2ff91e0d043a79296086daad2f952dfc0db7248 Polish translated text alignment across languages`
+
+Production branch:
+
+`main`
+
+Cloudflare production confirmation:
+
+- The live domain began serving the updated `css/language-layout.css` content after propagation.
+- The deployed CSS contains the Phase 14 translated-page alignment rules.
+- Dashboard-level Cloudflare confirmation was not performed from this environment. No Cloudflare settings were changed.
 
 ## 15. Post-Live Checks
 
-Pending at initial report creation.
+Live production URLs tested:
+
+- `https://thecalderathrone.com/novels`
+- `https://thecalderathrone.com/characters`
+- `https://thecalderathrone.com/adaptation`
+- `https://thecalderathrone.com/author`
+- `https://thecalderathrone.com/rights`
+- `https://thecalderathrone.com/illustrations`
+
+Live simulated translation URLs tested:
+
+- Arabic: `/novels?_x_tr_tl=ar`, `/characters?_x_tr_tl=ar`, `/adaptation?_x_tr_tl=ar`, `/author?_x_tr_tl=ar`, `/rights?_x_tr_tl=ar`, `/illustrations?_x_tr_tl=ar`
+- French: `/novels?_x_tr_tl=fr`, `/characters?_x_tr_tl=fr`, `/rights?_x_tr_tl=fr`, `/illustrations?_x_tr_tl=fr`
+- Italian: `/characters?_x_tr_tl=it`, `/rights?_x_tr_tl=it`
+- Chinese: `/rights?_x_tr_tl=zh-CN`
+
+Actual Google Translate production proxy URLs tested:
+
+- Arabic novels: passed
+- Arabic characters: passed
+- Arabic rights: passed
+- French novels: passed
+- French characters: passed
+- French rights: passed
+- Italian characters: passed
+- Chinese rights: passed
+
+Post-live results:
+
+- English pages remained un-translated and visually stable.
+- Arabic pages used `dir="rtl"`, right-aligned headings, justified body text, and `text-align-last: right`.
+- LTR translated pages used `dir="ltr"`, left-aligned headings, justified body text, and `text-align-last: left`.
+- Translated reading blocks widened compared with the previous `980px` cap, reducing artificial early wrapping.
+- No horizontal overflow was detected.
+- Rights/contact form remained readable and direction-aware.
+- Illustration viewer still worked in English, Arabic simulated mode, and French simulated mode.
+- Book 1, Book 2, Book 3, and Book 4 still opened correctly.
+- Open-book images loaded and the viewer did not freeze.
+
+Google Translate limitation:
+
+The actual proxy may still vary cache and DOM mutation behavior over time because it is externally controlled by Google. The tested production proxy pages passed after the live CSS propagated.
 
 ## 16. Exact Git Status
 
-Pre-commit status:
+Pre-fix-commit status:
 
 ```text
 ## phase-14-translated-text-alignment-live-fix
@@ -225,3 +288,5 @@ Pre-commit status:
 ?? CALDERA_THRONE_PHASE_14_TRANSLATED_TEXT_ALIGNMENT_LIVE_FIX_REPORT_2026-05-26.md
 ?? translation-alignment-live-polish-screenshots/
 ```
+
+Final status is recorded after the live documentation update commit.
