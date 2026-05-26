@@ -189,6 +189,7 @@ Validation JSON:
 
 - `local-validation-results.json`
 - `local-full-page-sweep.json`
+- `preview-validation-results.json`
 
 ## 13. Rollback Tag and Branch
 
@@ -197,16 +198,38 @@ Validation JSON:
 
 ## 14. Production Deployment Status
 
-Status at report creation: not yet deployed.
+Status after hosted preview validation: not yet deployed.
+
+Preview branch:
+
+`preview/caldera-language-button-header-position-2026-05-26`
+
+Cloudflare preview URLs:
+
+- `https://39b06b8b.thecalderathrone-github.pages.dev`
+- `https://preview-caldera-language-but.thecalderathrone-github.pages.dev`
+
+Preview deployment:
+
+- Source commit: `bf8758f`
+- Cloudflare Pages check: success
+
+Hosted preview validation passed:
+
+- English pages: `/`, `/novels`, `/characters`, `/illustrations`, `/adaptation`, `/author`, `/rights`
+- Actual Google Translate Arabic preview: `/novels`, `/illustrations`
+- Actual Google Translate French preview: `/characters`
+- LANG button in header: pass
+- LANG button beside `Rights` on desktop: pass
+- No horizontal overflow: pass
+- Arabic/French boundary checks: pass
 
 Required next steps:
 
-1. Commit local Phase 18 fix and report.
-2. Push preview branch.
-3. Validate hosted preview.
-4. Fast-forward `main` only if validation passes.
-5. Confirm Cloudflare production deployment.
-6. Perform post-live checks.
+1. Commit preview validation evidence.
+2. Fast-forward `main` only because local and hosted preview validation passed.
+3. Confirm Cloudflare production deployment.
+4. Perform post-live checks.
 
 ## 15. Exact Git Status
 
@@ -227,4 +250,3 @@ Status at report creation:
 ?? CALDERA_THRONE_PHASE_18_LANGUAGE_BUTTON_HEADER_POSITION_REPORT_2026-05-26.md
 ?? language-button-header-position-screenshots/
 ```
-
