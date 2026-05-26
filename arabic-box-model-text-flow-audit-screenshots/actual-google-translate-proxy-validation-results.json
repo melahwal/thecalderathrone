@@ -1,0 +1,439 @@
+{
+  "generatedAt": "2026-05-26T19:57:01.461Z",
+  "checks": [
+    {
+      "authorBio": null,
+      "blocked": false,
+      "bodyClasses": "novels-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl google-proxy-page lang-ar",
+      "bodyDir": "rtl",
+      "finalUrl": "https://thecalderathrone-com.translate.goog/novels?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar",
+      "firstParagraph": {
+        "direction": "rtl",
+        "right": 1132.74,
+        "selector": "main p",
+        "text": "الكتاب الأول من مملكة فوهة البركان",
+        "textAlign": "right",
+        "textAlignLast": "auto",
+        "width": 1000.81,
+        "x": 131.93
+      },
+      "hasMain": true,
+      "host": "thecalderathrone-com.translate.goog",
+      "htmlDir": "rtl",
+      "htmlLang": "ar",
+      "label": "ar-novels",
+      "overflowX": false,
+      "pageTitle": {
+        "direction": "rtl",
+        "right": 1178.02,
+        "selector": ".page-title, h1",
+        "text": "الروايات",
+        "textAlign": "right",
+        "textAlignLast": "right",
+        "width": 1091.38,
+        "x": 86.65
+      },
+      "pairs": {
+        "adaptation": null,
+        "author": null,
+        "characters": null,
+        "novels": {
+          "a": {
+            "direction": "rtl",
+            "right": 1132.74,
+            "selector": ".book-copy h3",
+            "text": "THE STILL AND THE BURNING",
+            "textAlign": "right",
+            "textAlignLast": "right",
+            "width": 1000.81,
+            "x": 131.93
+          },
+          "b": {
+            "direction": "rtl",
+            "right": 1132.74,
+            "selector": ".book-copy p",
+            "text": "الكتاب الأول من مملكة فوهة البركان",
+            "textAlign": "right",
+            "textAlignLast": "auto",
+            "width": 1000.81,
+            "x": 131.93
+          },
+          "delta": {
+            "right": 0,
+            "width": 0,
+            "x": 0
+          }
+        },
+        "rights": null
+      },
+      "requestedPath": "/novels",
+      "tl": "ar"
+    },
+    {
+      "authorBio": null,
+      "blocked": false,
+      "bodyClasses": "characters-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl google-proxy-page lang-ar",
+      "bodyDir": "rtl",
+      "finalUrl": "https://thecalderathrone-com.translate.goog/characters?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar",
+      "firstParagraph": {
+        "direction": "rtl",
+        "right": 1178.02,
+        "selector": "main p",
+        "text": "معرضٌ للحكام والناجين والمخططين الاستراتيجيين وصنّاع التغيير في الظل.",
+        "textAlign": "justify",
+        "textAlignLast": "right",
+        "width": 1091.38,
+        "x": 86.65
+      },
+      "hasMain": true,
+      "host": "thecalderathrone-com.translate.goog",
+      "htmlDir": "rtl",
+      "htmlLang": "ar",
+      "label": "ar-characters",
+      "overflowX": false,
+      "pageTitle": {
+        "direction": "rtl",
+        "right": 1178.02,
+        "selector": ".page-title, h1",
+        "text": "الشخصيات",
+        "textAlign": "right",
+        "textAlignLast": "right",
+        "width": 1091.38,
+        "x": 86.65
+      },
+      "pairs": {
+        "adaptation": null,
+        "author": null,
+        "characters": {
+          "a": {
+            "direction": "rtl",
+            "right": 1178.02,
+            "selector": ".shared-page-header .page-title",
+            "text": "الشخصيات",
+            "textAlign": "right",
+            "textAlignLast": "right",
+            "width": 1091.38,
+            "x": 86.65
+          },
+          "b": {
+            "direction": "rtl",
+            "right": 1178.02,
+            "selector": ".characters-subtitle",
+            "text": "معرضٌ للحكام والناجين والمخططين الاستراتيجيين وصنّاع التغيير في الظل.",
+            "textAlign": "justify",
+            "textAlignLast": "right",
+            "width": 1091.38,
+            "x": 86.65
+          },
+          "delta": {
+            "right": 0,
+            "width": 0,
+            "x": 0
+          }
+        },
+        "novels": null,
+        "rights": null
+      },
+      "requestedPath": "/characters",
+      "tl": "ar"
+    },
+    {
+      "authorBio": null,
+      "blocked": false,
+      "bodyClasses": "adaptation-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl google-proxy-page lang-ar",
+      "bodyDir": "rtl",
+      "finalUrl": "https://thecalderathrone-com.translate.goog/adaptation?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar",
+      "firstParagraph": {
+        "direction": "rtl",
+        "right": 1178.02,
+        "selector": "main p",
+        "text": "مملكة فوهة البركان مصممة لتلفزيون طويل النفس بطابع فاخر: عمل للبالغين، سياسي، سينمائي، ومحكوم بعواقب",
+        "textAlign": "justify",
+        "textAlignLast": "right",
+        "width": 1091.38,
+        "x": 86.65
+      },
+      "hasMain": true,
+      "host": "thecalderathrone-com.translate.goog",
+      "htmlDir": "rtl",
+      "htmlLang": "ar",
+      "label": "ar-adaptation",
+      "overflowX": false,
+      "pageTitle": {
+        "direction": "rtl",
+        "right": 1178.02,
+        "selector": ".page-title, h1",
+        "text": "حقوق الاقتباس التلفزيوني والسينمائي",
+        "textAlign": "right",
+        "textAlignLast": "right",
+        "width": 1091.38,
+        "x": 86.65
+      },
+      "pairs": {
+        "adaptation": {
+          "a": {
+            "direction": "rtl",
+            "right": 1178.02,
+            "selector": ".adaptation-hero .page-title",
+            "text": "حقوق الاقتباس التلفزيوني والسينمائي",
+            "textAlign": "right",
+            "textAlignLast": "right",
+            "width": 1091.38,
+            "x": 86.65
+          },
+          "b": {
+            "direction": "rtl",
+            "right": 1178.02,
+            "selector": ".adaptation-hero .hero-hook, .adaptation-hero p",
+            "text": "مملكة فوهة البركان مصممة لتلفزيون طويل النفس بطابع فاخر: عمل للبالغين، سياسي، سينمائي، ومحكوم بعواقب",
+            "textAlign": "justify",
+            "textAlignLast": "right",
+            "width": 1091.38,
+            "x": 86.65
+          },
+          "delta": {
+            "right": 0,
+            "width": 0,
+            "x": 0
+          }
+        },
+        "author": null,
+        "characters": null,
+        "novels": null,
+        "rights": null
+      },
+      "requestedPath": "/adaptation",
+      "tl": "ar"
+    },
+    {
+      "authorBio": {
+        "direction": "rtl",
+        "right": 1177.65,
+        "selector": ".author-final-bio p",
+        "text": "نهاراً، يعمل مصطفى محمد الأحول في عالم المال شديد التعقيد؛ مهنة علّمته كيف تدور العجلات الهادئة للسل",
+        "textAlign": "justify",
+        "textAlignLast": "right",
+        "width": 722.13,
+        "x": 455.52
+      },
+      "blocked": false,
+      "bodyClasses": "author-page author-page-final translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl google-proxy-page lang-ar",
+      "bodyDir": "rtl",
+      "finalUrl": "https://thecalderathrone-com.translate.goog/author?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar",
+      "firstParagraph": {
+        "direction": "rtl",
+        "right": 1177.65,
+        "selector": "main p",
+        "text": "نهاراً، يعمل مصطفى محمد الأحول في عالم المال شديد التعقيد؛ مهنة علّمته كيف تدور العجلات الهادئة للسل",
+        "textAlign": "justify",
+        "textAlignLast": "right",
+        "width": 722.13,
+        "x": 455.52
+      },
+      "hasMain": true,
+      "host": "thecalderathrone-com.translate.goog",
+      "htmlDir": "rtl",
+      "htmlLang": "ar",
+      "label": "ar-author",
+      "overflowX": false,
+      "pageTitle": {
+        "direction": "rtl",
+        "right": 1172.61,
+        "selector": ".page-title, h1",
+        "text": "عن المؤلف",
+        "textAlign": "right",
+        "textAlignLast": "right",
+        "width": 1091.69,
+        "x": 80.93
+      },
+      "pairs": {
+        "adaptation": null,
+        "author": null,
+        "characters": null,
+        "novels": null,
+        "rights": null
+      },
+      "requestedPath": "/author",
+      "tl": "ar"
+    },
+    {
+      "authorBio": null,
+      "blocked": false,
+      "bodyClasses": "novels-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr google-proxy-page lang-fr",
+      "bodyDir": "ltr",
+      "finalUrl": "https://thecalderathrone-com.translate.goog/novels?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=ar",
+      "firstParagraph": {
+        "direction": "ltr",
+        "right": 1061.05,
+        "selector": "main p",
+        "text": "Livre Un de The Caldera Throne",
+        "textAlign": "left",
+        "textAlignLast": "auto",
+        "width": 857.13,
+        "x": 203.93
+      },
+      "hasMain": true,
+      "host": "thecalderathrone-com.translate.goog",
+      "htmlDir": "ltr",
+      "htmlLang": "fr",
+      "label": "fr-novels",
+      "overflowX": false,
+      "pageTitle": {
+        "direction": "ltr",
+        "right": 1154.02,
+        "selector": ".page-title, h1",
+        "text": "LES ROMANS",
+        "textAlign": "left",
+        "textAlignLast": "left",
+        "width": 1043.38,
+        "x": 110.65
+      },
+      "pairs": {
+        "adaptation": null,
+        "author": null,
+        "characters": null,
+        "novels": {
+          "a": {
+            "direction": "ltr",
+            "right": 1061.05,
+            "selector": ".book-copy h3",
+            "text": "THE STILL AND THE BURNING",
+            "textAlign": "left",
+            "textAlignLast": "left",
+            "width": 857.13,
+            "x": 203.93
+          },
+          "b": {
+            "direction": "ltr",
+            "right": 1061.05,
+            "selector": ".book-copy p",
+            "text": "Livre Un de The Caldera Throne",
+            "textAlign": "left",
+            "textAlignLast": "auto",
+            "width": 857.13,
+            "x": 203.93
+          },
+          "delta": {
+            "right": 0,
+            "width": 0,
+            "x": 0
+          }
+        },
+        "rights": null
+      },
+      "requestedPath": "/novels",
+      "tl": "fr"
+    },
+    {
+      "authorBio": null,
+      "blocked": false,
+      "bodyClasses": "characters-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr google-proxy-page lang-fr",
+      "bodyDir": "ltr",
+      "finalUrl": "https://thecalderathrone-com.translate.goog/characters?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=ar",
+      "firstParagraph": {
+        "direction": "ltr",
+        "right": 1154.02,
+        "selector": "main p",
+        "text": "Une galerie de dirigeants, de survivants, de tacticiens et d'instruments discrets du changement.",
+        "textAlign": "justify",
+        "textAlignLast": "left",
+        "width": 1043.38,
+        "x": 110.65
+      },
+      "hasMain": true,
+      "host": "thecalderathrone-com.translate.goog",
+      "htmlDir": "ltr",
+      "htmlLang": "fr",
+      "label": "fr-characters",
+      "overflowX": false,
+      "pageTitle": {
+        "direction": "ltr",
+        "right": 1154.02,
+        "selector": ".page-title, h1",
+        "text": "PERSONNAGES",
+        "textAlign": "left",
+        "textAlignLast": "left",
+        "width": 1043.38,
+        "x": 110.65
+      },
+      "pairs": {
+        "adaptation": null,
+        "author": null,
+        "characters": {
+          "a": {
+            "direction": "ltr",
+            "right": 1154.02,
+            "selector": ".shared-page-header .page-title",
+            "text": "PERSONNAGES",
+            "textAlign": "left",
+            "textAlignLast": "left",
+            "width": 1043.38,
+            "x": 110.65
+          },
+          "b": {
+            "direction": "ltr",
+            "right": 1154.02,
+            "selector": ".characters-subtitle",
+            "text": "Une galerie de dirigeants, de survivants, de tacticiens et d'instruments discrets du changement.",
+            "textAlign": "justify",
+            "textAlignLast": "left",
+            "width": 1043.38,
+            "x": 110.65
+          },
+          "delta": {
+            "right": 0,
+            "width": 0,
+            "x": 0
+          }
+        },
+        "novels": null,
+        "rights": null
+      },
+      "requestedPath": "/characters",
+      "tl": "fr"
+    },
+    {
+      "authorBio": null,
+      "blocked": false,
+      "bodyClasses": "rights-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr google-proxy-page lang-zh-cn",
+      "bodyDir": "ltr",
+      "finalUrl": "https://thecalderathrone-com.translate.goog/rights?_x_tr_sl=auto&_x_tr_tl=zh-CN&_x_tr_hl=ar",
+      "firstParagraph": {
+        "direction": "ltr",
+        "right": 1157.41,
+        "selector": "main p",
+        "text": "如有任何疑问，请直接联系：melahwal@hotmail.com",
+        "textAlign": "justify",
+        "textAlignLast": "left",
+        "width": 1050.15,
+        "x": 107.26
+      },
+      "hasMain": true,
+      "host": "thecalderathrone-com.translate.goog",
+      "htmlDir": "ltr",
+      "htmlLang": "zh-cn",
+      "label": "zh-rights",
+      "overflowX": false,
+      "pageTitle": {
+        "direction": "ltr",
+        "right": 1154.02,
+        "selector": ".page-title, h1",
+        "text": "联系方式/权利咨询",
+        "textAlign": "left",
+        "textAlignLast": "left",
+        "width": 1043.38,
+        "x": 110.65
+      },
+      "pairs": {
+        "adaptation": null,
+        "author": null,
+        "characters": null,
+        "novels": null,
+        "rights": null
+      },
+      "requestedPath": "/rights",
+      "tl": "zh-CN"
+    }
+  ],
+  "failures": []
+}

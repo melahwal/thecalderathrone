@@ -78,6 +78,8 @@ Validation data was saved in:
 
 - `arabic-box-model-text-flow-audit-screenshots/pre-fix-arabic-box-model-audit.json`
 - `arabic-box-model-text-flow-audit-screenshots/local-box-model-validation-results.json`
+- `arabic-box-model-text-flow-audit-screenshots/live-box-model-validation-results.json`
+- `arabic-box-model-text-flow-audit-screenshots/actual-google-translate-proxy-validation-results.json`
 
 ## 4. Website UI Standard for Translated Text Boxes
 
@@ -361,21 +363,78 @@ Both point to the production state before this Phase 16 work.
 
 ## 20. Live Deployment Status
 
-Live deployment status at initial report creation: pending.
+Live deployment was performed after local validation passed.
 
-Production deployment will only be performed after local validation, commit, preview push, and fast-forward merge to `main`.
+Deployment sequence:
+
+- local fix branch committed: `0aa081e Fix translated text box model and Arabic reading flow`
+- preview branch pushed: `preview/caldera-arabic-box-model-text-flow-2026-05-26`
+- `main` was fast-forwarded from `9b6ee4d` to `0aa081e`
+- `main` was pushed to GitHub
+- Cloudflare production was confirmed by the live domain serving the Phase 16 CSS marker from `https://thecalderathrone.com/css/language-layout.css`
+
+No force push was used. DNS and Cloudflare settings were not changed.
 
 ## 21. Production Commit
 
-Pending at initial report creation.
+Runtime production fix commit:
+
+- `0aa081e Fix translated text box model and Arabic reading flow`
+
+This commit contains:
+
+- the translated text box-model CSS correction
+- the Phase 16 report
+- local audit screenshots
+- local computed-style validation data
 
 ## 22. Post-Live Validation Results
 
-Pending at initial report creation.
+Post-live validation passed.
+
+Live production simulated-language checks:
+
+- English: `/novels`, `/characters`, `/adaptation`, `/author`, `/rights`, `/illustrations`
+- Arabic simulated: `/novels?_x_tr_tl=ar`, `/characters?_x_tr_tl=ar`, `/adaptation?_x_tr_tl=ar`, `/author?_x_tr_tl=ar`, `/rights?_x_tr_tl=ar`, `/illustrations?_x_tr_tl=ar`
+- LTR simulated: `/novels?_x_tr_tl=fr`, `/characters?_x_tr_tl=fr`, `/rights?_x_tr_tl=fr`, `/adaptation?_x_tr_tl=zh-CN`, `/author?_x_tr_tl=zh-CN`
+
+Result:
+
+- no horizontal overflow detected
+- English stayed LTR
+- Arabic simulated pages stayed RTL
+- French/Chinese simulated pages stayed LTR
+- Arabic heading/paragraph boundary checks passed for novels, characters, adaptation, and illustrations
+- Arabic author bio text filled the author bio panel inner box
+- Arabic rights text filled the contact form inner box
+- illustrations viewer opened all four visible books in English, Arabic simulated mode, and French simulated mode
+
+Actual Google Translate proxy spot checks:
+
+- `ar` novels
+- `ar` characters
+- `ar` adaptation
+- `ar` author
+- `fr` novels
+- `fr` characters
+- `zh-CN` rights
+
+Result:
+
+- Google did not present a reCAPTCHA during this validation pass
+- pages resolved through `thecalderathrone-com.translate.goog`
+- Arabic proxy pages reported `html dir="rtl"` and RTL body direction
+- French and Chinese proxy pages reported LTR direction
+- sampled translated text-boundary checks passed
+
+Validation artifacts:
+
+- `arabic-box-model-text-flow-audit-screenshots/live-box-model-validation-results.json`
+- `arabic-box-model-text-flow-audit-screenshots/actual-google-translate-proxy-validation-results.json`
 
 ## 23. Exact Git Status
 
-Status before commit:
+Status before the initial fix commit:
 
 ```text
 ## phase-16-arabic-box-model-text-flow-audit-fix
@@ -384,3 +443,10 @@ Status before commit:
 ?? CALDERA_THRONE_PHASE_16_ARABIC_BOX_MODEL_TEXT_FLOW_AUDIT_AND_FIX_REPORT_2026-05-26.md
 ```
 
+Status after live validation and before this report update commit:
+
+```text
+## main...origin/main
+?? arabic-box-model-text-flow-audit-screenshots/actual-google-translate-proxy-validation-results.json
+?? arabic-box-model-text-flow-audit-screenshots/live-box-model-validation-results.json
+```

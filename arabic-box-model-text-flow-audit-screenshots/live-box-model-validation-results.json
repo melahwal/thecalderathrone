@@ -1,0 +1,1322 @@
+{
+  "generatedAt": "2026-05-26T19:55:05.842Z",
+  "failures": [],
+  "pages": {
+    "novels-en": {
+      "bodyClasses": "novels-page is-untranslated is-ltr lang-en",
+      "bodyDir": "ltr",
+      "clientWidth": 1265,
+      "elements": {
+        "authorBio": null,
+        "authorBioP": null,
+        "contactDirect": null,
+        "contactForm": null,
+        "contactLabel": null
+      },
+      "htmlDir": "ltr",
+      "htmlLang": "en",
+      "name": "novels-en",
+      "overflowX": false,
+      "pairs": {
+        "adaptationHero": null,
+        "charactersHeader": null,
+        "illustrationsHeader": null,
+        "novelsBook": {
+          "a": {
+            "direction": "ltr",
+            "fontSize": "19.52px",
+            "letterSpacing": "normal",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "maxWidth": "none",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "right": 1133.05,
+            "selector": ".book-copy h3",
+            "text": "THE STILL AND THE BURNING",
+            "textAlign": "left",
+            "textAlignLast": "left",
+            "width": 1001.13,
+            "wordSpacing": "0px",
+            "x": 131.93
+          },
+          "b": {
+            "direction": "ltr",
+            "fontSize": "12px",
+            "letterSpacing": "normal",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "maxWidth": "none",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "right": 1133.05,
+            "selector": ".book-copy p",
+            "text": "Book One of The Caldera Throne",
+            "textAlign": "left",
+            "textAlignLast": "auto",
+            "width": 1001.13,
+            "wordSpacing": "0px",
+            "x": 131.93
+          },
+          "delta": {
+            "right": 0,
+            "width": 0,
+            "x": 0
+          }
+        }
+      },
+      "scrollWidth": 1265,
+      "url": "https://thecalderathrone.com/novels"
+    },
+    "characters-en": {
+      "bodyClasses": "characters-page is-untranslated is-ltr lang-en",
+      "bodyDir": "ltr",
+      "clientWidth": 1265,
+      "elements": {
+        "authorBio": null,
+        "authorBioP": null,
+        "contactDirect": null,
+        "contactForm": null,
+        "contactLabel": null
+      },
+      "htmlDir": "ltr",
+      "htmlLang": "en",
+      "name": "characters-en",
+      "overflowX": false,
+      "pairs": {
+        "adaptationHero": null,
+        "charactersHeader": {
+          "a": {
+            "direction": "ltr",
+            "fontSize": "58.4px",
+            "letterSpacing": "1.752px",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "maxWidth": "1163.8px",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "right": 1214.39,
+            "selector": ".shared-page-header .page-title",
+            "text": "CHARACTERS",
+            "textAlign": "left",
+            "textAlignLast": "left",
+            "width": 1163.79,
+            "wordSpacing": "0px",
+            "x": 50.59
+          },
+          "b": {
+            "direction": "ltr",
+            "fontSize": "22.72px",
+            "letterSpacing": "normal",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "maxWidth": "1163.8px",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "right": 1214.39,
+            "selector": ".characters-subtitle",
+            "text": "A gallery of rulers, survivors, tacticians, and quiet instruments of change.",
+            "textAlign": "justify",
+            "textAlignLast": "left",
+            "width": 1163.79,
+            "wordSpacing": "0px",
+            "x": 50.59
+          },
+          "delta": {
+            "right": 0,
+            "width": 0,
+            "x": 0
+          }
+        },
+        "illustrationsHeader": null,
+        "novelsBook": null
+      },
+      "scrollWidth": 1265,
+      "url": "https://thecalderathrone.com/characters"
+    },
+    "adaptation-en": {
+      "bodyClasses": "adaptation-page is-untranslated is-ltr lang-en",
+      "bodyDir": "ltr",
+      "clientWidth": 1265,
+      "elements": {
+        "authorBio": null,
+        "authorBioP": null,
+        "contactDirect": null,
+        "contactForm": null,
+        "contactLabel": null
+      },
+      "htmlDir": "ltr",
+      "htmlLang": "en",
+      "name": "adaptation-en",
+      "overflowX": false,
+      "pairs": {
+        "adaptationHero": {
+          "a": {
+            "direction": "ltr",
+            "fontSize": "58.4px",
+            "letterSpacing": "1.752px",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "maxWidth": "1163.8px",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "right": 1214.39,
+            "selector": ".adaptation-hero .page-title",
+            "text": "TV & SCREEN RIGHTS",
+            "textAlign": "left",
+            "textAlignLast": "left",
+            "width": 1163.79,
+            "wordSpacing": "0px",
+            "x": 50.59
+          },
+          "b": {
+            "direction": "ltr",
+            "fontSize": "16px",
+            "letterSpacing": "normal",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "maxWidth": "1163.8px",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "right": 1214.39,
+            "selector": ".adaptation-hero .hero-hook, .adaptation-hero p",
+            "text": "THE CALDERA THRONE is designed for long-form premium television: adult, political, cinematic, and dr",
+            "textAlign": "justify",
+            "textAlignLast": "left",
+            "width": 1163.79,
+            "wordSpacing": "0px",
+            "x": 50.59
+          },
+          "delta": {
+            "right": 0,
+            "width": 0,
+            "x": 0
+          }
+        },
+        "charactersHeader": null,
+        "illustrationsHeader": {
+          "a": {
+            "direction": "ltr",
+            "fontSize": "58.4px",
+            "letterSpacing": "1.752px",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "maxWidth": "1163.8px",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "right": 1214.39,
+            "selector": ".book-illustrations-heading .page-title, .shared-page-header .page-title",
+            "text": "TV & SCREEN RIGHTS",
+            "textAlign": "left",
+            "textAlignLast": "left",
+            "width": 1163.79,
+            "wordSpacing": "0px",
+            "x": 50.59
+          },
+          "b": {
+            "direction": "ltr",
+            "fontSize": "22.72px",
+            "letterSpacing": "normal",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "maxWidth": "1163.8px",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "right": 1214.39,
+            "selector": ".page-disclaimer",
+            "text": "Adaptation rights are presented for discussion only. No television series, film, screen production, ",
+            "textAlign": "justify",
+            "textAlignLast": "left",
+            "width": 1163.79,
+            "wordSpacing": "0px",
+            "x": 50.59
+          },
+          "delta": {
+            "right": 0,
+            "width": 0,
+            "x": 0
+          }
+        },
+        "novelsBook": null
+      },
+      "scrollWidth": 1265,
+      "url": "https://thecalderathrone.com/adaptation"
+    },
+    "author-en": {
+      "bodyClasses": "author-page author-page-final is-untranslated is-ltr lang-en",
+      "bodyDir": "ltr",
+      "clientWidth": 1265,
+      "elements": {
+        "authorBio": {
+          "direction": "ltr",
+          "fontSize": "16px",
+          "letterSpacing": "normal",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "maxWidth": "none",
+          "paddingLeft": "30.36px",
+          "paddingRight": "30.36px",
+          "right": 840.17,
+          "selector": ".author-final-bio",
+          "text": "By day, Mustafa EL Ahwal works in the intricate world of finance — a career that taught him how the ",
+          "textAlign": "start",
+          "textAlignLast": "auto",
+          "width": 784.17,
+          "wordSpacing": "0px",
+          "x": 56
+        },
+        "authorBioP": {
+          "direction": "ltr",
+          "fontSize": "26.24px",
+          "letterSpacing": "0.2624px",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "maxWidth": "none",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "right": 809.15,
+          "selector": ".author-final-bio p",
+          "text": "By day, Mustafa EL Ahwal works in the intricate world of finance — a career that taught him how the ",
+          "textAlign": "justify",
+          "textAlignLast": "left",
+          "width": 722.13,
+          "wordSpacing": "0px",
+          "x": 87.02
+        },
+        "contactDirect": null,
+        "contactForm": null,
+        "contactLabel": null
+      },
+      "htmlDir": "ltr",
+      "htmlLang": "en",
+      "name": "author-en",
+      "overflowX": false,
+      "pairs": {
+        "adaptationHero": null,
+        "charactersHeader": null,
+        "illustrationsHeader": null,
+        "novelsBook": null
+      },
+      "scrollWidth": 1265,
+      "url": "https://thecalderathrone.com/author"
+    },
+    "rights-en": {
+      "bodyClasses": "rights-page is-untranslated is-ltr lang-en",
+      "bodyDir": "ltr",
+      "clientWidth": 1265,
+      "elements": {
+        "authorBio": null,
+        "authorBioP": null,
+        "contactDirect": {
+          "direction": "ltr",
+          "fontSize": "17.28px",
+          "letterSpacing": "normal",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "maxWidth": "none",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "right": 1181.72,
+          "selector": ".contact-form .direct-inquiries",
+          "text": "For direct inquiries: melahwal@hotmail.com",
+          "textAlign": "justify",
+          "textAlignLast": "left",
+          "width": 1098.46,
+          "wordSpacing": "0px",
+          "x": 83.26
+        },
+        "contactForm": {
+          "direction": "ltr",
+          "fontSize": "16px",
+          "letterSpacing": "normal",
+          "marginLeft": "0px",
+          "marginRight": "-0.3125px",
+          "maxWidth": "1163.8px",
+          "paddingLeft": "32px",
+          "paddingRight": "32px",
+          "right": 1214.39,
+          "selector": ".contact-form",
+          "text": "Name Email Organization Inquiry Type Select inquiry type Literary representation Publishing inquiry ",
+          "textAlign": "start",
+          "textAlignLast": "auto",
+          "width": 1163.79,
+          "wordSpacing": "0px",
+          "x": 50.59
+        },
+        "contactLabel": {
+          "direction": "ltr",
+          "fontSize": "12.16px",
+          "letterSpacing": "normal",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "maxWidth": "none",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "right": 623.49,
+          "selector": ".contact-form label",
+          "text": "Name",
+          "textAlign": "justify",
+          "textAlignLast": "left",
+          "width": 540.23,
+          "wordSpacing": "0px",
+          "x": 83.26
+        }
+      },
+      "htmlDir": "ltr",
+      "htmlLang": "en",
+      "name": "rights-en",
+      "overflowX": false,
+      "pairs": {
+        "adaptationHero": null,
+        "charactersHeader": null,
+        "illustrationsHeader": null,
+        "novelsBook": null
+      },
+      "scrollWidth": 1265,
+      "url": "https://thecalderathrone.com/rights"
+    },
+    "illustrations-en": {
+      "bodyClasses": "illustrations-page is-untranslated is-ltr lang-en",
+      "bodyDir": "ltr",
+      "clientWidth": 1265,
+      "elements": {
+        "authorBio": null,
+        "authorBioP": null,
+        "contactDirect": null,
+        "contactForm": null,
+        "contactLabel": null
+      },
+      "htmlDir": "ltr",
+      "htmlLang": "en",
+      "name": "illustrations-en",
+      "overflowX": false,
+      "pairs": {
+        "adaptationHero": null,
+        "charactersHeader": null,
+        "illustrationsHeader": {
+          "a": {
+            "direction": "ltr",
+            "fontSize": "58.4px",
+            "letterSpacing": "normal",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "maxWidth": "100%",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "right": 1214.39,
+            "selector": ".book-illustrations-heading .page-title, .shared-page-header .page-title",
+            "text": "VISUAL PROTOTYPING",
+            "textAlign": "left",
+            "textAlignLast": "left",
+            "width": 1163.79,
+            "wordSpacing": "0px",
+            "x": 50.59
+          },
+          "b": {
+            "direction": "ltr",
+            "fontSize": "22.72px",
+            "letterSpacing": "normal",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "maxWidth": "1163.8px",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "right": 1214.39,
+            "selector": ".page-disclaimer",
+            "text": "This page presents conceptual visual development for The Caldera Throne. The novels are unpublished ",
+            "textAlign": "justify",
+            "textAlignLast": "left",
+            "width": 1163.79,
+            "wordSpacing": "0px",
+            "x": 50.59
+          },
+          "delta": {
+            "right": 0,
+            "width": 0,
+            "x": 0
+          }
+        },
+        "novelsBook": null
+      },
+      "scrollWidth": 1265,
+      "url": "https://thecalderathrone.com/illustrations"
+    },
+    "novels-ar": {
+      "bodyClasses": "novels-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl lang-ar",
+      "bodyDir": "rtl",
+      "clientWidth": 1265,
+      "elements": {
+        "authorBio": null,
+        "authorBioP": null,
+        "contactDirect": null,
+        "contactForm": null,
+        "contactLabel": null
+      },
+      "htmlDir": "rtl",
+      "htmlLang": "ar",
+      "name": "novels-ar",
+      "overflowX": false,
+      "pairs": {
+        "adaptationHero": null,
+        "charactersHeader": null,
+        "illustrationsHeader": null,
+        "novelsBook": {
+          "a": {
+            "direction": "rtl",
+            "fontSize": "32.2575px",
+            "letterSpacing": "normal",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "maxWidth": "100%",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "right": 1132.74,
+            "selector": ".book-copy h3",
+            "text": "THE STILL AND THE BURNING",
+            "textAlign": "right",
+            "textAlignLast": "right",
+            "width": 1000.81,
+            "wordSpacing": "0px",
+            "x": 131.93
+          },
+          "b": {
+            "direction": "rtl",
+            "fontSize": "24px",
+            "letterSpacing": "normal",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "maxWidth": "none",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "right": 1132.74,
+            "selector": ".book-copy p",
+            "text": "الكتاب الأول من مملكة فوهة البركان",
+            "textAlign": "right",
+            "textAlignLast": "auto",
+            "width": 1000.81,
+            "wordSpacing": "0px",
+            "x": 131.93
+          },
+          "delta": {
+            "right": 0,
+            "width": 0,
+            "x": 0
+          }
+        }
+      },
+      "scrollWidth": 1265,
+      "url": "https://thecalderathrone.com/novels?_x_tr_tl=ar"
+    },
+    "characters-ar": {
+      "bodyClasses": "characters-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl lang-ar",
+      "bodyDir": "rtl",
+      "clientWidth": 1265,
+      "elements": {
+        "authorBio": null,
+        "authorBioP": null,
+        "contactDirect": null,
+        "contactForm": null,
+        "contactLabel": null
+      },
+      "htmlDir": "rtl",
+      "htmlLang": "ar",
+      "name": "characters-ar",
+      "overflowX": false,
+      "pairs": {
+        "adaptationHero": null,
+        "charactersHeader": {
+          "a": {
+            "direction": "rtl",
+            "fontSize": "53.13px",
+            "letterSpacing": "normal",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "maxWidth": "100%",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "right": 1178.02,
+            "selector": ".shared-page-header .page-title",
+            "text": "الشخصيات",
+            "textAlign": "right",
+            "textAlignLast": "right",
+            "width": 1091.38,
+            "wordSpacing": "0px",
+            "x": 86.65
+          },
+          "b": {
+            "direction": "rtl",
+            "fontSize": "16.951px",
+            "letterSpacing": "normal",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "maxWidth": "100%",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "right": 1178.02,
+            "selector": ".characters-subtitle",
+            "text": "معرضٌ للحكام والناجين والمخططين الاستراتيجيين وصنّاع التغيير في الظل.",
+            "textAlign": "justify",
+            "textAlignLast": "right",
+            "width": 1091.38,
+            "wordSpacing": "0px",
+            "x": 86.65
+          },
+          "delta": {
+            "right": 0,
+            "width": 0,
+            "x": 0
+          }
+        },
+        "illustrationsHeader": null,
+        "novelsBook": null
+      },
+      "scrollWidth": 1265,
+      "url": "https://thecalderathrone.com/characters?_x_tr_tl=ar"
+    },
+    "adaptation-ar": {
+      "bodyClasses": "adaptation-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl lang-ar",
+      "bodyDir": "rtl",
+      "clientWidth": 1265,
+      "elements": {
+        "authorBio": null,
+        "authorBioP": null,
+        "contactDirect": null,
+        "contactForm": null,
+        "contactLabel": null
+      },
+      "htmlDir": "rtl",
+      "htmlLang": "ar",
+      "name": "adaptation-ar",
+      "overflowX": false,
+      "pairs": {
+        "adaptationHero": {
+          "a": {
+            "direction": "rtl",
+            "fontSize": "53.13px",
+            "letterSpacing": "normal",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "maxWidth": "100%",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "right": 1178.02,
+            "selector": ".adaptation-hero .page-title",
+            "text": "حقوق الاقتباس التلفزيوني والسينمائي",
+            "textAlign": "right",
+            "textAlignLast": "right",
+            "width": 1091.38,
+            "wordSpacing": "0px",
+            "x": 86.65
+          },
+          "b": {
+            "direction": "rtl",
+            "fontSize": "18.24px",
+            "letterSpacing": "normal",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "maxWidth": "100%",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "right": 1178.02,
+            "selector": ".adaptation-hero .hero-hook, .adaptation-hero p",
+            "text": "مملكة فوهة البركان مصممة لتلفزيون طويل النفس بطابع فاخر: عمل للبالغين، سياسي، سينمائي، ومحكوم بعواقب",
+            "textAlign": "justify",
+            "textAlignLast": "right",
+            "width": 1091.38,
+            "wordSpacing": "0px",
+            "x": 86.65
+          },
+          "delta": {
+            "right": 0,
+            "width": 0,
+            "x": 0
+          }
+        },
+        "charactersHeader": null,
+        "illustrationsHeader": {
+          "a": {
+            "direction": "rtl",
+            "fontSize": "53.13px",
+            "letterSpacing": "normal",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "maxWidth": "100%",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "right": 1178.02,
+            "selector": ".book-illustrations-heading .page-title, .shared-page-header .page-title",
+            "text": "حقوق الاقتباس التلفزيوني والسينمائي",
+            "textAlign": "right",
+            "textAlignLast": "right",
+            "width": 1091.38,
+            "wordSpacing": "0px",
+            "x": 86.65
+          },
+          "b": {
+            "direction": "rtl",
+            "fontSize": "16.951px",
+            "letterSpacing": "normal",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "maxWidth": "100%",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "right": 1178.02,
+            "selector": ".page-disclaimer",
+            "text": "مملكة فوهة البركان مصممة لتلفزيون طويل النفس بطابع فاخر: عمل للبالغين، سياسي، سينمائي، ومحكوم بعواقب",
+            "textAlign": "justify",
+            "textAlignLast": "right",
+            "width": 1091.38,
+            "wordSpacing": "0px",
+            "x": 86.65
+          },
+          "delta": {
+            "right": 0,
+            "width": 0,
+            "x": 0
+          }
+        },
+        "novelsBook": null
+      },
+      "scrollWidth": 1265,
+      "url": "https://thecalderathrone.com/adaptation?_x_tr_tl=ar"
+    },
+    "author-ar": {
+      "bodyClasses": "author-page author-page-final translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl lang-ar",
+      "bodyDir": "rtl",
+      "clientWidth": 1265,
+      "elements": {
+        "authorBio": {
+          "direction": "rtl",
+          "fontSize": "16px",
+          "letterSpacing": "normal",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "maxWidth": "1163.8px",
+          "paddingLeft": "30.36px",
+          "paddingRight": "30.36px",
+          "right": 1208.67,
+          "selector": ".author-final-bio",
+          "text": "نهاراً، يعمل مصطفى محمد الأحول في عالم المال شديد التعقيد؛ مهنة علّمته كيف تدور العجلات الهادئة للسل",
+          "textAlign": "right",
+          "textAlignLast": "auto",
+          "width": 784.17,
+          "wordSpacing": "0px",
+          "x": 424.5
+        },
+        "authorBioP": {
+          "direction": "rtl",
+          "fontSize": "22.72px",
+          "letterSpacing": "normal",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "maxWidth": "100%",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "right": 1177.65,
+          "selector": ".author-final-bio p",
+          "text": "نهاراً، يعمل مصطفى محمد الأحول في عالم المال شديد التعقيد؛ مهنة علّمته كيف تدور العجلات الهادئة للسل",
+          "textAlign": "justify",
+          "textAlignLast": "right",
+          "width": 722.13,
+          "wordSpacing": "0px",
+          "x": 455.52
+        },
+        "contactDirect": null,
+        "contactForm": null,
+        "contactLabel": null
+      },
+      "htmlDir": "rtl",
+      "htmlLang": "ar",
+      "name": "author-ar",
+      "overflowX": false,
+      "pairs": {
+        "adaptationHero": null,
+        "charactersHeader": null,
+        "illustrationsHeader": null,
+        "novelsBook": null
+      },
+      "scrollWidth": 1265,
+      "url": "https://thecalderathrone.com/author?_x_tr_tl=ar"
+    },
+    "rights-ar": {
+      "bodyClasses": "rights-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl lang-ar",
+      "bodyDir": "rtl",
+      "clientWidth": 1265,
+      "elements": {
+        "authorBio": null,
+        "authorBioP": null,
+        "contactDirect": {
+          "direction": "rtl",
+          "fontSize": "24px",
+          "letterSpacing": "normal",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "maxWidth": "100%",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "right": 1157.41,
+          "selector": ".contact-form .direct-inquiries",
+          "text": "للاستفسارات المباشرة: melahwal@hotmail.com",
+          "textAlign": "justify",
+          "textAlignLast": "right",
+          "width": 1050.15,
+          "wordSpacing": "0px",
+          "x": 107.26
+        },
+        "contactForm": {
+          "direction": "rtl",
+          "fontSize": "16px",
+          "letterSpacing": "normal",
+          "marginLeft": "24px",
+          "marginRight": "24px",
+          "maxWidth": "min(100% - 48px, 1164px)",
+          "paddingLeft": "32px",
+          "paddingRight": "32px",
+          "right": 1190.07,
+          "selector": ".contact-form",
+          "text": "الاسم البريد الإلكتروني الجهة / المؤسسة نوع الاستفسار اختر نوع الاستفسار تمثيل أدبي استفسار نشر استف",
+          "textAlign": "start",
+          "textAlignLast": "auto",
+          "width": 1115.48,
+          "wordSpacing": "0px",
+          "x": 74.59
+        },
+        "contactLabel": {
+          "direction": "rtl",
+          "fontSize": "12.16px",
+          "letterSpacing": "normal",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "maxWidth": "none",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "right": 1157.41,
+          "selector": ".contact-form label",
+          "text": "الاسم",
+          "textAlign": "right",
+          "textAlignLast": "auto",
+          "width": 516.07,
+          "wordSpacing": "0px",
+          "x": 641.33
+        }
+      },
+      "htmlDir": "rtl",
+      "htmlLang": "ar",
+      "name": "rights-ar",
+      "overflowX": false,
+      "pairs": {
+        "adaptationHero": null,
+        "charactersHeader": null,
+        "illustrationsHeader": null,
+        "novelsBook": null
+      },
+      "scrollWidth": 1265,
+      "url": "https://thecalderathrone.com/rights?_x_tr_tl=ar"
+    },
+    "illustrations-ar": {
+      "bodyClasses": "illustrations-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl lang-ar",
+      "bodyDir": "rtl",
+      "clientWidth": 1265,
+      "elements": {
+        "authorBio": null,
+        "authorBioP": null,
+        "contactDirect": null,
+        "contactForm": null,
+        "contactLabel": null
+      },
+      "htmlDir": "rtl",
+      "htmlLang": "ar",
+      "name": "illustrations-ar",
+      "overflowX": false,
+      "pairs": {
+        "adaptationHero": null,
+        "charactersHeader": null,
+        "illustrationsHeader": {
+          "a": {
+            "direction": "rtl",
+            "fontSize": "53.13px",
+            "letterSpacing": "normal",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "maxWidth": "100%",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "right": 1178.02,
+            "selector": ".book-illustrations-heading .page-title, .shared-page-header .page-title",
+            "text": "التطوير البصري",
+            "textAlign": "right",
+            "textAlignLast": "right",
+            "width": 1091.38,
+            "wordSpacing": "0px",
+            "x": 86.65
+          },
+          "b": {
+            "direction": "rtl",
+            "fontSize": "16.951px",
+            "letterSpacing": "normal",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "maxWidth": "100%",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "right": 1178.02,
+            "selector": ".page-disclaimer",
+            "text": "تعرض هذه الصفحة تطويراً بصرياً تصورياً لسلسلة مملكة فوهة البركان. الروايات أعمال غير منشورة قيد التط",
+            "textAlign": "justify",
+            "textAlignLast": "right",
+            "width": 1091.38,
+            "wordSpacing": "0px",
+            "x": 86.65
+          },
+          "delta": {
+            "right": 0,
+            "width": 0,
+            "x": 0
+          }
+        },
+        "novelsBook": null
+      },
+      "scrollWidth": 1265,
+      "url": "https://thecalderathrone.com/illustrations?_x_tr_tl=ar"
+    },
+    "novels-fr": {
+      "bodyClasses": "novels-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr lang-fr",
+      "bodyDir": "ltr",
+      "clientWidth": 1265,
+      "elements": {
+        "authorBio": null,
+        "authorBioP": null,
+        "contactDirect": null,
+        "contactForm": null,
+        "contactLabel": null
+      },
+      "htmlDir": "ltr",
+      "htmlLang": "fr",
+      "name": "novels-fr",
+      "overflowX": false,
+      "pairs": {
+        "adaptationHero": null,
+        "charactersHeader": null,
+        "illustrationsHeader": null,
+        "novelsBook": {
+          "a": {
+            "direction": "ltr",
+            "fontSize": "32.2575px",
+            "letterSpacing": "normal",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "maxWidth": "100%",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "right": 1061.05,
+            "selector": ".book-copy h3",
+            "text": "THE STILL AND THE BURNING",
+            "textAlign": "left",
+            "textAlignLast": "left",
+            "width": 857.13,
+            "wordSpacing": "0px",
+            "x": 203.93
+          },
+          "b": {
+            "direction": "ltr",
+            "fontSize": "12px",
+            "letterSpacing": "normal",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "maxWidth": "none",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "right": 1061.05,
+            "selector": ".book-copy p",
+            "text": "Book One of The Caldera Throne",
+            "textAlign": "left",
+            "textAlignLast": "auto",
+            "width": 857.13,
+            "wordSpacing": "0px",
+            "x": 203.93
+          },
+          "delta": {
+            "right": 0,
+            "width": 0,
+            "x": 0
+          }
+        }
+      },
+      "scrollWidth": 1265,
+      "url": "https://thecalderathrone.com/novels?_x_tr_tl=fr"
+    },
+    "characters-fr": {
+      "bodyClasses": "characters-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr lang-fr",
+      "bodyDir": "ltr",
+      "clientWidth": 1265,
+      "elements": {
+        "authorBio": null,
+        "authorBioP": null,
+        "contactDirect": null,
+        "contactForm": null,
+        "contactLabel": null
+      },
+      "htmlDir": "ltr",
+      "htmlLang": "fr",
+      "name": "characters-fr",
+      "overflowX": false,
+      "pairs": {
+        "adaptationHero": null,
+        "charactersHeader": {
+          "a": {
+            "direction": "ltr",
+            "fontSize": "53.13px",
+            "letterSpacing": "normal",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "maxWidth": "100%",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "right": 1154.02,
+            "selector": ".shared-page-header .page-title",
+            "text": "CHARACTERS",
+            "textAlign": "left",
+            "textAlignLast": "left",
+            "width": 1043.38,
+            "wordSpacing": "0px",
+            "x": 110.65
+          },
+          "b": {
+            "direction": "ltr",
+            "fontSize": "16.951px",
+            "letterSpacing": "normal",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "maxWidth": "100%",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "right": 1154.02,
+            "selector": ".characters-subtitle",
+            "text": "A gallery of rulers, survivors, tacticians, and quiet instruments of change.",
+            "textAlign": "justify",
+            "textAlignLast": "left",
+            "width": 1043.38,
+            "wordSpacing": "0px",
+            "x": 110.65
+          },
+          "delta": {
+            "right": 0,
+            "width": 0,
+            "x": 0
+          }
+        },
+        "illustrationsHeader": null,
+        "novelsBook": null
+      },
+      "scrollWidth": 1265,
+      "url": "https://thecalderathrone.com/characters?_x_tr_tl=fr"
+    },
+    "rights-fr": {
+      "bodyClasses": "rights-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr lang-fr",
+      "bodyDir": "ltr",
+      "clientWidth": 1265,
+      "elements": {
+        "authorBio": null,
+        "authorBioP": null,
+        "contactDirect": {
+          "direction": "ltr",
+          "fontSize": "16px",
+          "letterSpacing": "normal",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "maxWidth": "100%",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "right": 1157.41,
+          "selector": ".contact-form .direct-inquiries",
+          "text": "For direct inquiries: melahwal@hotmail.com",
+          "textAlign": "justify",
+          "textAlignLast": "left",
+          "width": 1050.15,
+          "wordSpacing": "0px",
+          "x": 107.26
+        },
+        "contactForm": {
+          "direction": "ltr",
+          "fontSize": "16px",
+          "letterSpacing": "normal",
+          "marginLeft": "24px",
+          "marginRight": "24px",
+          "maxWidth": "min(100% - 48px, 1164px)",
+          "paddingLeft": "32px",
+          "paddingRight": "32px",
+          "right": 1190.07,
+          "selector": ".contact-form",
+          "text": "Name Email Organization Inquiry Type Select inquiry type Literary representation Publishing inquiry ",
+          "textAlign": "start",
+          "textAlignLast": "auto",
+          "width": 1115.48,
+          "wordSpacing": "0px",
+          "x": 74.59
+        },
+        "contactLabel": {
+          "direction": "ltr",
+          "fontSize": "12.16px",
+          "letterSpacing": "normal",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "maxWidth": "none",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "right": 623.33,
+          "selector": ".contact-form label",
+          "text": "Name",
+          "textAlign": "left",
+          "textAlignLast": "auto",
+          "width": 516.07,
+          "wordSpacing": "0px",
+          "x": 107.26
+        }
+      },
+      "htmlDir": "ltr",
+      "htmlLang": "fr",
+      "name": "rights-fr",
+      "overflowX": false,
+      "pairs": {
+        "adaptationHero": null,
+        "charactersHeader": null,
+        "illustrationsHeader": null,
+        "novelsBook": null
+      },
+      "scrollWidth": 1265,
+      "url": "https://thecalderathrone.com/rights?_x_tr_tl=fr"
+    },
+    "adaptation-zh": {
+      "bodyClasses": "adaptation-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr lang-zh-cn",
+      "bodyDir": "ltr",
+      "clientWidth": 1265,
+      "elements": {
+        "authorBio": null,
+        "authorBioP": null,
+        "contactDirect": null,
+        "contactForm": null,
+        "contactLabel": null
+      },
+      "htmlDir": "ltr",
+      "htmlLang": "zh-cn",
+      "name": "adaptation-zh",
+      "overflowX": false,
+      "pairs": {
+        "adaptationHero": {
+          "a": {
+            "direction": "ltr",
+            "fontSize": "53.13px",
+            "letterSpacing": "normal",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "maxWidth": "100%",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "right": 1154.33,
+            "selector": ".adaptation-hero .page-title",
+            "text": "TV & SCREEN RIGHTS",
+            "textAlign": "left",
+            "textAlignLast": "left",
+            "width": 1043.69,
+            "wordSpacing": "0px",
+            "x": 110.65
+          },
+          "b": {
+            "direction": "ltr",
+            "fontSize": "16px",
+            "letterSpacing": "normal",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "maxWidth": "100%",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "right": 1154.33,
+            "selector": ".adaptation-hero .hero-hook, .adaptation-hero p",
+            "text": "THE CALDERA THRONE is designed for long-form premium television: adult, political, cinematic, and dr",
+            "textAlign": "justify",
+            "textAlignLast": "left",
+            "width": 1043.69,
+            "wordSpacing": "0px",
+            "x": 110.65
+          },
+          "delta": {
+            "right": 0,
+            "width": 0,
+            "x": 0
+          }
+        },
+        "charactersHeader": null,
+        "illustrationsHeader": {
+          "a": {
+            "direction": "ltr",
+            "fontSize": "53.13px",
+            "letterSpacing": "normal",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "maxWidth": "100%",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "right": 1154.33,
+            "selector": ".book-illustrations-heading .page-title, .shared-page-header .page-title",
+            "text": "TV & SCREEN RIGHTS",
+            "textAlign": "left",
+            "textAlignLast": "left",
+            "width": 1043.69,
+            "wordSpacing": "0px",
+            "x": 110.65
+          },
+          "b": {
+            "direction": "ltr",
+            "fontSize": "16.951px",
+            "letterSpacing": "normal",
+            "marginLeft": "0px",
+            "marginRight": "0px",
+            "maxWidth": "100%",
+            "paddingLeft": "0px",
+            "paddingRight": "0px",
+            "right": 1154.33,
+            "selector": ".page-disclaimer",
+            "text": "Adaptation rights are presented for discussion only. No television series, film, screen production, ",
+            "textAlign": "justify",
+            "textAlignLast": "left",
+            "width": 1043.69,
+            "wordSpacing": "0px",
+            "x": 110.65
+          },
+          "delta": {
+            "right": 0,
+            "width": 0,
+            "x": 0
+          }
+        },
+        "novelsBook": null
+      },
+      "scrollWidth": 1265,
+      "url": "https://thecalderathrone.com/adaptation?_x_tr_tl=zh-CN"
+    },
+    "author-zh": {
+      "bodyClasses": "author-page author-page-final translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr lang-zh-cn",
+      "bodyDir": "ltr",
+      "clientWidth": 1265,
+      "elements": {
+        "authorBio": {
+          "direction": "ltr",
+          "fontSize": "16px",
+          "letterSpacing": "normal",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "maxWidth": "min(100% - 48px, 1164px)",
+          "paddingLeft": "30.36px",
+          "paddingRight": "30.36px",
+          "right": 816.17,
+          "selector": ".author-final-bio",
+          "text": "By day, Mustafa EL Ahwal works in the intricate world of finance — a career that taught him how the ",
+          "textAlign": "start",
+          "textAlignLast": "auto",
+          "width": 736.17,
+          "wordSpacing": "0px",
+          "x": 80
+        },
+        "authorBioP": {
+          "direction": "ltr",
+          "fontSize": "22.72px",
+          "letterSpacing": "normal",
+          "marginLeft": "0px",
+          "marginRight": "0px",
+          "maxWidth": "100%",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "right": 785.15,
+          "selector": ".author-final-bio p",
+          "text": "By day, Mustafa EL Ahwal works in the intricate world of finance — a career that taught him how the ",
+          "textAlign": "justify",
+          "textAlignLast": "left",
+          "width": 674.13,
+          "wordSpacing": "0px",
+          "x": 111.02
+        },
+        "contactDirect": null,
+        "contactForm": null,
+        "contactLabel": null
+      },
+      "htmlDir": "ltr",
+      "htmlLang": "zh-cn",
+      "name": "author-zh",
+      "overflowX": false,
+      "pairs": {
+        "adaptationHero": null,
+        "charactersHeader": null,
+        "illustrationsHeader": null,
+        "novelsBook": null
+      },
+      "scrollWidth": 1265,
+      "url": "https://thecalderathrone.com/author?_x_tr_tl=zh-CN"
+    }
+  },
+  "illustrations": {
+    "english": {
+      "cards": [
+        {
+          "dataBook": "0",
+          "text": "Book 1 The Still and the Burning"
+        },
+        {
+          "dataBook": "1",
+          "text": "Book 2 The Empire of Ledgers"
+        },
+        {
+          "dataBook": "2",
+          "text": "Book 3 What the Mountain Kept"
+        },
+        {
+          "dataBook": "3",
+          "text": "Book 4 The Imperial Capital"
+        }
+      ],
+      "failures": []
+    },
+    "arabic": {
+      "cards": [
+        {
+          "dataBook": "0",
+          "text": "الكتاب الأول The Still and the Burning"
+        },
+        {
+          "dataBook": "1",
+          "text": "الكتاب الثاني The Empire of Ledgers"
+        },
+        {
+          "dataBook": "2",
+          "text": "الكتاب الثالث What the Mountain Kept"
+        },
+        {
+          "dataBook": "3",
+          "text": "الكتاب الرابع The Imperial Capital"
+        }
+      ],
+      "failures": []
+    },
+    "french": {
+      "cards": [
+        {
+          "dataBook": "0",
+          "text": "Book 1 The Still and the Burning"
+        },
+        {
+          "dataBook": "1",
+          "text": "Book 2 The Empire of Ledgers"
+        },
+        {
+          "dataBook": "2",
+          "text": "Book 3 What the Mountain Kept"
+        },
+        {
+          "dataBook": "3",
+          "text": "Book 4 The Imperial Capital"
+        }
+      ],
+      "failures": []
+    }
+  }
+}
