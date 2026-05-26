@@ -270,6 +270,19 @@ Artifact:
 
 `final-translation-boundary-correction-screenshots/local-english-illustrations-safety.json`
 
+Post-live English checks also passed on:
+
+- `https://thecalderathrone.com/novels`
+- `https://thecalderathrone.com/characters`
+- `https://thecalderathrone.com/adaptation`
+- `https://thecalderathrone.com/author`
+- `https://thecalderathrone.com/rights`
+- `https://thecalderathrone.com/illustrations`
+
+Post-live artifact:
+
+`final-translation-boundary-correction-screenshots/post-live-english-regression-safety.json`
+
 ## 14. Illustrations Safety Result
 
 Illustrations passed in:
@@ -280,6 +293,9 @@ Illustrations passed in:
 - hosted preview English
 - hosted preview Arabic `translate.goog`
 - hosted preview French `translate.goog`
+- live English
+- live Arabic `translate.goog`
+- live French `translate.goog`
 
 Validated:
 
@@ -292,6 +308,10 @@ Validated:
 Hosted preview artifact:
 
 `final-translation-boundary-correction-screenshots/preview-illustrations-interaction-safety.json`
+
+Post-live artifact:
+
+`final-translation-boundary-correction-screenshots/post-live-illustrations-interaction-safety.json`
 
 ## 14A. Hosted Preview Validation
 
@@ -331,6 +351,43 @@ Hosted preview boundary artifact:
 
 `final-translation-boundary-correction-screenshots/preview-google-translate-boundary-acceptance.json`
 
+## 14B. Post-Live Validation
+
+Production deployment:
+
+- Production branch: `main`
+- Source commit deployed first: `bdbb791`
+- Cloudflare Pages production check: success
+- Live domain checked: `https://thecalderathrone.com`
+- Actual translated proxy host checked: `https://thecalderathrone-com.translate.goog`
+
+Mandatory post-live boundary gate:
+
+| Page/check | Language | Result |
+|---|---:|---:|
+| novels header | Arabic RTL | Pass |
+| characters header | Arabic RTL | Pass |
+| adaptation header | Arabic RTL | Pass |
+| author heading | Arabic RTL | Pass |
+| author bio paragraphs | Arabic RTL | Pass |
+| rights header | Arabic RTL | Pass |
+| illustrations intro | Arabic RTL | Pass |
+| characters header | French LTR | Pass |
+| characters header | Italian LTR | Pass |
+| rights header | Italian LTR | Pass |
+
+Post-live measured result:
+
+- Unframed translated section headers: heading/paragraph edge difference `0px`.
+- Framed panels: sibling paragraph edges matched; inner readable width remained above the `85%` acceptance threshold.
+- Arabic direction: `rtl`.
+- LTR translated direction: `ltr`.
+- No post-live horizontal overflow was detected in the checked pages.
+
+Post-live boundary artifact:
+
+`final-translation-boundary-correction-screenshots/post-live-google-translate-boundary-acceptance.json`
+
 ## 15. Remaining Limitations
 
 - Google Translate may inject wrappers around text nodes.
@@ -340,18 +397,23 @@ Hosted preview boundary artifact:
 
 ## 16. Production Deployment Status
 
-Status at preview validation: not yet deployed.
+Live deployment was performed after local and hosted preview acceptance gates passed.
 
-Next required steps:
+Deployment details:
 
-1. Commit preview validation artifacts.
-2. Push the updated preview branch for traceability.
-3. Push `main` only because local and hosted preview acceptance gates passed.
-4. Validate production after Cloudflare completes the production deployment.
+- Code fix commit: `ee5fc2d Force translated text to shared reading boundaries`
+- Preview evidence commit: `bdbb791 Document final translation boundary preview validation`
+- `main` push: completed by fast-forward only
+- Cloudflare production deployment: success for `bdbb791`
+- DNS settings: untouched
+- Cloudflare production settings: untouched
+- Force push: not used
+
+This report was then updated with post-live validation evidence.
 
 ## 17. Exact Git Status
 
-Status at report creation:
+Status at report creation before the first commit:
 
 ```text
 ## phase-17-final-translation-boundary-correction-live
@@ -366,4 +428,14 @@ Status at report creation:
  M world.html
 ?? CALDERA_THRONE_PHASE_17_FINAL_TRANSLATION_BOUNDARY_CORRECTION_REPORT_2026-05-26.md
 ?? final-translation-boundary-correction-screenshots/
+```
+
+Status after post-live validation update, before the final report-evidence commit:
+
+```text
+## main...origin/main
+ M CALDERA_THRONE_PHASE_17_FINAL_TRANSLATION_BOUNDARY_CORRECTION_REPORT_2026-05-26.md
+?? final-translation-boundary-correction-screenshots/post-live-english-regression-safety.json
+?? final-translation-boundary-correction-screenshots/post-live-google-translate-boundary-acceptance.json
+?? final-translation-boundary-correction-screenshots/post-live-illustrations-interaction-safety.json
 ```

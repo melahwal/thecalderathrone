@@ -1,0 +1,2043 @@
+{
+  "generatedAt": "2026-05-26T21:07:47.794Z",
+  "liveBaseUrl": "https://thecalderathrone.com",
+  "liveProxyBaseUrl": "https://thecalderathrone-com.translate.goog",
+  "productionCommit": "bdbb791e2e4a9356a965342f726d2b4bb7ac2b85",
+  "allPassed": true,
+  "results": [
+    {
+      "label": "live-english",
+      "url": "https://thecalderathrone.com/illustrations?phase17=1779829565401",
+      "pageUrl": "https://thecalderathrone.com/illustrations?phase17=1779829565401",
+      "start": {
+        "bodyClass": "illustrations-page is-untranslated is-ltr lang-en",
+        "bodyDir": "ltr",
+        "cardCount": 4,
+        "href": "https://thecalderathrone.com/illustrations?phase17=1779829565401",
+        "htmlDir": "ltr",
+        "label": "live-english-start",
+        "overflowX": false,
+        "progress": "1 of 1",
+        "selectionHidden": false,
+        "status": null,
+        "viewerHidden": true,
+        "visibleImageCount": 0,
+        "visibleImages": []
+      },
+      "books": [
+        {
+          "book": 1,
+          "opened": {
+            "bodyClass": "illustrations-page is-untranslated is-ltr lang-en",
+            "bodyDir": "ltr",
+            "cardCount": 4,
+            "href": "https://thecalderathrone.com/illustrations?phase17=1779829565401",
+            "htmlDir": "ltr",
+            "label": "live-english-book-1-opened",
+            "overflowX": false,
+            "progress": "1–2 of 47",
+            "selectionHidden": true,
+            "status": "Book 1 — The Still and the Burning, images 1 to 2 of 47",
+            "viewerHidden": false,
+            "visibleImageCount": 2,
+            "visibleImages": [
+              {
+                "naturalHeight": 1402,
+                "naturalWidth": 1122,
+                "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/book1-001-title-page.webp"
+              },
+              {
+                "naturalHeight": 1402,
+                "naturalWidth": 1122,
+                "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/book1-002-opening-scene.webp"
+              }
+            ]
+          },
+          "controls": {
+            "nextResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterNext": {
+              "bodyClass": "illustrations-page is-untranslated is-ltr lang-en",
+              "bodyDir": "ltr",
+              "cardCount": 4,
+              "href": "https://thecalderathrone.com/illustrations?phase17=1779829565401",
+              "htmlDir": "ltr",
+              "label": "live-english-book-1-after-next",
+              "overflowX": false,
+              "progress": "3–4 of 47",
+              "selectionHidden": true,
+              "status": "Book 1 — The Still and the Burning, images 3 to 4 of 47",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1024,
+                  "naturalWidth": 1536,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/book1-003-scene-03.webp"
+                },
+                {
+                  "naturalHeight": 1026,
+                  "naturalWidth": 1533,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/book1-004-scene-04.webp"
+                }
+              ]
+            },
+            "prevResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterPrev": {
+              "bodyClass": "illustrations-page is-untranslated is-ltr lang-en",
+              "bodyDir": "ltr",
+              "cardCount": 4,
+              "href": "https://thecalderathrone.com/illustrations?phase17=1779829565401",
+              "htmlDir": "ltr",
+              "label": "live-english-book-1-after-prev",
+              "overflowX": false,
+              "progress": "1–2 of 47",
+              "selectionHidden": true,
+              "status": "Book 1 — The Still and the Burning, images 1 to 2 of 47",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/book1-001-title-page.webp"
+                },
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/book1-002-opening-scene.webp"
+                }
+              ]
+            },
+            "lastResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterLast": {
+              "bodyClass": "illustrations-page is-untranslated is-ltr lang-en",
+              "bodyDir": "ltr",
+              "cardCount": 4,
+              "href": "https://thecalderathrone.com/illustrations?phase17=1779829565401",
+              "htmlDir": "ltr",
+              "label": "live-english-book-1-after-last",
+              "overflowX": false,
+              "progress": "47 of 47",
+              "selectionHidden": true,
+              "status": "Book 1 — The Still and the Burning, image 47 of 47",
+              "viewerHidden": false,
+              "visibleImageCount": 1,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/book1-047-last-illustration.webp"
+                }
+              ]
+            },
+            "firstResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterFirst": {
+              "bodyClass": "illustrations-page is-untranslated is-ltr lang-en",
+              "bodyDir": "ltr",
+              "cardCount": 4,
+              "href": "https://thecalderathrone.com/illustrations?phase17=1779829565401",
+              "htmlDir": "ltr",
+              "label": "live-english-book-1-after-first",
+              "overflowX": false,
+              "progress": "1–2 of 47",
+              "selectionHidden": true,
+              "status": "Book 1 — The Still and the Burning, images 1 to 2 of 47",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/book1-001-title-page.webp"
+                },
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/book1-002-opening-scene.webp"
+                }
+              ]
+            }
+          },
+          "returned": {
+            "bodyClass": "illustrations-page is-untranslated is-ltr lang-en",
+            "bodyDir": "ltr",
+            "cardCount": 4,
+            "href": "https://thecalderathrone.com/illustrations?phase17=1779829565401",
+            "htmlDir": "ltr",
+            "label": "live-english-book-1-returned",
+            "overflowX": false,
+            "progress": "1–2 of 47",
+            "selectionHidden": false,
+            "status": "Book 1 — The Still and the Burning, images 1 to 2 of 47",
+            "viewerHidden": true,
+            "visibleImageCount": 0,
+            "visibleImages": []
+          }
+        },
+        {
+          "book": 2,
+          "opened": {
+            "bodyClass": "illustrations-page is-untranslated is-ltr lang-en",
+            "bodyDir": "ltr",
+            "cardCount": 4,
+            "href": "https://thecalderathrone.com/illustrations?phase17=1779829565401",
+            "htmlDir": "ltr",
+            "label": "live-english-book-2-opened",
+            "overflowX": false,
+            "progress": "1–2 of 34",
+            "selectionHidden": true,
+            "status": "Book 2 — The Empire of Ledgers, images 1 to 2 of 34",
+            "viewerHidden": false,
+            "visibleImageCount": 2,
+            "visibleImages": [
+              {
+                "naturalHeight": 1402,
+                "naturalWidth": 1122,
+                "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b2_main_02.webp"
+              },
+              {
+                "naturalHeight": 1023,
+                "naturalWidth": 1537,
+                "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b2_01.webp"
+              }
+            ]
+          },
+          "controls": {
+            "nextResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterNext": {
+              "bodyClass": "illustrations-page is-untranslated is-ltr lang-en",
+              "bodyDir": "ltr",
+              "cardCount": 4,
+              "href": "https://thecalderathrone.com/illustrations?phase17=1779829565401",
+              "htmlDir": "ltr",
+              "label": "live-english-book-2-after-next",
+              "overflowX": false,
+              "progress": "3–4 of 34",
+              "selectionHidden": true,
+              "status": "Book 2 — The Empire of Ledgers, images 3 to 4 of 34",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1024,
+                  "naturalWidth": 1536,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b2_02.webp"
+                },
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b2_03.webp"
+                }
+              ]
+            },
+            "prevResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterPrev": {
+              "bodyClass": "illustrations-page is-untranslated is-ltr lang-en",
+              "bodyDir": "ltr",
+              "cardCount": 4,
+              "href": "https://thecalderathrone.com/illustrations?phase17=1779829565401",
+              "htmlDir": "ltr",
+              "label": "live-english-book-2-after-prev",
+              "overflowX": false,
+              "progress": "1–2 of 34",
+              "selectionHidden": true,
+              "status": "Book 2 — The Empire of Ledgers, images 1 to 2 of 34",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b2_main_02.webp"
+                },
+                {
+                  "naturalHeight": 1023,
+                  "naturalWidth": 1537,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b2_01.webp"
+                }
+              ]
+            },
+            "lastResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterLast": {
+              "bodyClass": "illustrations-page is-untranslated is-ltr lang-en",
+              "bodyDir": "ltr",
+              "cardCount": 4,
+              "href": "https://thecalderathrone.com/illustrations?phase17=1779829565401",
+              "htmlDir": "ltr",
+              "label": "live-english-book-2-after-last",
+              "overflowX": false,
+              "progress": "33–34 of 34",
+              "selectionHidden": true,
+              "status": "Book 2 — The Empire of Ledgers, images 33 to 34 of 34",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b2_32.webp"
+                },
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b2_33.webp"
+                }
+              ]
+            },
+            "firstResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterFirst": {
+              "bodyClass": "illustrations-page is-untranslated is-ltr lang-en",
+              "bodyDir": "ltr",
+              "cardCount": 4,
+              "href": "https://thecalderathrone.com/illustrations?phase17=1779829565401",
+              "htmlDir": "ltr",
+              "label": "live-english-book-2-after-first",
+              "overflowX": false,
+              "progress": "1–2 of 34",
+              "selectionHidden": true,
+              "status": "Book 2 — The Empire of Ledgers, images 1 to 2 of 34",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b2_main_02.webp"
+                },
+                {
+                  "naturalHeight": 1023,
+                  "naturalWidth": 1537,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b2_01.webp"
+                }
+              ]
+            }
+          },
+          "returned": {
+            "bodyClass": "illustrations-page is-untranslated is-ltr lang-en",
+            "bodyDir": "ltr",
+            "cardCount": 4,
+            "href": "https://thecalderathrone.com/illustrations?phase17=1779829565401",
+            "htmlDir": "ltr",
+            "label": "live-english-book-2-returned",
+            "overflowX": false,
+            "progress": "1–2 of 34",
+            "selectionHidden": false,
+            "status": "Book 2 — The Empire of Ledgers, images 1 to 2 of 34",
+            "viewerHidden": true,
+            "visibleImageCount": 0,
+            "visibleImages": []
+          }
+        },
+        {
+          "book": 3,
+          "opened": {
+            "bodyClass": "illustrations-page is-untranslated is-ltr lang-en",
+            "bodyDir": "ltr",
+            "cardCount": 4,
+            "href": "https://thecalderathrone.com/illustrations?phase17=1779829565401",
+            "htmlDir": "ltr",
+            "label": "live-english-book-3-opened",
+            "overflowX": false,
+            "progress": "1–2 of 36",
+            "selectionHidden": true,
+            "status": "Book 3 — What the Mountain Kept, images 1 to 2 of 36",
+            "viewerHidden": false,
+            "visibleImageCount": 2,
+            "visibleImages": [
+              {
+                "naturalHeight": 1086,
+                "naturalWidth": 1448,
+                "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b3_main.webp"
+              },
+              {
+                "naturalHeight": 1086,
+                "naturalWidth": 1448,
+                "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b3_01.webp"
+              }
+            ]
+          },
+          "controls": {
+            "nextResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterNext": {
+              "bodyClass": "illustrations-page is-untranslated is-ltr lang-en",
+              "bodyDir": "ltr",
+              "cardCount": 4,
+              "href": "https://thecalderathrone.com/illustrations?phase17=1779829565401",
+              "htmlDir": "ltr",
+              "label": "live-english-book-3-after-next",
+              "overflowX": false,
+              "progress": "3–4 of 36",
+              "selectionHidden": true,
+              "status": "Book 3 — What the Mountain Kept, images 3 to 4 of 36",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1086,
+                  "naturalWidth": 1448,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b3_02.webp"
+                },
+                {
+                  "naturalHeight": 1536,
+                  "naturalWidth": 1024,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b3_03.webp"
+                }
+              ]
+            },
+            "prevResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterPrev": {
+              "bodyClass": "illustrations-page is-untranslated is-ltr lang-en",
+              "bodyDir": "ltr",
+              "cardCount": 4,
+              "href": "https://thecalderathrone.com/illustrations?phase17=1779829565401",
+              "htmlDir": "ltr",
+              "label": "live-english-book-3-after-prev",
+              "overflowX": false,
+              "progress": "1–2 of 36",
+              "selectionHidden": true,
+              "status": "Book 3 — What the Mountain Kept, images 1 to 2 of 36",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1086,
+                  "naturalWidth": 1448,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b3_main.webp"
+                },
+                {
+                  "naturalHeight": 1086,
+                  "naturalWidth": 1448,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b3_01.webp"
+                }
+              ]
+            },
+            "lastResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterLast": {
+              "bodyClass": "illustrations-page is-untranslated is-ltr lang-en",
+              "bodyDir": "ltr",
+              "cardCount": 4,
+              "href": "https://thecalderathrone.com/illustrations?phase17=1779829565401",
+              "htmlDir": "ltr",
+              "label": "live-english-book-3-after-last",
+              "overflowX": false,
+              "progress": "35–36 of 36",
+              "selectionHidden": true,
+              "status": "Book 3 — What the Mountain Kept, images 35 to 36 of 36",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1086,
+                  "naturalWidth": 1448,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b3_34.webp"
+                },
+                {
+                  "naturalHeight": 1086,
+                  "naturalWidth": 1448,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b3_35.webp"
+                }
+              ]
+            },
+            "firstResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterFirst": {
+              "bodyClass": "illustrations-page is-untranslated is-ltr lang-en",
+              "bodyDir": "ltr",
+              "cardCount": 4,
+              "href": "https://thecalderathrone.com/illustrations?phase17=1779829565401",
+              "htmlDir": "ltr",
+              "label": "live-english-book-3-after-first",
+              "overflowX": false,
+              "progress": "1–2 of 36",
+              "selectionHidden": true,
+              "status": "Book 3 — What the Mountain Kept, images 1 to 2 of 36",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1086,
+                  "naturalWidth": 1448,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b3_main.webp"
+                },
+                {
+                  "naturalHeight": 1086,
+                  "naturalWidth": 1448,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b3_01.webp"
+                }
+              ]
+            }
+          },
+          "returned": {
+            "bodyClass": "illustrations-page is-untranslated is-ltr lang-en",
+            "bodyDir": "ltr",
+            "cardCount": 4,
+            "href": "https://thecalderathrone.com/illustrations?phase17=1779829565401",
+            "htmlDir": "ltr",
+            "label": "live-english-book-3-returned",
+            "overflowX": false,
+            "progress": "1–2 of 36",
+            "selectionHidden": false,
+            "status": "Book 3 — What the Mountain Kept, images 1 to 2 of 36",
+            "viewerHidden": true,
+            "visibleImageCount": 0,
+            "visibleImages": []
+          }
+        },
+        {
+          "book": 4,
+          "opened": {
+            "bodyClass": "illustrations-page is-untranslated is-ltr lang-en",
+            "bodyDir": "ltr",
+            "cardCount": 4,
+            "href": "https://thecalderathrone.com/illustrations?phase17=1779829565401",
+            "htmlDir": "ltr",
+            "label": "live-english-book-4-opened",
+            "overflowX": false,
+            "progress": "1–2 of 11",
+            "selectionHidden": true,
+            "status": "Book 4 — The Imperial Capital, images 1 to 2 of 11",
+            "viewerHidden": false,
+            "visibleImageCount": 2,
+            "visibleImages": [
+              {
+                "naturalHeight": 1402,
+                "naturalWidth": 1122,
+                "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b4_main_01.webp"
+              },
+              {
+                "naturalHeight": 1402,
+                "naturalWidth": 1122,
+                "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b4_01.webp"
+              }
+            ]
+          },
+          "controls": {
+            "nextResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterNext": {
+              "bodyClass": "illustrations-page is-untranslated is-ltr lang-en",
+              "bodyDir": "ltr",
+              "cardCount": 4,
+              "href": "https://thecalderathrone.com/illustrations?phase17=1779829565401",
+              "htmlDir": "ltr",
+              "label": "live-english-book-4-after-next",
+              "overflowX": false,
+              "progress": "3–4 of 11",
+              "selectionHidden": true,
+              "status": "Book 4 — The Imperial Capital, images 3 to 4 of 11",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b4_02.webp"
+                },
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b4_03.webp"
+                }
+              ]
+            },
+            "prevResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterPrev": {
+              "bodyClass": "illustrations-page is-untranslated is-ltr lang-en",
+              "bodyDir": "ltr",
+              "cardCount": 4,
+              "href": "https://thecalderathrone.com/illustrations?phase17=1779829565401",
+              "htmlDir": "ltr",
+              "label": "live-english-book-4-after-prev",
+              "overflowX": false,
+              "progress": "1–2 of 11",
+              "selectionHidden": true,
+              "status": "Book 4 — The Imperial Capital, images 1 to 2 of 11",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b4_main_01.webp"
+                },
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b4_01.webp"
+                }
+              ]
+            },
+            "lastResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterLast": {
+              "bodyClass": "illustrations-page is-untranslated is-ltr lang-en",
+              "bodyDir": "ltr",
+              "cardCount": 4,
+              "href": "https://thecalderathrone.com/illustrations?phase17=1779829565401",
+              "htmlDir": "ltr",
+              "label": "live-english-book-4-after-last",
+              "overflowX": false,
+              "progress": "11 of 11",
+              "selectionHidden": true,
+              "status": "Book 4 — The Imperial Capital, image 11 of 11",
+              "viewerHidden": false,
+              "visibleImageCount": 1,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b4_10.webp"
+                }
+              ]
+            },
+            "firstResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterFirst": {
+              "bodyClass": "illustrations-page is-untranslated is-ltr lang-en",
+              "bodyDir": "ltr",
+              "cardCount": 4,
+              "href": "https://thecalderathrone.com/illustrations?phase17=1779829565401",
+              "htmlDir": "ltr",
+              "label": "live-english-book-4-after-first",
+              "overflowX": false,
+              "progress": "1–2 of 11",
+              "selectionHidden": true,
+              "status": "Book 4 — The Imperial Capital, images 1 to 2 of 11",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b4_main_01.webp"
+                },
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b4_01.webp"
+                }
+              ]
+            }
+          },
+          "returned": {
+            "bodyClass": "illustrations-page is-untranslated is-ltr lang-en",
+            "bodyDir": "ltr",
+            "cardCount": 4,
+            "href": "https://thecalderathrone.com/illustrations?phase17=1779829565401",
+            "htmlDir": "ltr",
+            "label": "live-english-book-4-returned",
+            "overflowX": false,
+            "progress": "1–2 of 11",
+            "selectionHidden": false,
+            "status": "Book 4 — The Imperial Capital, images 1 to 2 of 11",
+            "viewerHidden": true,
+            "visibleImageCount": 0,
+            "visibleImages": []
+          }
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "label": "live-arabic-translate-goog",
+      "url": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar&phase17=1779829598459",
+      "pageUrl": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar&phase17=1779829598459",
+      "start": {
+        "bodyClass": "illustrations-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl google-proxy-page lang-ar",
+        "bodyDir": "rtl",
+        "cardCount": 4,
+        "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar&phase17=1779829598459",
+        "htmlDir": "rtl",
+        "label": "live-arabic-translate-goog-start",
+        "overflowX": false,
+        "progress": "1 of 1",
+        "selectionHidden": false,
+        "status": null,
+        "viewerHidden": true,
+        "visibleImageCount": 0,
+        "visibleImages": []
+      },
+      "books": [
+        {
+          "book": 1,
+          "opened": {
+            "bodyClass": "illustrations-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl google-proxy-page lang-ar",
+            "bodyDir": "rtl",
+            "cardCount": 4,
+            "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar&phase17=1779829598459",
+            "htmlDir": "rtl",
+            "label": "live-arabic-translate-goog-book-1-opened",
+            "overflowX": false,
+            "progress": "1–2 من 47",
+            "selectionHidden": true,
+            "status": "الكتاب الأول — The Still and the Burning ، الصور 1 إلى 2 من 47",
+            "viewerHidden": false,
+            "visibleImageCount": 2,
+            "visibleImages": [
+              {
+                "naturalHeight": 1402,
+                "naturalWidth": 1122,
+                "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/book1-001-title-page.webp"
+              },
+              {
+                "naturalHeight": 1402,
+                "naturalWidth": 1122,
+                "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/book1-002-opening-scene.webp"
+              }
+            ]
+          },
+          "controls": {
+            "nextResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterNext": {
+              "bodyClass": "illustrations-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl google-proxy-page lang-ar",
+              "bodyDir": "rtl",
+              "cardCount": 4,
+              "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar&phase17=1779829598459",
+              "htmlDir": "rtl",
+              "label": "live-arabic-translate-goog-book-1-after-next",
+              "overflowX": false,
+              "progress": "3–4 من 47",
+              "selectionHidden": true,
+              "status": "الكتاب الأول — The Still and the Burning، الصور 3 إلى 4 من 47",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1024,
+                  "naturalWidth": 1536,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/book1-003-scene-03.webp"
+                },
+                {
+                  "naturalHeight": 1026,
+                  "naturalWidth": 1533,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/book1-004-scene-04.webp"
+                }
+              ]
+            },
+            "prevResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterPrev": {
+              "bodyClass": "illustrations-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl google-proxy-page lang-ar",
+              "bodyDir": "rtl",
+              "cardCount": 4,
+              "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar&phase17=1779829598459",
+              "htmlDir": "rtl",
+              "label": "live-arabic-translate-goog-book-1-after-prev",
+              "overflowX": false,
+              "progress": "1–2 من 47",
+              "selectionHidden": true,
+              "status": "الكتاب الأول — The Still and the Burning، الصور 1 إلى 2 من 47",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/book1-001-title-page.webp"
+                },
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/book1-002-opening-scene.webp"
+                }
+              ]
+            },
+            "lastResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterLast": {
+              "bodyClass": "illustrations-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl google-proxy-page lang-ar",
+              "bodyDir": "rtl",
+              "cardCount": 4,
+              "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar&phase17=1779829598459",
+              "htmlDir": "rtl",
+              "label": "live-arabic-translate-goog-book-1-after-last",
+              "overflowX": false,
+              "progress": "47 من 47",
+              "selectionHidden": true,
+              "status": "الكتاب الأول — The Still and the Burning، الصورة 47 من 47",
+              "viewerHidden": false,
+              "visibleImageCount": 1,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/book1-047-last-illustration.webp"
+                }
+              ]
+            },
+            "firstResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterFirst": {
+              "bodyClass": "illustrations-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl google-proxy-page lang-ar",
+              "bodyDir": "rtl",
+              "cardCount": 4,
+              "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar&phase17=1779829598459",
+              "htmlDir": "rtl",
+              "label": "live-arabic-translate-goog-book-1-after-first",
+              "overflowX": false,
+              "progress": "1–2 من 47",
+              "selectionHidden": true,
+              "status": "الكتاب الأول — The Still and the Burning، الصور 1 إلى 2 من 47",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/book1-001-title-page.webp"
+                },
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/book1-002-opening-scene.webp"
+                }
+              ]
+            }
+          },
+          "returned": {
+            "bodyClass": "illustrations-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl google-proxy-page lang-ar",
+            "bodyDir": "rtl",
+            "cardCount": 4,
+            "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar&phase17=1779829598459",
+            "htmlDir": "rtl",
+            "label": "live-arabic-translate-goog-book-1-returned",
+            "overflowX": false,
+            "progress": "1–2 من 47",
+            "selectionHidden": false,
+            "status": "الكتاب الأول — The Still and the Burning ، الصور 1 إلى 2 من 47",
+            "viewerHidden": true,
+            "visibleImageCount": 0,
+            "visibleImages": []
+          }
+        },
+        {
+          "book": 2,
+          "opened": {
+            "bodyClass": "illustrations-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl google-proxy-page lang-ar",
+            "bodyDir": "rtl",
+            "cardCount": 4,
+            "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar&phase17=1779829598459",
+            "htmlDir": "rtl",
+            "label": "live-arabic-translate-goog-book-2-opened",
+            "overflowX": false,
+            "progress": "1–2 من 34",
+            "selectionHidden": true,
+            "status": "الكتاب الثاني — The Empire of Ledgers ، الصور 1 إلى 2 من 34",
+            "viewerHidden": false,
+            "visibleImageCount": 2,
+            "visibleImages": [
+              {
+                "naturalHeight": 1402,
+                "naturalWidth": 1122,
+                "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b2_main_02.webp"
+              },
+              {
+                "naturalHeight": 1023,
+                "naturalWidth": 1537,
+                "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b2_01.webp"
+              }
+            ]
+          },
+          "controls": {
+            "nextResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterNext": {
+              "bodyClass": "illustrations-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl google-proxy-page lang-ar",
+              "bodyDir": "rtl",
+              "cardCount": 4,
+              "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar&phase17=1779829598459",
+              "htmlDir": "rtl",
+              "label": "live-arabic-translate-goog-book-2-after-next",
+              "overflowX": false,
+              "progress": "3–4 من 34",
+              "selectionHidden": true,
+              "status": "الكتاب الثاني — The Empire of Ledgers، الصور 3 إلى 4 من 34",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1024,
+                  "naturalWidth": 1536,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b2_02.webp"
+                },
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b2_03.webp"
+                }
+              ]
+            },
+            "prevResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterPrev": {
+              "bodyClass": "illustrations-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl google-proxy-page lang-ar",
+              "bodyDir": "rtl",
+              "cardCount": 4,
+              "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar&phase17=1779829598459",
+              "htmlDir": "rtl",
+              "label": "live-arabic-translate-goog-book-2-after-prev",
+              "overflowX": false,
+              "progress": "1–2 من 34",
+              "selectionHidden": true,
+              "status": "الكتاب الثاني — The Empire of Ledgers، الصور 1 إلى 2 من 34",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b2_main_02.webp"
+                },
+                {
+                  "naturalHeight": 1023,
+                  "naturalWidth": 1537,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b2_01.webp"
+                }
+              ]
+            },
+            "lastResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterLast": {
+              "bodyClass": "illustrations-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl google-proxy-page lang-ar",
+              "bodyDir": "rtl",
+              "cardCount": 4,
+              "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar&phase17=1779829598459",
+              "htmlDir": "rtl",
+              "label": "live-arabic-translate-goog-book-2-after-last",
+              "overflowX": false,
+              "progress": "33–34 من 34",
+              "selectionHidden": true,
+              "status": "الكتاب الثاني — The Empire of Ledgers، الصور 33 إلى 34 من 34",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b2_32.webp"
+                },
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b2_33.webp"
+                }
+              ]
+            },
+            "firstResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterFirst": {
+              "bodyClass": "illustrations-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl google-proxy-page lang-ar",
+              "bodyDir": "rtl",
+              "cardCount": 4,
+              "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar&phase17=1779829598459",
+              "htmlDir": "rtl",
+              "label": "live-arabic-translate-goog-book-2-after-first",
+              "overflowX": false,
+              "progress": "1–2 من 34",
+              "selectionHidden": true,
+              "status": "الكتاب الثاني — The Empire of Ledgers، الصور 1 إلى 2 من 34",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b2_main_02.webp"
+                },
+                {
+                  "naturalHeight": 1023,
+                  "naturalWidth": 1537,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b2_01.webp"
+                }
+              ]
+            }
+          },
+          "returned": {
+            "bodyClass": "illustrations-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl google-proxy-page lang-ar",
+            "bodyDir": "rtl",
+            "cardCount": 4,
+            "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar&phase17=1779829598459",
+            "htmlDir": "rtl",
+            "label": "live-arabic-translate-goog-book-2-returned",
+            "overflowX": false,
+            "progress": "1–2 من 34",
+            "selectionHidden": false,
+            "status": "الكتاب الثاني — The Empire of Ledgers ، الصور 1 إلى 2 من 34",
+            "viewerHidden": true,
+            "visibleImageCount": 0,
+            "visibleImages": []
+          }
+        },
+        {
+          "book": 3,
+          "opened": {
+            "bodyClass": "illustrations-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl google-proxy-page lang-ar",
+            "bodyDir": "rtl",
+            "cardCount": 4,
+            "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar&phase17=1779829598459",
+            "htmlDir": "rtl",
+            "label": "live-arabic-translate-goog-book-3-opened",
+            "overflowX": false,
+            "progress": "1–2 من 36",
+            "selectionHidden": true,
+            "status": "الكتاب الثالث — What the Mountain Kept، الصور 1 إلى 2 من 36",
+            "viewerHidden": false,
+            "visibleImageCount": 2,
+            "visibleImages": [
+              {
+                "naturalHeight": 1086,
+                "naturalWidth": 1448,
+                "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b3_main.webp"
+              },
+              {
+                "naturalHeight": 1086,
+                "naturalWidth": 1448,
+                "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b3_01.webp"
+              }
+            ]
+          },
+          "controls": {
+            "nextResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterNext": {
+              "bodyClass": "illustrations-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl google-proxy-page lang-ar",
+              "bodyDir": "rtl",
+              "cardCount": 4,
+              "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar&phase17=1779829598459",
+              "htmlDir": "rtl",
+              "label": "live-arabic-translate-goog-book-3-after-next",
+              "overflowX": false,
+              "progress": "3–4 من 36",
+              "selectionHidden": true,
+              "status": "الكتاب الثالث — What the Mountain Kept، الصور 3 إلى 4 من 36",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1086,
+                  "naturalWidth": 1448,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b3_02.webp"
+                },
+                {
+                  "naturalHeight": 1536,
+                  "naturalWidth": 1024,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b3_03.webp"
+                }
+              ]
+            },
+            "prevResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterPrev": {
+              "bodyClass": "illustrations-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl google-proxy-page lang-ar",
+              "bodyDir": "rtl",
+              "cardCount": 4,
+              "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar&phase17=1779829598459",
+              "htmlDir": "rtl",
+              "label": "live-arabic-translate-goog-book-3-after-prev",
+              "overflowX": false,
+              "progress": "1–2 من 36",
+              "selectionHidden": true,
+              "status": "الكتاب الثالث — What the Mountain Kept، الصور 1 إلى 2 من 36",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1086,
+                  "naturalWidth": 1448,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b3_main.webp"
+                },
+                {
+                  "naturalHeight": 1086,
+                  "naturalWidth": 1448,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b3_01.webp"
+                }
+              ]
+            },
+            "lastResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterLast": {
+              "bodyClass": "illustrations-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl google-proxy-page lang-ar",
+              "bodyDir": "rtl",
+              "cardCount": 4,
+              "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar&phase17=1779829598459",
+              "htmlDir": "rtl",
+              "label": "live-arabic-translate-goog-book-3-after-last",
+              "overflowX": false,
+              "progress": "35–36 من 36",
+              "selectionHidden": true,
+              "status": "الكتاب الثالث — What the Mountain Kept، الصور 35 إلى 36 من 36",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1086,
+                  "naturalWidth": 1448,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b3_34.webp"
+                },
+                {
+                  "naturalHeight": 1086,
+                  "naturalWidth": 1448,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b3_35.webp"
+                }
+              ]
+            },
+            "firstResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterFirst": {
+              "bodyClass": "illustrations-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl google-proxy-page lang-ar",
+              "bodyDir": "rtl",
+              "cardCount": 4,
+              "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar&phase17=1779829598459",
+              "htmlDir": "rtl",
+              "label": "live-arabic-translate-goog-book-3-after-first",
+              "overflowX": false,
+              "progress": "1–2 من 36",
+              "selectionHidden": true,
+              "status": "الكتاب الثالث — What the Mountain Kept، الصور 1 إلى 2 من 36",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1086,
+                  "naturalWidth": 1448,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b3_main.webp"
+                },
+                {
+                  "naturalHeight": 1086,
+                  "naturalWidth": 1448,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b3_01.webp"
+                }
+              ]
+            }
+          },
+          "returned": {
+            "bodyClass": "illustrations-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl google-proxy-page lang-ar",
+            "bodyDir": "rtl",
+            "cardCount": 4,
+            "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar&phase17=1779829598459",
+            "htmlDir": "rtl",
+            "label": "live-arabic-translate-goog-book-3-returned",
+            "overflowX": false,
+            "progress": "1–2 من 36",
+            "selectionHidden": false,
+            "status": "الكتاب الثالث — What the Mountain Kept ، الصور 1 إلى 2 من 36",
+            "viewerHidden": true,
+            "visibleImageCount": 0,
+            "visibleImages": []
+          }
+        },
+        {
+          "book": 4,
+          "opened": {
+            "bodyClass": "illustrations-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl google-proxy-page lang-ar",
+            "bodyDir": "rtl",
+            "cardCount": 4,
+            "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar&phase17=1779829598459",
+            "htmlDir": "rtl",
+            "label": "live-arabic-translate-goog-book-4-opened",
+            "overflowX": false,
+            "progress": "1–2 من 11",
+            "selectionHidden": true,
+            "status": "الكتاب الرابع — The Imperial Capital، الصور 1 إلى 2 من 11",
+            "viewerHidden": false,
+            "visibleImageCount": 2,
+            "visibleImages": [
+              {
+                "naturalHeight": 1402,
+                "naturalWidth": 1122,
+                "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b4_main_01.webp"
+              },
+              {
+                "naturalHeight": 1402,
+                "naturalWidth": 1122,
+                "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b4_01.webp"
+              }
+            ]
+          },
+          "controls": {
+            "nextResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterNext": {
+              "bodyClass": "illustrations-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl google-proxy-page lang-ar",
+              "bodyDir": "rtl",
+              "cardCount": 4,
+              "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar&phase17=1779829598459",
+              "htmlDir": "rtl",
+              "label": "live-arabic-translate-goog-book-4-after-next",
+              "overflowX": false,
+              "progress": "3–4 من 11",
+              "selectionHidden": true,
+              "status": "الكتاب الرابع — The Imperial Capital، الصور 3 إلى 4 من 11",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b4_02.webp"
+                },
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b4_03.webp"
+                }
+              ]
+            },
+            "prevResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterPrev": {
+              "bodyClass": "illustrations-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl google-proxy-page lang-ar",
+              "bodyDir": "rtl",
+              "cardCount": 4,
+              "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar&phase17=1779829598459",
+              "htmlDir": "rtl",
+              "label": "live-arabic-translate-goog-book-4-after-prev",
+              "overflowX": false,
+              "progress": "1–2 من 11",
+              "selectionHidden": true,
+              "status": "الكتاب الرابع — The Imperial Capital، الصور 1 إلى 2 من 11",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b4_main_01.webp"
+                },
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b4_01.webp"
+                }
+              ]
+            },
+            "lastResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterLast": {
+              "bodyClass": "illustrations-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl google-proxy-page lang-ar",
+              "bodyDir": "rtl",
+              "cardCount": 4,
+              "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar&phase17=1779829598459",
+              "htmlDir": "rtl",
+              "label": "live-arabic-translate-goog-book-4-after-last",
+              "overflowX": false,
+              "progress": "11 من 11",
+              "selectionHidden": true,
+              "status": "الكتاب الرابع — The Imperial Capital، الصورة 11 من 11",
+              "viewerHidden": false,
+              "visibleImageCount": 1,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b4_10.webp"
+                }
+              ]
+            },
+            "firstResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterFirst": {
+              "bodyClass": "illustrations-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl google-proxy-page lang-ar",
+              "bodyDir": "rtl",
+              "cardCount": 4,
+              "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar&phase17=1779829598459",
+              "htmlDir": "rtl",
+              "label": "live-arabic-translate-goog-book-4-after-first",
+              "overflowX": false,
+              "progress": "1–2 من 11",
+              "selectionHidden": true,
+              "status": "الكتاب الرابع — The Imperial Capital، الصور 1 إلى 2 من 11",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b4_main_01.webp"
+                },
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b4_01.webp"
+                }
+              ]
+            }
+          },
+          "returned": {
+            "bodyClass": "illustrations-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl google-proxy-page lang-ar",
+            "bodyDir": "rtl",
+            "cardCount": 4,
+            "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar&phase17=1779829598459",
+            "htmlDir": "rtl",
+            "label": "live-arabic-translate-goog-book-4-returned",
+            "overflowX": false,
+            "progress": "1–2 من 11",
+            "selectionHidden": false,
+            "status": "الكتاب الرابع — The Imperial Capital، الصور 1 إلى 2 من 11",
+            "viewerHidden": true,
+            "visibleImageCount": 0,
+            "visibleImages": []
+          }
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "label": "live-french-translate-goog",
+      "url": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=fr&phase17=1779829633726",
+      "pageUrl": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=fr&phase17=1779829633726",
+      "start": {
+        "bodyClass": "illustrations-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr google-proxy-page lang-fr",
+        "bodyDir": "ltr",
+        "cardCount": 4,
+        "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=fr&phase17=1779829633726",
+        "htmlDir": "ltr",
+        "label": "live-french-translate-goog-start",
+        "overflowX": false,
+        "progress": "1 of 1",
+        "selectionHidden": false,
+        "status": null,
+        "viewerHidden": true,
+        "visibleImageCount": 0,
+        "visibleImages": []
+      },
+      "books": [
+        {
+          "book": 1,
+          "opened": {
+            "bodyClass": "illustrations-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr google-proxy-page lang-fr",
+            "bodyDir": "ltr",
+            "cardCount": 4,
+            "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=fr&phase17=1779829633726",
+            "htmlDir": "ltr",
+            "label": "live-french-translate-goog-book-1-opened",
+            "overflowX": false,
+            "progress": "1–2 of 47",
+            "selectionHidden": true,
+            "status": "Book 1 — The Still and the Burning, images 1 to 2 of 47",
+            "viewerHidden": false,
+            "visibleImageCount": 2,
+            "visibleImages": [
+              {
+                "naturalHeight": 1402,
+                "naturalWidth": 1122,
+                "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/book1-001-title-page.webp"
+              },
+              {
+                "naturalHeight": 1402,
+                "naturalWidth": 1122,
+                "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/book1-002-opening-scene.webp"
+              }
+            ]
+          },
+          "controls": {
+            "nextResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterNext": {
+              "bodyClass": "illustrations-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr google-proxy-page lang-fr",
+              "bodyDir": "ltr",
+              "cardCount": 4,
+              "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=fr&phase17=1779829633726",
+              "htmlDir": "ltr",
+              "label": "live-french-translate-goog-book-1-after-next",
+              "overflowX": false,
+              "progress": "3–4 of 47",
+              "selectionHidden": true,
+              "status": "Book 1 — The Still and the Burning, images 3 to 4 of 47",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1024,
+                  "naturalWidth": 1536,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/book1-003-scene-03.webp"
+                },
+                {
+                  "naturalHeight": 1026,
+                  "naturalWidth": 1533,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/book1-004-scene-04.webp"
+                }
+              ]
+            },
+            "prevResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterPrev": {
+              "bodyClass": "illustrations-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr google-proxy-page lang-fr",
+              "bodyDir": "ltr",
+              "cardCount": 4,
+              "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=fr&phase17=1779829633726",
+              "htmlDir": "ltr",
+              "label": "live-french-translate-goog-book-1-after-prev",
+              "overflowX": false,
+              "progress": "1–2 of 47",
+              "selectionHidden": true,
+              "status": "Book 1 — The Still and the Burning, images 1 to 2 of 47",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/book1-001-title-page.webp"
+                },
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/book1-002-opening-scene.webp"
+                }
+              ]
+            },
+            "lastResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterLast": {
+              "bodyClass": "illustrations-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr google-proxy-page lang-fr",
+              "bodyDir": "ltr",
+              "cardCount": 4,
+              "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=fr&phase17=1779829633726",
+              "htmlDir": "ltr",
+              "label": "live-french-translate-goog-book-1-after-last",
+              "overflowX": false,
+              "progress": "47 of 47",
+              "selectionHidden": true,
+              "status": "Book 1 — The Still and the Burning, image 47 of 47",
+              "viewerHidden": false,
+              "visibleImageCount": 1,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/book1-047-last-illustration.webp"
+                }
+              ]
+            },
+            "firstResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterFirst": {
+              "bodyClass": "illustrations-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr google-proxy-page lang-fr",
+              "bodyDir": "ltr",
+              "cardCount": 4,
+              "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=fr&phase17=1779829633726",
+              "htmlDir": "ltr",
+              "label": "live-french-translate-goog-book-1-after-first",
+              "overflowX": false,
+              "progress": "1–2 of 47",
+              "selectionHidden": true,
+              "status": "Book 1 — The Still and the Burning, images 1 to 2 of 47",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/book1-001-title-page.webp"
+                },
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/book1-002-opening-scene.webp"
+                }
+              ]
+            }
+          },
+          "returned": {
+            "bodyClass": "illustrations-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr google-proxy-page lang-fr",
+            "bodyDir": "ltr",
+            "cardCount": 4,
+            "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=fr&phase17=1779829633726",
+            "htmlDir": "ltr",
+            "label": "live-french-translate-goog-book-1-returned",
+            "overflowX": false,
+            "progress": "1–2 of 47",
+            "selectionHidden": false,
+            "status": "Book 1 — The Still and the Burning, images 1 to 2 of 47",
+            "viewerHidden": true,
+            "visibleImageCount": 0,
+            "visibleImages": []
+          }
+        },
+        {
+          "book": 2,
+          "opened": {
+            "bodyClass": "illustrations-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr google-proxy-page lang-fr",
+            "bodyDir": "ltr",
+            "cardCount": 4,
+            "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=fr&phase17=1779829633726",
+            "htmlDir": "ltr",
+            "label": "live-french-translate-goog-book-2-opened",
+            "overflowX": false,
+            "progress": "1–2 of 34",
+            "selectionHidden": true,
+            "status": "Book 2 — The Empire of Ledgers, images 1 to 2 of 34",
+            "viewerHidden": false,
+            "visibleImageCount": 2,
+            "visibleImages": [
+              {
+                "naturalHeight": 1402,
+                "naturalWidth": 1122,
+                "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b2_main_02.webp"
+              },
+              {
+                "naturalHeight": 1023,
+                "naturalWidth": 1537,
+                "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b2_01.webp"
+              }
+            ]
+          },
+          "controls": {
+            "nextResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterNext": {
+              "bodyClass": "illustrations-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr google-proxy-page lang-fr",
+              "bodyDir": "ltr",
+              "cardCount": 4,
+              "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=fr&phase17=1779829633726",
+              "htmlDir": "ltr",
+              "label": "live-french-translate-goog-book-2-after-next",
+              "overflowX": false,
+              "progress": "3–4 of 34",
+              "selectionHidden": true,
+              "status": "Book 2 — The Empire of Ledgers, images 3 to 4 of 34",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1024,
+                  "naturalWidth": 1536,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b2_02.webp"
+                },
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b2_03.webp"
+                }
+              ]
+            },
+            "prevResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterPrev": {
+              "bodyClass": "illustrations-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr google-proxy-page lang-fr",
+              "bodyDir": "ltr",
+              "cardCount": 4,
+              "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=fr&phase17=1779829633726",
+              "htmlDir": "ltr",
+              "label": "live-french-translate-goog-book-2-after-prev",
+              "overflowX": false,
+              "progress": "1–2 of 34",
+              "selectionHidden": true,
+              "status": "Book 2 — The Empire of Ledgers, images 1 to 2 of 34",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b2_main_02.webp"
+                },
+                {
+                  "naturalHeight": 1023,
+                  "naturalWidth": 1537,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b2_01.webp"
+                }
+              ]
+            },
+            "lastResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterLast": {
+              "bodyClass": "illustrations-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr google-proxy-page lang-fr",
+              "bodyDir": "ltr",
+              "cardCount": 4,
+              "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=fr&phase17=1779829633726",
+              "htmlDir": "ltr",
+              "label": "live-french-translate-goog-book-2-after-last",
+              "overflowX": false,
+              "progress": "33–34 of 34",
+              "selectionHidden": true,
+              "status": "Book 2 — The Empire of Ledgers, images 33 to 34 of 34",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b2_32.webp"
+                },
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b2_33.webp"
+                }
+              ]
+            },
+            "firstResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterFirst": {
+              "bodyClass": "illustrations-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr google-proxy-page lang-fr",
+              "bodyDir": "ltr",
+              "cardCount": 4,
+              "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=fr&phase17=1779829633726",
+              "htmlDir": "ltr",
+              "label": "live-french-translate-goog-book-2-after-first",
+              "overflowX": false,
+              "progress": "1–2 of 34",
+              "selectionHidden": true,
+              "status": "Book 2 — The Empire of Ledgers, images 1 to 2 of 34",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b2_main_02.webp"
+                },
+                {
+                  "naturalHeight": 1023,
+                  "naturalWidth": 1537,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b2_01.webp"
+                }
+              ]
+            }
+          },
+          "returned": {
+            "bodyClass": "illustrations-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr google-proxy-page lang-fr",
+            "bodyDir": "ltr",
+            "cardCount": 4,
+            "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=fr&phase17=1779829633726",
+            "htmlDir": "ltr",
+            "label": "live-french-translate-goog-book-2-returned",
+            "overflowX": false,
+            "progress": "1–2 of 34",
+            "selectionHidden": false,
+            "status": "Book 2 — The Empire of Ledgers, images 1 to 2 of 34",
+            "viewerHidden": true,
+            "visibleImageCount": 0,
+            "visibleImages": []
+          }
+        },
+        {
+          "book": 3,
+          "opened": {
+            "bodyClass": "illustrations-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr google-proxy-page lang-fr",
+            "bodyDir": "ltr",
+            "cardCount": 4,
+            "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=fr&phase17=1779829633726",
+            "htmlDir": "ltr",
+            "label": "live-french-translate-goog-book-3-opened",
+            "overflowX": false,
+            "progress": "1–2 of 36",
+            "selectionHidden": true,
+            "status": "Book 3 — What the Mountain Kept, images 1 to 2 of 36",
+            "viewerHidden": false,
+            "visibleImageCount": 2,
+            "visibleImages": [
+              {
+                "naturalHeight": 1086,
+                "naturalWidth": 1448,
+                "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b3_main.webp"
+              },
+              {
+                "naturalHeight": 1086,
+                "naturalWidth": 1448,
+                "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b3_01.webp"
+              }
+            ]
+          },
+          "controls": {
+            "nextResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterNext": {
+              "bodyClass": "illustrations-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr google-proxy-page lang-fr",
+              "bodyDir": "ltr",
+              "cardCount": 4,
+              "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=fr&phase17=1779829633726",
+              "htmlDir": "ltr",
+              "label": "live-french-translate-goog-book-3-after-next",
+              "overflowX": false,
+              "progress": "3–4 of 36",
+              "selectionHidden": true,
+              "status": "Book 3 — What the Mountain Kept, images 3 to 4 of 36",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1086,
+                  "naturalWidth": 1448,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b3_02.webp"
+                },
+                {
+                  "naturalHeight": 1536,
+                  "naturalWidth": 1024,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b3_03.webp"
+                }
+              ]
+            },
+            "prevResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterPrev": {
+              "bodyClass": "illustrations-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr google-proxy-page lang-fr",
+              "bodyDir": "ltr",
+              "cardCount": 4,
+              "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=fr&phase17=1779829633726",
+              "htmlDir": "ltr",
+              "label": "live-french-translate-goog-book-3-after-prev",
+              "overflowX": false,
+              "progress": "1–2 of 36",
+              "selectionHidden": true,
+              "status": "Book 3 — What the Mountain Kept, images 1 to 2 of 36",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1086,
+                  "naturalWidth": 1448,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b3_main.webp"
+                },
+                {
+                  "naturalHeight": 1086,
+                  "naturalWidth": 1448,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b3_01.webp"
+                }
+              ]
+            },
+            "lastResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterLast": {
+              "bodyClass": "illustrations-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr google-proxy-page lang-fr",
+              "bodyDir": "ltr",
+              "cardCount": 4,
+              "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=fr&phase17=1779829633726",
+              "htmlDir": "ltr",
+              "label": "live-french-translate-goog-book-3-after-last",
+              "overflowX": false,
+              "progress": "35–36 of 36",
+              "selectionHidden": true,
+              "status": "Book 3 — What the Mountain Kept, images 35 to 36 of 36",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1086,
+                  "naturalWidth": 1448,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b3_34.webp"
+                },
+                {
+                  "naturalHeight": 1086,
+                  "naturalWidth": 1448,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b3_35.webp"
+                }
+              ]
+            },
+            "firstResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterFirst": {
+              "bodyClass": "illustrations-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr google-proxy-page lang-fr",
+              "bodyDir": "ltr",
+              "cardCount": 4,
+              "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=fr&phase17=1779829633726",
+              "htmlDir": "ltr",
+              "label": "live-french-translate-goog-book-3-after-first",
+              "overflowX": false,
+              "progress": "1–2 of 36",
+              "selectionHidden": true,
+              "status": "Book 3 — What the Mountain Kept, images 1 to 2 of 36",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1086,
+                  "naturalWidth": 1448,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b3_main.webp"
+                },
+                {
+                  "naturalHeight": 1086,
+                  "naturalWidth": 1448,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b3_01.webp"
+                }
+              ]
+            }
+          },
+          "returned": {
+            "bodyClass": "illustrations-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr google-proxy-page lang-fr",
+            "bodyDir": "ltr",
+            "cardCount": 4,
+            "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=fr&phase17=1779829633726",
+            "htmlDir": "ltr",
+            "label": "live-french-translate-goog-book-3-returned",
+            "overflowX": false,
+            "progress": "1–2 of 36",
+            "selectionHidden": false,
+            "status": "Book 3 — What the Mountain Kept, images 1 to 2 of 36",
+            "viewerHidden": true,
+            "visibleImageCount": 0,
+            "visibleImages": []
+          }
+        },
+        {
+          "book": 4,
+          "opened": {
+            "bodyClass": "illustrations-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr google-proxy-page lang-fr",
+            "bodyDir": "ltr",
+            "cardCount": 4,
+            "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=fr&phase17=1779829633726",
+            "htmlDir": "ltr",
+            "label": "live-french-translate-goog-book-4-opened",
+            "overflowX": false,
+            "progress": "1–2 of 11",
+            "selectionHidden": true,
+            "status": "Book 4 — The Imperial Capital, images 1 to 2 of 11",
+            "viewerHidden": false,
+            "visibleImageCount": 2,
+            "visibleImages": [
+              {
+                "naturalHeight": 1402,
+                "naturalWidth": 1122,
+                "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b4_main_01.webp"
+              },
+              {
+                "naturalHeight": 1402,
+                "naturalWidth": 1122,
+                "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b4_01.webp"
+              }
+            ]
+          },
+          "controls": {
+            "nextResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterNext": {
+              "bodyClass": "illustrations-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr google-proxy-page lang-fr",
+              "bodyDir": "ltr",
+              "cardCount": 4,
+              "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=fr&phase17=1779829633726",
+              "htmlDir": "ltr",
+              "label": "live-french-translate-goog-book-4-after-next",
+              "overflowX": false,
+              "progress": "3–4 of 11",
+              "selectionHidden": true,
+              "status": "Book 4 — The Imperial Capital, images 3 to 4 of 11",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b4_02.webp"
+                },
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b4_03.webp"
+                }
+              ]
+            },
+            "prevResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterPrev": {
+              "bodyClass": "illustrations-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr google-proxy-page lang-fr",
+              "bodyDir": "ltr",
+              "cardCount": 4,
+              "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=fr&phase17=1779829633726",
+              "htmlDir": "ltr",
+              "label": "live-french-translate-goog-book-4-after-prev",
+              "overflowX": false,
+              "progress": "1–2 of 11",
+              "selectionHidden": true,
+              "status": "Book 4 — The Imperial Capital, images 1 to 2 of 11",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b4_main_01.webp"
+                },
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b4_01.webp"
+                }
+              ]
+            },
+            "lastResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterLast": {
+              "bodyClass": "illustrations-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr google-proxy-page lang-fr",
+              "bodyDir": "ltr",
+              "cardCount": 4,
+              "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=fr&phase17=1779829633726",
+              "htmlDir": "ltr",
+              "label": "live-french-translate-goog-book-4-after-last",
+              "overflowX": false,
+              "progress": "11 of 11",
+              "selectionHidden": true,
+              "status": "Book 4 — The Imperial Capital, image 11 of 11",
+              "viewerHidden": false,
+              "visibleImageCount": 1,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b4_10.webp"
+                }
+              ]
+            },
+            "firstResult": {
+              "clicked": true,
+              "enabled": true
+            },
+            "afterFirst": {
+              "bodyClass": "illustrations-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr google-proxy-page lang-fr",
+              "bodyDir": "ltr",
+              "cardCount": 4,
+              "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=fr&phase17=1779829633726",
+              "htmlDir": "ltr",
+              "label": "live-french-translate-goog-book-4-after-first",
+              "overflowX": false,
+              "progress": "1–2 of 11",
+              "selectionHidden": true,
+              "status": "Book 4 — The Imperial Capital, images 1 to 2 of 11",
+              "viewerHidden": false,
+              "visibleImageCount": 2,
+              "visibleImages": [
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b4_main_01.webp"
+                },
+                {
+                  "naturalHeight": 1402,
+                  "naturalWidth": 1122,
+                  "src": "https://thecalderathrone.com/images/optimized/illustrations/viewer/b4_01.webp"
+                }
+              ]
+            }
+          },
+          "returned": {
+            "bodyClass": "illustrations-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr google-proxy-page lang-fr",
+            "bodyDir": "ltr",
+            "cardCount": 4,
+            "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=fr&phase17=1779829633726",
+            "htmlDir": "ltr",
+            "label": "live-french-translate-goog-book-4-returned",
+            "overflowX": false,
+            "progress": "1–2 of 11",
+            "selectionHidden": false,
+            "status": "Book 4 — The Imperial Capital, images 1 to 2 of 11",
+            "viewerHidden": true,
+            "visibleImageCount": 0,
+            "visibleImages": []
+          }
+        }
+      ],
+      "errors": [],
+      "pass": true
+    }
+  ]
+}

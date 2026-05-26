@@ -1,0 +1,86 @@
+{
+  "generatedAt": "2026-05-26T21:08:15.486Z",
+  "liveBaseUrl": "https://thecalderathrone.com",
+  "productionCommit": "bdbb791e2e4a9356a965342f726d2b4bb7ac2b85",
+  "allPassed": true,
+  "results": [
+    {
+      "bodyClass": "novels-page is-untranslated is-ltr lang-en",
+      "bodyDir": "ltr",
+      "cssQueryPresent": true,
+      "h1Count": 1,
+      "href": "https://thecalderathrone.com/novels?phase17=1779829682857",
+      "htmlClass": "is-untranslated is-ltr lang-en",
+      "htmlDir": "ltr",
+      "isTranslated": false,
+      "overflowX": false,
+      "title": "The Caldera Throne Novels | Adult Political War Fantasy by Mustafa EL Ahwal",
+      "url": "https://thecalderathrone.com/novels?phase17=1779829682857"
+    },
+    {
+      "bodyClass": "characters-page is-untranslated is-ltr lang-en",
+      "bodyDir": "ltr",
+      "cssQueryPresent": true,
+      "h1Count": 1,
+      "href": "https://thecalderathrone.com/characters?phase17=1779829685282",
+      "htmlClass": "is-untranslated is-ltr lang-en",
+      "htmlDir": "ltr",
+      "isTranslated": false,
+      "overflowX": false,
+      "title": "Characters | The Caldera Throne Fantasy Series",
+      "url": "https://thecalderathrone.com/characters?phase17=1779829685282"
+    },
+    {
+      "bodyClass": "adaptation-page is-untranslated is-ltr lang-en",
+      "bodyDir": "ltr",
+      "cssQueryPresent": true,
+      "h1Count": 1,
+      "href": "https://thecalderathrone.com/adaptation?phase17=1779829687387",
+      "htmlClass": "is-untranslated is-ltr lang-en",
+      "htmlDir": "ltr",
+      "isTranslated": false,
+      "overflowX": false,
+      "title": "Screen Rights & TV Adaptation Potential | The Caldera Throne",
+      "url": "https://thecalderathrone.com/adaptation?phase17=1779829687387"
+    },
+    {
+      "bodyClass": "author-page author-page-final is-untranslated is-ltr lang-en",
+      "bodyDir": "ltr",
+      "cssQueryPresent": true,
+      "h1Count": 1,
+      "href": "https://thecalderathrone.com/author?phase17=1779829689529",
+      "htmlClass": "is-untranslated is-ltr lang-en",
+      "htmlDir": "ltr",
+      "isTranslated": false,
+      "overflowX": false,
+      "title": "Mustafa EL Ahwal | Author of The Caldera Throne",
+      "url": "https://thecalderathrone.com/author?phase17=1779829689529"
+    },
+    {
+      "bodyClass": "rights-page is-untranslated is-ltr lang-en",
+      "bodyDir": "ltr",
+      "cssQueryPresent": true,
+      "h1Count": 1,
+      "href": "https://thecalderathrone.com/rights?phase17=1779829691585",
+      "htmlClass": "is-untranslated is-ltr lang-en",
+      "htmlDir": "ltr",
+      "isTranslated": false,
+      "overflowX": false,
+      "title": "Rights & Contact | The Caldera Throne by Mustafa EL Ahwal",
+      "url": "https://thecalderathrone.com/rights?phase17=1779829691585"
+    },
+    {
+      "bodyClass": "illustrations-page is-untranslated is-ltr lang-en",
+      "bodyDir": "ltr",
+      "cssQueryPresent": true,
+      "h1Count": 1,
+      "href": "https://thecalderathrone.com/illustrations?phase17=1779829693582",
+      "htmlClass": "is-untranslated is-ltr lang-en",
+      "htmlDir": "ltr",
+      "isTranslated": false,
+      "overflowX": false,
+      "title": "Concept Art & Illustrations | The Caldera Throne",
+      "url": "https://thecalderathrone.com/illustrations?phase17=1779829693582"
+    }
+  ]
+}
