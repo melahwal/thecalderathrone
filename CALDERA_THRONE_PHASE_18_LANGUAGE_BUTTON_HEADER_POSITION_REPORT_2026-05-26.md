@@ -190,6 +190,7 @@ Validation JSON:
 - `local-validation-results.json`
 - `local-full-page-sweep.json`
 - `preview-validation-results.json`
+- `post-live-validation-results.json`
 
 ## 13. Rollback Tag and Branch
 
@@ -198,7 +199,7 @@ Validation JSON:
 
 ## 14. Production Deployment Status
 
-Status after hosted preview validation: not yet deployed.
+Live deployment completed after local and hosted preview validation passed.
 
 Preview branch:
 
@@ -224,12 +225,28 @@ Hosted preview validation passed:
 - No horizontal overflow: pass
 - Arabic/French boundary checks: pass
 
-Required next steps:
+Production deployment:
 
-1. Commit preview validation evidence.
-2. Fast-forward `main` only because local and hosted preview validation passed.
-3. Confirm Cloudflare production deployment.
-4. Perform post-live checks.
+- Production branch: `main`
+- Production commit: `3c48800`
+- Cloudflare Pages production check: success
+- DNS settings: untouched
+- Cloudflare project settings: untouched
+- Force push: not used
+
+Post-live validation passed:
+
+- English live pages: `/`, `/novels`, `/characters`, `/illustrations`, `/adaptation`, `/author`, `/rights`
+- Actual Google Translate Arabic live: `/novels`, `/illustrations`
+- Actual Google Translate French live: `/characters`
+- LANG button in header: pass
+- LANG button beside `Rights` on desktop: pass
+- Arabic/French translation boundaries: pass
+- Illustrations English and Arabic translated viewer: pass
+
+Post-live artifact:
+
+`language-button-header-position-screenshots/post-live-validation-results.json`
 
 ## 15. Exact Git Status
 
@@ -249,4 +266,12 @@ Status at report creation:
  M world.html
 ?? CALDERA_THRONE_PHASE_18_LANGUAGE_BUTTON_HEADER_POSITION_REPORT_2026-05-26.md
 ?? language-button-header-position-screenshots/
+```
+
+Status after live validation evidence update, before final documentation commit:
+
+```text
+## main...origin/main
+ M CALDERA_THRONE_PHASE_18_LANGUAGE_BUTTON_HEADER_POSITION_REPORT_2026-05-26.md
+?? language-button-header-position-screenshots/post-live-validation-results.json
 ```

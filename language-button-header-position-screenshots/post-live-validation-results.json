@@ -1,0 +1,651 @@
+{
+  "generatedAt": "2026-05-26T21:38:53.805Z",
+  "liveBase": "https://thecalderathrone.com",
+  "productionCommit": "3c48800de17462f82bcc3d3a7a4c67df3954a2b3",
+  "checks": [
+    {
+      "label": "live-english-/",
+      "href": "https://thecalderathrone.com/",
+      "title": "The Caldera Throne | Premium Adult Political War Fantasy Series",
+      "captcha": false,
+      "bodyClass": "home-page is-untranslated is-ltr lang-en",
+      "htmlDir": "ltr",
+      "bodyDir": "ltr",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "switcherInHeader": true,
+      "switcherVisible": true,
+      "afterRights": true,
+      "aligned": true,
+      "contained": true,
+      "overflowX": false,
+      "header": {
+        "left": 0,
+        "right": 1425,
+        "top": 0,
+        "bottom": 76,
+        "width": 1425,
+        "height": 76,
+        "display": "flex",
+        "position": "fixed"
+      },
+      "rights": {
+        "left": 1179.08,
+        "right": 1256.31,
+        "top": 19.5,
+        "bottom": 55.5,
+        "width": 77.23,
+        "height": 36,
+        "display": "flex",
+        "position": "static"
+      },
+      "button": {
+        "left": 1276.31,
+        "right": 1367.41,
+        "top": 18.5,
+        "bottom": 56.5,
+        "width": 91.09,
+        "height": 38,
+        "display": "flex",
+        "position": "relative"
+      },
+      "cssQuery": true,
+      "scriptQuery": true
+    },
+    {
+      "label": "live-english-/novels",
+      "href": "https://thecalderathrone.com/novels",
+      "title": "The Caldera Throne Novels | Adult Political War Fantasy by Mustafa EL Ahwal",
+      "captcha": false,
+      "bodyClass": "novels-page is-untranslated is-ltr lang-en",
+      "htmlDir": "ltr",
+      "bodyDir": "ltr",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "switcherInHeader": true,
+      "switcherVisible": true,
+      "afterRights": true,
+      "aligned": true,
+      "contained": true,
+      "overflowX": false,
+      "header": {
+        "left": 0,
+        "right": 1425,
+        "top": 0,
+        "bottom": 76,
+        "width": 1425,
+        "height": 76,
+        "display": "flex",
+        "position": "fixed"
+      },
+      "rights": {
+        "left": 1179.08,
+        "right": 1256.31,
+        "top": 19.5,
+        "bottom": 55.5,
+        "width": 77.23,
+        "height": 36,
+        "display": "flex",
+        "position": "static"
+      },
+      "button": {
+        "left": 1276.31,
+        "right": 1367.41,
+        "top": 18.5,
+        "bottom": 56.5,
+        "width": 91.09,
+        "height": 38,
+        "display": "flex",
+        "position": "relative"
+      },
+      "cssQuery": true,
+      "scriptQuery": true
+    },
+    {
+      "label": "live-english-/characters",
+      "href": "https://thecalderathrone.com/characters",
+      "title": "Characters | The Caldera Throne Fantasy Series",
+      "captcha": false,
+      "bodyClass": "characters-page is-untranslated is-ltr lang-en",
+      "htmlDir": "ltr",
+      "bodyDir": "ltr",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "switcherInHeader": true,
+      "switcherVisible": true,
+      "afterRights": true,
+      "aligned": true,
+      "contained": true,
+      "overflowX": false,
+      "header": {
+        "left": 0,
+        "right": 1425,
+        "top": 0,
+        "bottom": 76,
+        "width": 1425,
+        "height": 76,
+        "display": "flex",
+        "position": "fixed"
+      },
+      "rights": {
+        "left": 1179.08,
+        "right": 1256.31,
+        "top": 19.5,
+        "bottom": 55.5,
+        "width": 77.23,
+        "height": 36,
+        "display": "flex",
+        "position": "static"
+      },
+      "button": {
+        "left": 1276.31,
+        "right": 1367.41,
+        "top": 18.5,
+        "bottom": 56.5,
+        "width": 91.09,
+        "height": 38,
+        "display": "flex",
+        "position": "relative"
+      },
+      "cssQuery": true,
+      "scriptQuery": true
+    },
+    {
+      "label": "live-english-/illustrations",
+      "href": "https://thecalderathrone.com/illustrations",
+      "title": "Concept Art & Illustrations | The Caldera Throne",
+      "captcha": false,
+      "bodyClass": "illustrations-page is-untranslated is-ltr lang-en",
+      "htmlDir": "ltr",
+      "bodyDir": "ltr",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "switcherInHeader": true,
+      "switcherVisible": true,
+      "afterRights": true,
+      "aligned": true,
+      "contained": true,
+      "overflowX": false,
+      "header": {
+        "left": 0,
+        "right": 1425,
+        "top": 0,
+        "bottom": 76,
+        "width": 1425,
+        "height": 76,
+        "display": "flex",
+        "position": "fixed"
+      },
+      "rights": {
+        "left": 1179.08,
+        "right": 1256.31,
+        "top": 19.5,
+        "bottom": 55.5,
+        "width": 77.23,
+        "height": 36,
+        "display": "flex",
+        "position": "static"
+      },
+      "button": {
+        "left": 1276.31,
+        "right": 1367.41,
+        "top": 18.5,
+        "bottom": 56.5,
+        "width": 91.09,
+        "height": 38,
+        "display": "flex",
+        "position": "relative"
+      },
+      "cssQuery": true,
+      "scriptQuery": true
+    },
+    {
+      "label": "live-english-/adaptation",
+      "href": "https://thecalderathrone.com/adaptation",
+      "title": "Screen Rights & TV Adaptation Potential | The Caldera Throne",
+      "captcha": false,
+      "bodyClass": "adaptation-page is-untranslated is-ltr lang-en",
+      "htmlDir": "ltr",
+      "bodyDir": "ltr",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "switcherInHeader": true,
+      "switcherVisible": true,
+      "afterRights": true,
+      "aligned": true,
+      "contained": true,
+      "overflowX": false,
+      "header": {
+        "left": 0,
+        "right": 1425,
+        "top": 0,
+        "bottom": 76,
+        "width": 1425,
+        "height": 76,
+        "display": "flex",
+        "position": "fixed"
+      },
+      "rights": {
+        "left": 1179.08,
+        "right": 1256.31,
+        "top": 19.5,
+        "bottom": 55.5,
+        "width": 77.23,
+        "height": 36,
+        "display": "flex",
+        "position": "static"
+      },
+      "button": {
+        "left": 1276.31,
+        "right": 1367.41,
+        "top": 18.5,
+        "bottom": 56.5,
+        "width": 91.09,
+        "height": 38,
+        "display": "flex",
+        "position": "relative"
+      },
+      "cssQuery": true,
+      "scriptQuery": true
+    },
+    {
+      "label": "live-english-/author",
+      "href": "https://thecalderathrone.com/author",
+      "title": "Mustafa EL Ahwal | Author of The Caldera Throne",
+      "captcha": false,
+      "bodyClass": "author-page author-page-final is-untranslated is-ltr lang-en",
+      "htmlDir": "ltr",
+      "bodyDir": "ltr",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "switcherInHeader": true,
+      "switcherVisible": true,
+      "afterRights": true,
+      "aligned": true,
+      "contained": true,
+      "overflowX": false,
+      "header": {
+        "left": 0,
+        "right": 1425,
+        "top": 0,
+        "bottom": 76,
+        "width": 1425,
+        "height": 76,
+        "display": "flex",
+        "position": "fixed"
+      },
+      "rights": {
+        "left": 1177.08,
+        "right": 1256.31,
+        "top": 19.5,
+        "bottom": 55.5,
+        "width": 79.23,
+        "height": 36,
+        "display": "flex",
+        "position": "static"
+      },
+      "button": {
+        "left": 1276.31,
+        "right": 1367.41,
+        "top": 18.5,
+        "bottom": 56.5,
+        "width": 91.09,
+        "height": 38,
+        "display": "flex",
+        "position": "relative"
+      },
+      "cssQuery": true,
+      "scriptQuery": true
+    },
+    {
+      "label": "live-english-/rights",
+      "href": "https://thecalderathrone.com/rights",
+      "title": "Rights & Contact | The Caldera Throne by Mustafa EL Ahwal",
+      "captcha": false,
+      "bodyClass": "rights-page is-untranslated is-ltr lang-en",
+      "htmlDir": "ltr",
+      "bodyDir": "ltr",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "switcherInHeader": true,
+      "switcherVisible": true,
+      "afterRights": true,
+      "aligned": true,
+      "contained": true,
+      "overflowX": false,
+      "header": {
+        "left": 0,
+        "right": 1425,
+        "top": 0,
+        "bottom": 76,
+        "width": 1425,
+        "height": 76,
+        "display": "flex",
+        "position": "fixed"
+      },
+      "rights": {
+        "left": 1179.08,
+        "right": 1256.31,
+        "top": 19.5,
+        "bottom": 55.5,
+        "width": 77.23,
+        "height": 36,
+        "display": "flex",
+        "position": "static"
+      },
+      "button": {
+        "left": 1276.31,
+        "right": 1367.41,
+        "top": 18.5,
+        "bottom": 56.5,
+        "width": 91.09,
+        "height": 38,
+        "display": "flex",
+        "position": "relative"
+      },
+      "cssQuery": true,
+      "scriptQuery": true
+    },
+    {
+      "label": "live-arabic-novels",
+      "href": "https://thecalderathrone-com.translate.goog/novels?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar",
+      "title": "روايات عرش كالديرا | خيال حربي سياسي للكبار بقلم مصطفى الأهوال",
+      "captcha": false,
+      "bodyClass": "novels-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl google-proxy-page lang-ar",
+      "htmlDir": "rtl",
+      "bodyDir": "rtl",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "switcherInHeader": true,
+      "switcherVisible": true,
+      "afterRights": true,
+      "aligned": true,
+      "contained": true,
+      "overflowX": false,
+      "header": {
+        "left": 32,
+        "right": 1425,
+        "top": 56,
+        "bottom": 132,
+        "width": 1393,
+        "height": 76,
+        "display": "flex",
+        "position": "fixed"
+      },
+      "rights": {
+        "left": 1137.31,
+        "right": 1262.47,
+        "top": 75.5,
+        "bottom": 111.5,
+        "width": 125.16,
+        "height": 36,
+        "display": "flex",
+        "position": "static"
+      },
+      "button": {
+        "left": 1286.47,
+        "right": 1367.41,
+        "top": 74.5,
+        "bottom": 112.5,
+        "width": 80.94,
+        "height": 38,
+        "display": "flex",
+        "position": "relative"
+      },
+      "cssQuery": true,
+      "scriptQuery": true
+    },
+    {
+      "label": "live-arabic-illustrations",
+      "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar",
+      "title": "الرسومات التصورية والرسوم التوضيحية | عرش كالديرا",
+      "captcha": false,
+      "bodyClass": "illustrations-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl google-proxy-page lang-ar",
+      "htmlDir": "rtl",
+      "bodyDir": "rtl",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "switcherInHeader": true,
+      "switcherVisible": true,
+      "afterRights": true,
+      "aligned": true,
+      "contained": true,
+      "overflowX": false,
+      "header": {
+        "left": 32,
+        "right": 1425,
+        "top": 56,
+        "bottom": 132,
+        "width": 1393,
+        "height": 76,
+        "display": "flex",
+        "position": "fixed"
+      },
+      "rights": {
+        "left": 1137.31,
+        "right": 1262.47,
+        "top": 75.5,
+        "bottom": 111.5,
+        "width": 125.16,
+        "height": 36,
+        "display": "flex",
+        "position": "static"
+      },
+      "button": {
+        "left": 1286.47,
+        "right": 1367.41,
+        "top": 74.5,
+        "bottom": 112.5,
+        "width": 80.94,
+        "height": 38,
+        "display": "flex",
+        "position": "relative"
+      },
+      "cssQuery": true,
+      "scriptQuery": true
+    },
+    {
+      "label": "live-french-characters",
+      "href": "https://thecalderathrone-com.translate.goog/characters?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=ar",
+      "title": "Characters | The Caldera Throne Fantasy Series",
+      "captcha": false,
+      "bodyClass": "characters-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr google-proxy-page lang-fr",
+      "htmlDir": "ltr",
+      "bodyDir": "ltr",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "switcherInHeader": true,
+      "switcherVisible": true,
+      "afterRights": true,
+      "aligned": true,
+      "contained": true,
+      "overflowX": false,
+      "header": {
+        "left": 0,
+        "right": 1393,
+        "top": 56,
+        "bottom": 132,
+        "width": 1393,
+        "height": 76,
+        "display": "flex",
+        "position": "fixed"
+      },
+      "rights": {
+        "left": 1146.38,
+        "right": 1220.31,
+        "top": 75.5,
+        "bottom": 111.5,
+        "width": 73.94,
+        "height": 36,
+        "display": "flex",
+        "position": "static"
+      },
+      "button": {
+        "left": 1244.31,
+        "right": 1335.41,
+        "top": 74.5,
+        "bottom": 112.5,
+        "width": 91.09,
+        "height": 38,
+        "display": "flex",
+        "position": "relative"
+      },
+      "cssQuery": true,
+      "scriptQuery": true
+    }
+  ],
+  "boundaries": [
+    {
+      "label": "live-arabic-novels-boundary",
+      "href": "https://thecalderathrone-com.translate.goog/novels?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar",
+      "parent": {
+        "left": 42.61,
+        "right": 1367.41,
+        "width": 1324.8,
+        "textAlign": "right",
+        "textAlignLast": "right",
+        "direction": "rtl"
+      },
+      "heading": {
+        "left": 42.61,
+        "right": 1367.41,
+        "width": 1324.8,
+        "textAlign": "right",
+        "textAlignLast": "right",
+        "direction": "rtl"
+      },
+      "para": {
+        "left": 42.61,
+        "right": 1367.41,
+        "width": 1324.8,
+        "textAlign": "right",
+        "textAlignLast": "right",
+        "direction": "rtl"
+      },
+      "diff": {
+        "left": 0,
+        "right": 0
+      },
+      "parentDiff": {
+        "ratio": 1
+      },
+      "pass": true
+    },
+    {
+      "label": "live-arabic-illustrations-boundary",
+      "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar",
+      "parent": {
+        "left": 42.61,
+        "right": 1367.41,
+        "width": 1324.8,
+        "textAlign": "right",
+        "textAlignLast": "right",
+        "direction": "rtl"
+      },
+      "heading": {
+        "left": 42.61,
+        "right": 1367.41,
+        "width": 1324.8,
+        "textAlign": "right",
+        "textAlignLast": "right",
+        "direction": "rtl"
+      },
+      "para": {
+        "left": 42.61,
+        "right": 1367.41,
+        "width": 1324.8,
+        "textAlign": "justify",
+        "textAlignLast": "right",
+        "direction": "rtl"
+      },
+      "diff": {
+        "left": 0,
+        "right": 0
+      },
+      "parentDiff": {
+        "ratio": 1
+      },
+      "pass": true
+    },
+    {
+      "label": "live-french-characters-boundary",
+      "href": "https://thecalderathrone-com.translate.goog/characters?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=ar",
+      "parent": {
+        "left": 57.59,
+        "right": 1382.39,
+        "width": 1324.8,
+        "textAlign": "left",
+        "textAlignLast": "auto",
+        "direction": "ltr"
+      },
+      "heading": {
+        "left": 57.59,
+        "right": 1382.39,
+        "width": 1324.8,
+        "textAlign": "left",
+        "textAlignLast": "left",
+        "direction": "ltr"
+      },
+      "para": {
+        "left": 57.59,
+        "right": 1382.39,
+        "width": 1324.8,
+        "textAlign": "justify",
+        "textAlignLast": "left",
+        "direction": "ltr"
+      },
+      "diff": {
+        "left": 0,
+        "right": 0
+      },
+      "parentDiff": {
+        "ratio": 1
+      },
+      "pass": true
+    }
+  ],
+  "illustrations": [
+    {
+      "href": "https://thecalderathrone.com/illustrations",
+      "viewerHidden": false,
+      "visibleImages": 2,
+      "overflowX": false,
+      "progress": "1–2 of 47",
+      "pass": true
+    },
+    {
+      "href": "https://thecalderathrone-com.translate.goog/illustrations?_x_tr_sl=auto&_x_tr_tl=ar&_x_tr_hl=ar",
+      "viewerHidden": false,
+      "visibleImages": 2,
+      "overflowX": false,
+      "progress": "1–2 من 47",
+      "pass": true
+    }
+  ],
+  "summary": {
+    "headerPass": true,
+    "boundaryPass": true,
+    "illustrationPass": true,
+    "allPassed": true
+  }
+}
