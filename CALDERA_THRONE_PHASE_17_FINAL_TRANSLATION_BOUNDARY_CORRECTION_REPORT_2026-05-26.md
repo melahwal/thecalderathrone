@@ -277,6 +277,9 @@ Illustrations passed in:
 - English
 - Arabic simulated translated mode
 - French simulated translated mode
+- hosted preview English
+- hosted preview Arabic `translate.goog`
+- hosted preview French `translate.goog`
 
 Validated:
 
@@ -285,6 +288,48 @@ Validated:
 - viewer displays progress
 - return control works
 - no horizontal overflow
+
+Hosted preview artifact:
+
+`final-translation-boundary-correction-screenshots/preview-illustrations-interaction-safety.json`
+
+## 14A. Hosted Preview Validation
+
+Preview branch pushed:
+
+`preview/caldera-final-translation-boundary-correction-2026-05-26`
+
+Cloudflare preview URLs:
+
+- `https://50609058.thecalderathrone-github.pages.dev`
+- `https://preview-caldera-final-transl.thecalderathrone-github.pages.dev`
+
+Preview deployment result:
+
+- Source commit: `ee5fc2d`
+- Cloudflare Pages check: success
+- Actual translated proxy host checked: `https://50609058-thecalderathrone--github-pages-dev.translate.goog`
+
+Mandatory hosted preview boundary gate:
+
+| Page/check | Language | Result |
+|---|---:|---:|
+| novels header | Arabic RTL | Pass |
+| characters header | Arabic RTL | Pass |
+| adaptation header | Arabic RTL | Pass |
+| author heading | Arabic RTL | Pass |
+| author bio paragraphs | Arabic RTL | Pass |
+| rights header | Arabic RTL | Pass |
+| illustrations intro | Arabic RTL | Pass |
+| characters header | French LTR | Pass |
+| characters header | Italian LTR | Pass |
+| rights header | Italian LTR | Pass |
+
+All mandatory hosted preview boundary checks passed. Heading/paragraph edge differences were `0px` for unframed section headers. Framed paragraph panels retained intentional inner padding while sibling paragraph boundaries matched.
+
+Hosted preview boundary artifact:
+
+`final-translation-boundary-correction-screenshots/preview-google-translate-boundary-acceptance.json`
 
 ## 15. Remaining Limitations
 
@@ -295,14 +340,14 @@ Validated:
 
 ## 16. Production Deployment Status
 
-Status at report creation: not yet deployed.
+Status at preview validation: not yet deployed.
 
 Next required steps:
 
-1. Commit after local validation.
-2. Push preview branch.
-3. Validate the preview through actual Google Translate proxy if accessible.
-4. Push `main` only if preview/actual proxy acceptance passes.
+1. Commit preview validation artifacts.
+2. Push the updated preview branch for traceability.
+3. Push `main` only because local and hosted preview acceptance gates passed.
+4. Validate production after Cloudflare completes the production deployment.
 
 ## 17. Exact Git Status
 
@@ -322,4 +367,3 @@ Status at report creation:
 ?? CALDERA_THRONE_PHASE_17_FINAL_TRANSLATION_BOUNDARY_CORRECTION_REPORT_2026-05-26.md
 ?? final-translation-boundary-correction-screenshots/
 ```
-
