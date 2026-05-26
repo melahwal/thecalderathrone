@@ -1,0 +1,86 @@
+{
+  "generatedAt": "2026-05-26T20:45:30.190Z",
+  "english": [
+    {
+      "bodyClasses": "novels-page is-untranslated is-ltr lang-en",
+      "bodyDir": "ltr",
+      "htmlDir": "ltr",
+      "overflowX": false,
+      "translated": false,
+      "url": "http://127.0.0.1:8131/novels.html"
+    },
+    {
+      "bodyClasses": "characters-page is-untranslated is-ltr lang-en",
+      "bodyDir": "ltr",
+      "htmlDir": "ltr",
+      "overflowX": false,
+      "translated": false,
+      "url": "http://127.0.0.1:8131/characters.html"
+    },
+    {
+      "bodyClasses": "adaptation-page is-untranslated is-ltr lang-en",
+      "bodyDir": "ltr",
+      "htmlDir": "ltr",
+      "overflowX": false,
+      "translated": false,
+      "url": "http://127.0.0.1:8131/adaptation.html"
+    },
+    {
+      "bodyClasses": "author-page author-page-final is-untranslated is-ltr lang-en",
+      "bodyDir": "ltr",
+      "htmlDir": "ltr",
+      "overflowX": false,
+      "translated": false,
+      "url": "http://127.0.0.1:8131/author.html"
+    },
+    {
+      "bodyClasses": "rights-page is-untranslated is-ltr lang-en",
+      "bodyDir": "ltr",
+      "htmlDir": "ltr",
+      "overflowX": false,
+      "translated": false,
+      "url": "http://127.0.0.1:8131/rights.html"
+    },
+    {
+      "bodyClasses": "illustrations-page is-untranslated is-ltr lang-en",
+      "bodyDir": "ltr",
+      "htmlDir": "ltr",
+      "overflowX": false,
+      "translated": false,
+      "url": "http://127.0.0.1:8131/illustrations.html"
+    }
+  ],
+  "illustrations": {
+    "english": {
+      "url": "/illustrations.html",
+      "cards": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "failures": []
+    },
+    "arabic": {
+      "url": "/illustrations.html?_x_tr_tl=ar",
+      "cards": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "failures": []
+    },
+    "french": {
+      "url": "/illustrations.html?_x_tr_tl=fr",
+      "cards": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "failures": []
+    }
+  },
+  "failures": []
+}

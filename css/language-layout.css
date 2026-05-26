@@ -818,3 +818,236 @@ body.is-translated.is-ltr main :where(.character-card, .pitch-card, .book-select
   text-align: left !important;
   text-align-last: auto !important;
 }
+
+/* Phase 17: final translated boundary contract.
+   Page headers are not framed boxes, so they must not receive an artificial inner inset.
+   Framed panels keep their own padding; child text fills the panel's inner text area. */
+body.is-translated {
+  --translated-title-size: clamp(2rem, 3.35vw, 3rem);
+  --translated-heading-size: clamp(1.35rem, 2vw, 1.85rem);
+  --translated-lead-size: clamp(1rem, 1.22vw, 1.16rem);
+  --translated-body-size: clamp(0.98rem, 1.04vw, 1.08rem);
+}
+
+body.is-translated:is(.novels-page, .characters-page, .illustrations-page, .adaptation-page, .author-page, .rights-page) main :is(
+  .shared-page-header,
+  .book-illustrations-heading,
+  .adaptation-hero.shared-page-header,
+  .author-final-heading
+) {
+  box-sizing: border-box !important;
+  width: var(--page-header-width) !important;
+  max-width: var(--page-header-width) !important;
+  padding-inline: 0 !important;
+  margin-inline: auto !important;
+}
+
+body.is-translated main :where(
+  .shared-page-header,
+  .book-illustrations-heading,
+  .adaptation-hero.shared-page-header,
+  .author-final-heading
+) > :where(
+  .page-title,
+  .author-final-title,
+  .author-final-name,
+  h1,
+  h2,
+  p,
+  .characters-subtitle,
+  .page-disclaimer
+) {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  padding-inline: 0 !important;
+  margin-inline: 0 !important;
+  letter-spacing: 0 !important;
+  word-spacing: normal !important;
+  text-wrap: wrap !important;
+}
+
+body.is-translated main :where(
+  .book-copy,
+  .saga-overview,
+  .season-structure-box,
+  .rights-positioning,
+  .author-final-bio,
+  .author-miniatures-frame,
+  .contact-form
+) :where(
+  h1,
+  h2,
+  h3,
+  h4,
+  p:not(.series-label):not(.word-count):not(.book-progress),
+  li,
+  .direct-inquiries,
+  .author-miniatures-copy
+) {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  padding-inline: 0 !important;
+  margin-inline: 0 !important;
+  letter-spacing: 0 !important;
+  word-spacing: normal !important;
+}
+
+body.is-translated.is-rtl main :where(
+  .shared-page-header,
+  .book-illustrations-heading,
+  .adaptation-hero.shared-page-header,
+  .author-final-heading,
+  .book-copy,
+  .saga-overview,
+  .season-structure-box,
+  .rights-positioning,
+  .author-final-bio,
+  .author-miniatures-frame,
+  .contact-form
+) {
+  direction: rtl !important;
+  text-align: right !important;
+}
+
+body.is-translated.is-ltr main :where(
+  .shared-page-header,
+  .book-illustrations-heading,
+  .adaptation-hero.shared-page-header,
+  .author-final-heading,
+  .book-copy,
+  .saga-overview,
+  .season-structure-box,
+  .rights-positioning,
+  .author-final-bio,
+  .author-miniatures-frame,
+  .contact-form
+) {
+  direction: ltr !important;
+  text-align: left !important;
+}
+
+body.is-translated.is-rtl main :where(
+  .shared-page-header,
+  .book-illustrations-heading,
+  .adaptation-hero.shared-page-header,
+  .author-final-heading,
+  .book-copy,
+  .saga-overview,
+  .season-structure-box,
+  .rights-positioning,
+  .author-final-bio,
+  .author-miniatures-frame,
+  .contact-form
+) :where(
+  .page-title,
+  .author-final-title,
+  .author-final-name,
+  h1,
+  h2,
+  h3,
+  h4
+):not(.open-book-title):not(.book-select-card strong) {
+  direction: rtl !important;
+  text-align: right !important;
+  text-align-last: right !important;
+}
+
+body.is-translated.is-ltr main :where(
+  .shared-page-header,
+  .book-illustrations-heading,
+  .adaptation-hero.shared-page-header,
+  .author-final-heading,
+  .book-copy,
+  .saga-overview,
+  .season-structure-box,
+  .rights-positioning,
+  .author-final-bio,
+  .author-miniatures-frame,
+  .contact-form
+) :where(
+  .page-title,
+  .author-final-title,
+  .author-final-name,
+  h1,
+  h2,
+  h3,
+  h4
+):not(.open-book-title):not(.book-select-card strong) {
+  direction: ltr !important;
+  text-align: left !important;
+  text-align-last: left !important;
+}
+
+body.is-translated.is-rtl main :where(
+  .shared-page-header,
+  .book-illustrations-heading,
+  .adaptation-hero.shared-page-header,
+  .book-copy,
+  .saga-overview,
+  .season-structure-box,
+  .rights-positioning,
+  .author-final-bio,
+  .author-miniatures-frame,
+  .contact-form
+) :where(
+  p:not(.series-label):not(.word-count):not(.book-progress):not(.form-status),
+  li,
+  .characters-subtitle,
+  .page-disclaimer,
+  .hero-hook,
+  .season-format,
+  .author-miniatures-copy,
+  .direct-inquiries
+) {
+  direction: rtl !important;
+  text-align: justify !important;
+  text-align-last: right !important;
+  text-justify: auto !important;
+}
+
+body.is-translated.is-ltr main :where(
+  .shared-page-header,
+  .book-illustrations-heading,
+  .adaptation-hero.shared-page-header,
+  .book-copy,
+  .saga-overview,
+  .season-structure-box,
+  .rights-positioning,
+  .author-final-bio,
+  .author-miniatures-frame,
+  .contact-form
+) :where(
+  p:not(.series-label):not(.word-count):not(.book-progress):not(.form-status),
+  li,
+  .characters-subtitle,
+  .page-disclaimer,
+  .hero-hook,
+  .season-format,
+  .author-miniatures-copy,
+  .direct-inquiries
+) {
+  direction: ltr !important;
+  text-align: justify !important;
+  text-align-last: left !important;
+  text-justify: auto !important;
+}
+
+body.is-translated main :where(
+  .site-nav a,
+  .button,
+  .text-button,
+  .book-control,
+  .book-progress,
+  .open-book-title,
+  .book-select-card,
+  .book-select-card strong,
+  .book-select-kicker,
+  .book-illustration figcaption,
+  .series-label,
+  .word-count,
+  .form-status
+) {
+  text-align-last: auto !important;
+}
