@@ -1675,6 +1675,7 @@ const visitorCounter = (() => {
     const isRtlLanguage = isRtlLanguageCode(normalizedLanguageCode);
     const translated = isTranslatedPage() || normalizedLanguageCode !== "en";
     const currentUrl = getUrl(window.location.href);
+    const isGoogleProxyPage = Boolean(currentUrl && isTranslateProxyUrl(currentUrl));
     const languageClassName = `lang-${normalizedLanguageCode.toLowerCase()}`;
 
     document.documentElement.classList.toggle("translated-ltr", translated && !isRtlLanguage);
@@ -1683,6 +1684,8 @@ const visitorCounter = (() => {
     document.documentElement.classList.toggle("is-translated", translated);
     document.documentElement.classList.toggle("is-untranslated", !translated);
     document.documentElement.classList.toggle("is-google-translated", translated);
+    document.documentElement.classList.toggle("is-google-translate", translated);
+    document.documentElement.classList.toggle("google-proxy-page", isGoogleProxyPage);
     document.documentElement.classList.toggle("is-rtl", isRtlLanguage);
     document.documentElement.classList.toggle("is-ltr", !isRtlLanguage);
     document.body.classList.toggle("translated-ltr", translated && !isRtlLanguage);
@@ -1691,13 +1694,14 @@ const visitorCounter = (() => {
     document.body.classList.toggle("is-translated", translated);
     document.body.classList.toggle("is-untranslated", !translated);
     document.body.classList.toggle("is-google-translated", translated);
+    document.body.classList.toggle("is-google-translate", translated);
     document.body.classList.toggle("translated-ar", isArabic);
     document.body.classList.toggle("rtl-lang", isRtlLanguage);
     document.body.classList.toggle("lang-ar", isArabic);
     document.body.classList.toggle("is-arabic-translation", isArabic);
     document.body.classList.toggle("is-rtl", isRtlLanguage);
     document.body.classList.toggle("is-ltr", !isRtlLanguage);
-    document.body.classList.toggle("google-proxy-page", Boolean(currentUrl && isTranslateProxyUrl(currentUrl)));
+    document.body.classList.toggle("google-proxy-page", isGoogleProxyPage);
     document.documentElement.classList.remove(...Array.from(document.documentElement.classList).filter((className) => className.startsWith("lang-")));
     document.body.classList.remove(...Array.from(document.body.classList).filter((className) => className.startsWith("lang-")));
     document.documentElement.classList.add(languageClassName);

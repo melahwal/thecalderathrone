@@ -13,6 +13,12 @@ body.is-translated {
   --translated-shell-width: min(100% - 48px, 1164px);
   --translated-reading-width: min(100% - 48px, 980px);
   --translated-card-gap: clamp(18px, 2vw, 28px);
+  --translated-title-size: clamp(2.45rem, 4.8vw, 3.75rem);
+  --translated-heading-size: clamp(1.75rem, 3vw, 2.6rem);
+  --translated-body-size: clamp(1.02rem, 1.28vw, 1.18rem);
+  --translated-lead-size: clamp(1.08rem, 1.55vw, 1.36rem);
+  word-spacing: normal;
+  letter-spacing: 0;
 }
 
 body.is-translated main,
@@ -32,6 +38,18 @@ body.is-translated main :where(.page-title, h1, h2, h3, h4):not(.open-book-title
   max-width: var(--translated-shell-width) !important;
   margin-inline: auto !important;
   overflow-wrap: anywhere;
+  line-height: 1.05 !important;
+  letter-spacing: 0 !important;
+  word-spacing: normal !important;
+  text-wrap: balance;
+}
+
+body.is-translated main :where(.page-title, h1):not(.open-book-title) {
+  font-size: var(--translated-title-size) !important;
+}
+
+body.is-translated main :where(h2, h3, h4):not(.open-book-title):not(.book-select-card strong) {
+  font-size: var(--translated-heading-size) !important;
 }
 
 body.is-translated main :where(
@@ -56,6 +74,15 @@ body.is-translated main :where(
   overflow-wrap: anywhere;
   word-break: normal;
   hyphens: auto;
+  font-size: var(--translated-body-size) !important;
+  line-height: 1.62 !important;
+  letter-spacing: 0 !important;
+  word-spacing: normal !important;
+}
+
+body.is-translated main :where(.characters-subtitle, .page-disclaimer, .section-intro, .hero-subtitle, .tagline, .hero-hook) {
+  font-size: var(--translated-lead-size) !important;
+  line-height: 1.58 !important;
 }
 
 body.is-translated.is-rtl {
@@ -87,8 +114,9 @@ body.is-translated.is-rtl main :where(
   .direct-inquiries
 ) {
   direction: rtl !important;
-  text-align: justify !important;
+  text-align: right !important;
   text-align-last: right !important;
+  text-justify: auto !important;
 }
 
 body.is-translated.is-ltr {
@@ -120,8 +148,9 @@ body.is-translated.is-ltr main :where(
   .direct-inquiries
 ) {
   direction: ltr !important;
-  text-align: justify !important;
+  text-align: left !important;
   text-align-last: left !important;
+  text-justify: auto !important;
 }
 
 body.is-translated .site-header,
@@ -282,13 +311,13 @@ body.is-translated.illustrations-page .book-control-return {
 
 body.is-translated.is-rtl.illustrations-page .page-disclaimer {
   direction: rtl !important;
-  text-align: justify !important;
+  text-align: right !important;
   text-align-last: right !important;
 }
 
 body.is-translated.is-ltr.illustrations-page .page-disclaimer {
   direction: ltr !important;
-  text-align: justify !important;
+  text-align: left !important;
   text-align-last: left !important;
 }
 
@@ -307,8 +336,9 @@ body.is-translated.is-rtl.rights-page main .direct-inquiries {
   max-width: var(--translated-reading-width) !important;
   margin-inline: auto !important;
   direction: rtl !important;
-  text-align: justify !important;
+  text-align: right !important;
   text-align-last: right !important;
+  text-justify: auto !important;
 }
 
 body.is-translated.is-ltr.characters-page main .characters-subtitle,
@@ -321,8 +351,9 @@ body.is-translated.is-ltr.rights-page main .direct-inquiries {
   max-width: var(--translated-reading-width) !important;
   margin-inline: auto !important;
   direction: ltr !important;
-  text-align: justify !important;
+  text-align: left !important;
   text-align-last: left !important;
+  text-justify: auto !important;
 }
 
 body.is-translated.is-rtl.rights-page .contact-form label,
@@ -345,8 +376,9 @@ body.is-translated.is-rtl.author-page.author-page-final main .author-final-bio p
 body.is-translated.is-rtl.author-page.author-page-final main .author-miniatures-copy {
   max-width: var(--translated-reading-width) !important;
   direction: rtl !important;
-  text-align: justify !important;
+  text-align: right !important;
   text-align-last: right !important;
+  text-justify: auto !important;
 }
 
 html.is-translated.is-ltr body.author-page.author-page-final main .author-final-bio p,
@@ -355,8 +387,9 @@ body.is-translated.is-ltr.author-page.author-page-final main .author-final-bio p
 body.is-translated.is-ltr.author-page.author-page-final main .author-miniatures-copy {
   max-width: var(--translated-reading-width) !important;
   direction: ltr !important;
-  text-align: justify !important;
+  text-align: left !important;
   text-align-last: left !important;
+  text-justify: auto !important;
 }
 
 html[dir="rtl"].is-translated.is-rtl.is-arabic-translation body.lang-ar.author-page.author-page-final main .author-final-row .author-final-bio p,
@@ -364,8 +397,47 @@ html[dir="rtl"].is-translated.is-rtl.is-arabic-translation body.lang-ar.author-p
 body.is-translated.is-rtl.lang-ar.author-page.author-page-final main .author-final-row .author-final-bio p,
 body.is-translated.is-rtl.lang-ar.author-page.author-page-final main .author-miniatures-copy {
   direction: rtl !important;
-  text-align: justify !important;
+  text-align: right !important;
   text-align-last: right !important;
+  text-justify: auto !important;
+}
+
+body.is-translated:is(.novels-page, .characters-page, .illustrations-page, .adaptation-page, .author-page, .rights-page) main :is(.page-title, .author-final-title, h1):not(.open-book-title) {
+  width: var(--translated-shell-width) !important;
+  max-width: var(--translated-shell-width) !important;
+  margin-inline: auto !important;
+  font-size: var(--translated-title-size) !important;
+  line-height: 1.08 !important;
+  letter-spacing: 0 !important;
+  word-spacing: normal !important;
+}
+
+body.is-translated.illustrations-page main #book-illustrations-title {
+  font-size: var(--translated-title-size) !important;
+}
+
+body.is-translated:is(.novels-page, .characters-page, .illustrations-page, .adaptation-page, .author-page, .rights-page) main :is(.characters-subtitle, .page-disclaimer, .hero-subtitle, .section-intro, .tagline, .hero-hook, .author-miniatures-copy) {
+  width: var(--translated-reading-width) !important;
+  max-width: var(--translated-reading-width) !important;
+  margin-inline: auto !important;
+  font-size: var(--translated-lead-size) !important;
+  line-height: 1.58 !important;
+  letter-spacing: 0 !important;
+  word-spacing: normal !important;
+}
+
+body.is-translated.is-rtl:is(.novels-page, .characters-page, .illustrations-page, .adaptation-page, .author-page, .rights-page) main :is(.page-title, .author-final-title, h1):not(.open-book-title),
+body.is-translated.is-rtl:is(.novels-page, .characters-page, .illustrations-page, .adaptation-page, .author-page, .rights-page) main :is(.characters-subtitle, .page-disclaimer, .hero-subtitle, .section-intro, .tagline, .hero-hook, .author-miniatures-copy) {
+  direction: rtl !important;
+  text-align: right !important;
+  text-align-last: right !important;
+}
+
+body.is-translated.is-ltr:is(.novels-page, .characters-page, .illustrations-page, .adaptation-page, .author-page, .rights-page) main :is(.page-title, .author-final-title, h1):not(.open-book-title),
+body.is-translated.is-ltr:is(.novels-page, .characters-page, .illustrations-page, .adaptation-page, .author-page, .rights-page) main :is(.characters-subtitle, .page-disclaimer, .hero-subtitle, .section-intro, .tagline, .hero-hook, .author-miniatures-copy) {
+  direction: ltr !important;
+  text-align: left !important;
+  text-align-last: left !important;
 }
 
 @media (max-width: 900px) {
