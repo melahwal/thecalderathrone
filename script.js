@@ -1740,6 +1740,18 @@ const visitorCounter = (() => {
     });
   }
 
+  function getLanguageSwitcherMount() {
+    return document.querySelector("[data-header]") || document.body;
+  }
+
+  function mountLanguageSwitcher(switcher) {
+    const mount = getLanguageSwitcherMount();
+
+    if (switcher && mount && switcher.parentElement !== mount) {
+      mount.append(switcher);
+    }
+  }
+
   function decorateLanguageButton(button) {
     if (!button) {
       return;
@@ -1766,6 +1778,7 @@ const visitorCounter = (() => {
       const existingButton = existingSwitcher.querySelector(".translate-floating-button");
       const existingMenu = existingSwitcher.querySelector(".translate-floating-menu");
 
+      mountLanguageSwitcher(existingSwitcher);
       decorateLanguageButton(existingButton);
       existingMenu?.setAttribute("data-language-menu", "true");
 
@@ -1806,7 +1819,7 @@ const visitorCounter = (() => {
     });
 
     switcher.append(button, menu);
-    document.body.append(switcher);
+    mountLanguageSwitcher(switcher);
     syncFloatingLanguageSwitcherState(false);
     syncHeaderMetrics();
   }

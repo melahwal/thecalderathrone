@@ -1051,3 +1051,137 @@ body.is-translated main :where(
 ) {
   text-align-last: auto !important;
 }
+
+/* Phase 18: the language selector belongs to the header controls, not the page body. */
+.site-header > #persistent-language-switcher.translate-floating-control,
+.site-header > .translate-floating-control {
+  position: relative !important;
+  inset: auto !important;
+  top: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+  left: auto !important;
+  transform: none !important;
+  z-index: 3 !important;
+  order: 3;
+  flex: 0 0 auto;
+  align-self: center;
+  display: inline-flex !important;
+  margin: 0 !important;
+  max-width: none !important;
+  direction: ltr !important;
+}
+
+.site-header > .brand {
+  order: 1;
+}
+
+.site-header > .site-nav {
+  order: 2;
+}
+
+.site-header > .nav-toggle {
+  order: 4;
+}
+
+.site-header > #persistent-language-switcher .translate-floating-button,
+.site-header > .translate-floating-control .translate-floating-button {
+  min-height: 36px !important;
+  min-width: 0 !important;
+  gap: 8px !important;
+  padding: 8px 13px !important;
+  font-size: 0.74rem !important;
+  line-height: 1 !important;
+  white-space: nowrap !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 245, 206, 0.22),
+    0 10px 24px rgba(0, 0, 0, 0.24),
+    0 0 0 1px rgba(105, 72, 28, 0.52) !important;
+}
+
+.site-header > #persistent-language-switcher .translate-floating-globe,
+.site-header > .translate-floating-control .translate-floating-globe {
+  width: 20px !important;
+  height: 20px !important;
+  font-size: 0.78rem !important;
+}
+
+.site-header > #persistent-language-switcher .translate-floating-label,
+.site-header > .translate-floating-control .translate-floating-label {
+  font-size: 0.68rem !important;
+  letter-spacing: 0.1em !important;
+}
+
+.site-header > #persistent-language-switcher .translate-floating-menu,
+.site-header > .translate-floating-control .translate-floating-menu {
+  position: absolute !important;
+  top: calc(100% + 12px) !important;
+  right: 0 !important;
+  bottom: auto !important;
+  left: auto !important;
+  z-index: 2147483300 !important;
+  max-width: calc(100vw - 32px) !important;
+}
+
+body.is-rtl .site-header > #persistent-language-switcher,
+body.is-rtl .site-header > .translate-floating-control,
+body.is-ltr .site-header > #persistent-language-switcher,
+body.is-ltr .site-header > .translate-floating-control,
+body.translated-rtl .site-header > #persistent-language-switcher,
+body.translated-rtl .site-header > .translate-floating-control,
+body.translated-ltr .site-header > #persistent-language-switcher,
+body.translated-ltr .site-header > .translate-floating-control {
+  position: relative !important;
+  inset: auto !important;
+  top: auto !important;
+  right: auto !important;
+  left: auto !important;
+}
+
+@media (max-width: 1180px) {
+  .site-header {
+    gap: clamp(8px, 1.2vw, 14px) !important;
+  }
+
+  .site-header > .site-nav {
+    gap: clamp(6px, 0.8vw, 10px) !important;
+  }
+
+  .site-header > .site-nav a,
+  .site-header > #persistent-language-switcher .translate-floating-button,
+  .site-header > .translate-floating-control .translate-floating-button {
+    padding-inline: clamp(9px, 1vw, 12px) !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .site-header > .brand {
+    max-width: calc(100vw - 184px) !important;
+  }
+
+  .site-header > #persistent-language-switcher.translate-floating-control,
+  .site-header > .translate-floating-control {
+    margin-inline-start: auto !important;
+  }
+
+  .site-header > #persistent-language-switcher .translate-floating-button,
+  .site-header > .translate-floating-control .translate-floating-button {
+    min-height: 38px !important;
+    gap: 6px !important;
+    padding: 7px 9px !important;
+    font-size: 0.66rem !important;
+  }
+
+  .site-header > #persistent-language-switcher .translate-floating-globe,
+  .site-header > .translate-floating-control .translate-floating-globe {
+    width: 19px !important;
+    height: 19px !important;
+    font-size: 0.74rem !important;
+  }
+
+  .site-header > #persistent-language-switcher .translate-floating-label,
+  .site-header > .translate-floating-control .translate-floating-label {
+    font-size: 0.62rem !important;
+    letter-spacing: 0.08em !important;
+  }
+}

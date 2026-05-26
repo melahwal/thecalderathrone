@@ -1,0 +1,1003 @@
+{
+  "generatedAt": "2026-05-26T21:29:20.824Z",
+  "english": [
+    {
+      "pathName": "/index.html",
+      "href": "http://127.0.0.1:8131/index.html",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "bodyClass": "home-page is-untranslated is-ltr lang-en",
+      "htmlDir": "ltr",
+      "bodyDir": "ltr",
+      "switcherInHeader": true,
+      "switcherVisible": true,
+      "afterRights": true,
+      "aligned": true,
+      "contained": true,
+      "overflowX": false,
+      "header": {
+        "left": 0,
+        "right": 1425,
+        "top": 0,
+        "bottom": 76,
+        "width": 1425,
+        "height": 76,
+        "position": "fixed",
+        "display": "flex"
+      },
+      "rights": {
+        "left": 1179.08,
+        "right": 1256.31,
+        "top": 19.5,
+        "bottom": 55.5,
+        "width": 77.23,
+        "height": 36,
+        "position": "static",
+        "display": "flex"
+      },
+      "button": {
+        "left": 1276.31,
+        "right": 1367.41,
+        "top": 18.5,
+        "bottom": 56.5,
+        "width": 91.09,
+        "height": 38,
+        "position": "relative",
+        "display": "flex"
+      }
+    },
+    {
+      "pathName": "/novels.html",
+      "href": "http://127.0.0.1:8131/novels.html",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "bodyClass": "novels-page is-untranslated is-ltr lang-en",
+      "htmlDir": "ltr",
+      "bodyDir": "ltr",
+      "switcherInHeader": true,
+      "switcherVisible": true,
+      "afterRights": true,
+      "aligned": true,
+      "contained": true,
+      "overflowX": false,
+      "header": {
+        "left": 0,
+        "right": 1425,
+        "top": 0,
+        "bottom": 76,
+        "width": 1425,
+        "height": 76,
+        "position": "fixed",
+        "display": "flex"
+      },
+      "rights": {
+        "left": 1179.08,
+        "right": 1256.31,
+        "top": 19.5,
+        "bottom": 55.5,
+        "width": 77.23,
+        "height": 36,
+        "position": "static",
+        "display": "flex"
+      },
+      "button": {
+        "left": 1276.31,
+        "right": 1367.41,
+        "top": 18.5,
+        "bottom": 56.5,
+        "width": 91.09,
+        "height": 38,
+        "position": "relative",
+        "display": "flex"
+      }
+    },
+    {
+      "pathName": "/characters.html",
+      "href": "http://127.0.0.1:8131/characters.html",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "bodyClass": "characters-page is-untranslated is-ltr lang-en",
+      "htmlDir": "ltr",
+      "bodyDir": "ltr",
+      "switcherInHeader": true,
+      "switcherVisible": true,
+      "afterRights": true,
+      "aligned": true,
+      "contained": true,
+      "overflowX": false,
+      "header": {
+        "left": 0,
+        "right": 1425,
+        "top": 0,
+        "bottom": 76,
+        "width": 1425,
+        "height": 76,
+        "position": "fixed",
+        "display": "flex"
+      },
+      "rights": {
+        "left": 1179.08,
+        "right": 1256.31,
+        "top": 19.5,
+        "bottom": 55.5,
+        "width": 77.23,
+        "height": 36,
+        "position": "static",
+        "display": "flex"
+      },
+      "button": {
+        "left": 1276.31,
+        "right": 1367.41,
+        "top": 18.5,
+        "bottom": 56.5,
+        "width": 91.09,
+        "height": 38,
+        "position": "relative",
+        "display": "flex"
+      }
+    },
+    {
+      "pathName": "/illustrations.html",
+      "href": "http://127.0.0.1:8131/illustrations.html",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "bodyClass": "illustrations-page is-untranslated is-ltr lang-en",
+      "htmlDir": "ltr",
+      "bodyDir": "ltr",
+      "switcherInHeader": true,
+      "switcherVisible": true,
+      "afterRights": true,
+      "aligned": true,
+      "contained": true,
+      "overflowX": false,
+      "header": {
+        "left": 0,
+        "right": 1425,
+        "top": 0,
+        "bottom": 76,
+        "width": 1425,
+        "height": 76,
+        "position": "fixed",
+        "display": "flex"
+      },
+      "rights": {
+        "left": 1179.08,
+        "right": 1256.31,
+        "top": 19.5,
+        "bottom": 55.5,
+        "width": 77.23,
+        "height": 36,
+        "position": "static",
+        "display": "flex"
+      },
+      "button": {
+        "left": 1276.31,
+        "right": 1367.41,
+        "top": 18.5,
+        "bottom": 56.5,
+        "width": 91.09,
+        "height": 38,
+        "position": "relative",
+        "display": "flex"
+      }
+    },
+    {
+      "pathName": "/adaptation.html",
+      "href": "http://127.0.0.1:8131/adaptation.html",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "bodyClass": "adaptation-page is-untranslated is-ltr lang-en",
+      "htmlDir": "ltr",
+      "bodyDir": "ltr",
+      "switcherInHeader": true,
+      "switcherVisible": true,
+      "afterRights": true,
+      "aligned": true,
+      "contained": true,
+      "overflowX": false,
+      "header": {
+        "left": 0,
+        "right": 1425,
+        "top": 0,
+        "bottom": 76,
+        "width": 1425,
+        "height": 76,
+        "position": "fixed",
+        "display": "flex"
+      },
+      "rights": {
+        "left": 1179.08,
+        "right": 1256.31,
+        "top": 19.5,
+        "bottom": 55.5,
+        "width": 77.23,
+        "height": 36,
+        "position": "static",
+        "display": "flex"
+      },
+      "button": {
+        "left": 1276.31,
+        "right": 1367.41,
+        "top": 18.5,
+        "bottom": 56.5,
+        "width": 91.09,
+        "height": 38,
+        "position": "relative",
+        "display": "flex"
+      }
+    },
+    {
+      "pathName": "/author.html",
+      "href": "http://127.0.0.1:8131/author.html",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "bodyClass": "author-page author-page-final is-untranslated is-ltr lang-en",
+      "htmlDir": "ltr",
+      "bodyDir": "ltr",
+      "switcherInHeader": true,
+      "switcherVisible": true,
+      "afterRights": true,
+      "aligned": true,
+      "contained": true,
+      "overflowX": false,
+      "header": {
+        "left": 0,
+        "right": 1425,
+        "top": 0,
+        "bottom": 76,
+        "width": 1425,
+        "height": 76,
+        "position": "fixed",
+        "display": "flex"
+      },
+      "rights": {
+        "left": 1177.08,
+        "right": 1256.31,
+        "top": 19.5,
+        "bottom": 55.5,
+        "width": 79.23,
+        "height": 36,
+        "position": "static",
+        "display": "flex"
+      },
+      "button": {
+        "left": 1276.31,
+        "right": 1367.41,
+        "top": 18.5,
+        "bottom": 56.5,
+        "width": 91.09,
+        "height": 38,
+        "position": "relative",
+        "display": "flex"
+      }
+    },
+    {
+      "pathName": "/rights.html",
+      "href": "http://127.0.0.1:8131/rights.html",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "bodyClass": "rights-page is-untranslated is-ltr lang-en",
+      "htmlDir": "ltr",
+      "bodyDir": "ltr",
+      "switcherInHeader": true,
+      "switcherVisible": true,
+      "afterRights": true,
+      "aligned": true,
+      "contained": true,
+      "overflowX": false,
+      "header": {
+        "left": 0,
+        "right": 1425,
+        "top": 0,
+        "bottom": 76,
+        "width": 1425,
+        "height": 76,
+        "position": "fixed",
+        "display": "flex"
+      },
+      "rights": {
+        "left": 1179.08,
+        "right": 1256.31,
+        "top": 19.5,
+        "bottom": 55.5,
+        "width": 77.23,
+        "height": 36,
+        "position": "static",
+        "display": "flex"
+      },
+      "button": {
+        "left": 1276.31,
+        "right": 1367.41,
+        "top": 18.5,
+        "bottom": 56.5,
+        "width": 91.09,
+        "height": 38,
+        "position": "relative",
+        "display": "flex"
+      }
+    }
+  ],
+  "arabic": [
+    {
+      "pathName": "/novels.html?_x_tr_tl=ar",
+      "href": "http://127.0.0.1:8131/novels.html?_x_tr_tl=ar",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "bodyClass": "novels-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl lang-ar",
+      "htmlDir": "rtl",
+      "bodyDir": "rtl",
+      "switcherInHeader": true,
+      "switcherVisible": true,
+      "afterRights": true,
+      "aligned": true,
+      "contained": true,
+      "overflowX": false,
+      "header": {
+        "left": 32,
+        "right": 1425,
+        "top": 0,
+        "bottom": 76,
+        "width": 1393,
+        "height": 76,
+        "position": "fixed",
+        "display": "flex"
+      },
+      "rights": {
+        "left": 1137.31,
+        "right": 1262.47,
+        "top": 19.5,
+        "bottom": 55.5,
+        "width": 125.16,
+        "height": 36,
+        "position": "static",
+        "display": "flex"
+      },
+      "button": {
+        "left": 1286.47,
+        "right": 1367.41,
+        "top": 18.5,
+        "bottom": 56.5,
+        "width": 80.94,
+        "height": 38,
+        "position": "relative",
+        "display": "flex"
+      }
+    },
+    {
+      "pathName": "/characters.html?_x_tr_tl=ar",
+      "href": "http://127.0.0.1:8131/characters.html?_x_tr_tl=ar",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "bodyClass": "characters-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl lang-ar",
+      "htmlDir": "rtl",
+      "bodyDir": "rtl",
+      "switcherInHeader": true,
+      "switcherVisible": true,
+      "afterRights": true,
+      "aligned": true,
+      "contained": true,
+      "overflowX": false,
+      "header": {
+        "left": 32,
+        "right": 1425,
+        "top": 0,
+        "bottom": 76,
+        "width": 1393,
+        "height": 76,
+        "position": "fixed",
+        "display": "flex"
+      },
+      "rights": {
+        "left": 1137.31,
+        "right": 1262.47,
+        "top": 19.5,
+        "bottom": 55.5,
+        "width": 125.16,
+        "height": 36,
+        "position": "static",
+        "display": "flex"
+      },
+      "button": {
+        "left": 1286.47,
+        "right": 1367.41,
+        "top": 18.5,
+        "bottom": 56.5,
+        "width": 80.94,
+        "height": 38,
+        "position": "relative",
+        "display": "flex"
+      }
+    },
+    {
+      "pathName": "/adaptation.html?_x_tr_tl=ar",
+      "href": "http://127.0.0.1:8131/adaptation.html?_x_tr_tl=ar",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "bodyClass": "adaptation-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl lang-ar",
+      "htmlDir": "rtl",
+      "bodyDir": "rtl",
+      "switcherInHeader": true,
+      "switcherVisible": true,
+      "afterRights": true,
+      "aligned": true,
+      "contained": true,
+      "overflowX": false,
+      "header": {
+        "left": 32,
+        "right": 1425,
+        "top": 0,
+        "bottom": 76,
+        "width": 1393,
+        "height": 76,
+        "position": "fixed",
+        "display": "flex"
+      },
+      "rights": {
+        "left": 1137.31,
+        "right": 1262.47,
+        "top": 19.5,
+        "bottom": 55.5,
+        "width": 125.16,
+        "height": 36,
+        "position": "static",
+        "display": "flex"
+      },
+      "button": {
+        "left": 1286.47,
+        "right": 1367.41,
+        "top": 18.5,
+        "bottom": 56.5,
+        "width": 80.94,
+        "height": 38,
+        "position": "relative",
+        "display": "flex"
+      }
+    },
+    {
+      "pathName": "/author.html?_x_tr_tl=ar",
+      "href": "http://127.0.0.1:8131/author.html?_x_tr_tl=ar",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "bodyClass": "author-page author-page-final translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl lang-ar",
+      "htmlDir": "rtl",
+      "bodyDir": "rtl",
+      "switcherInHeader": true,
+      "switcherVisible": true,
+      "afterRights": true,
+      "aligned": true,
+      "contained": true,
+      "overflowX": false,
+      "header": {
+        "left": 32,
+        "right": 1425,
+        "top": 0,
+        "bottom": 76,
+        "width": 1393,
+        "height": 76,
+        "position": "fixed",
+        "display": "flex"
+      },
+      "rights": {
+        "left": 1138.09,
+        "right": 1262.47,
+        "top": 19.5,
+        "bottom": 55.5,
+        "width": 124.38,
+        "height": 36,
+        "position": "static",
+        "display": "flex"
+      },
+      "button": {
+        "left": 1286.47,
+        "right": 1367.41,
+        "top": 18.5,
+        "bottom": 56.5,
+        "width": 80.94,
+        "height": 38,
+        "position": "relative",
+        "display": "flex"
+      }
+    },
+    {
+      "pathName": "/rights.html?_x_tr_tl=ar",
+      "href": "http://127.0.0.1:8131/rights.html?_x_tr_tl=ar",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "bodyClass": "rights-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl lang-ar",
+      "htmlDir": "rtl",
+      "bodyDir": "rtl",
+      "switcherInHeader": true,
+      "switcherVisible": true,
+      "afterRights": true,
+      "aligned": true,
+      "contained": true,
+      "overflowX": false,
+      "header": {
+        "left": 32,
+        "right": 1425,
+        "top": 0,
+        "bottom": 76,
+        "width": 1393,
+        "height": 76,
+        "position": "fixed",
+        "display": "flex"
+      },
+      "rights": {
+        "left": 1137.31,
+        "right": 1262.47,
+        "top": 19.5,
+        "bottom": 55.5,
+        "width": 125.16,
+        "height": 36,
+        "position": "static",
+        "display": "flex"
+      },
+      "button": {
+        "left": 1286.47,
+        "right": 1367.41,
+        "top": 18.5,
+        "bottom": 56.5,
+        "width": 80.94,
+        "height": 38,
+        "position": "relative",
+        "display": "flex"
+      }
+    },
+    {
+      "pathName": "/illustrations.html?_x_tr_tl=ar",
+      "href": "http://127.0.0.1:8131/illustrations.html?_x_tr_tl=ar",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "bodyClass": "illustrations-page translated-rtl google-translated is-translated is-google-translated is-google-translate translated-ar rtl-lang is-arabic-translation is-rtl lang-ar",
+      "htmlDir": "rtl",
+      "bodyDir": "rtl",
+      "switcherInHeader": true,
+      "switcherVisible": true,
+      "afterRights": true,
+      "aligned": true,
+      "contained": true,
+      "overflowX": false,
+      "header": {
+        "left": 32,
+        "right": 1425,
+        "top": 0,
+        "bottom": 76,
+        "width": 1393,
+        "height": 76,
+        "position": "fixed",
+        "display": "flex"
+      },
+      "rights": {
+        "left": 1137.31,
+        "right": 1262.47,
+        "top": 19.5,
+        "bottom": 55.5,
+        "width": 125.16,
+        "height": 36,
+        "position": "static",
+        "display": "flex"
+      },
+      "button": {
+        "left": 1286.47,
+        "right": 1367.41,
+        "top": 18.5,
+        "bottom": 56.5,
+        "width": 80.94,
+        "height": 38,
+        "position": "relative",
+        "display": "flex"
+      }
+    }
+  ],
+  "ltr": [
+    {
+      "pathName": "/characters.html?_x_tr_tl=fr",
+      "href": "http://127.0.0.1:8131/characters.html?_x_tr_tl=fr",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "bodyClass": "characters-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr lang-fr",
+      "htmlDir": "ltr",
+      "bodyDir": "ltr",
+      "switcherInHeader": true,
+      "switcherVisible": true,
+      "afterRights": true,
+      "aligned": true,
+      "contained": true,
+      "overflowX": false,
+      "header": {
+        "left": 0,
+        "right": 1393,
+        "top": 0,
+        "bottom": 76,
+        "width": 1393,
+        "height": 76,
+        "position": "fixed",
+        "display": "flex"
+      },
+      "rights": {
+        "left": 1146.38,
+        "right": 1220.31,
+        "top": 19.5,
+        "bottom": 55.5,
+        "width": 73.94,
+        "height": 36,
+        "position": "static",
+        "display": "flex"
+      },
+      "button": {
+        "left": 1244.31,
+        "right": 1335.41,
+        "top": 18.5,
+        "bottom": 56.5,
+        "width": 91.09,
+        "height": 38,
+        "position": "relative",
+        "display": "flex"
+      }
+    },
+    {
+      "pathName": "/rights.html?_x_tr_tl=it",
+      "href": "http://127.0.0.1:8131/rights.html?_x_tr_tl=it",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "bodyClass": "rights-page translated-ltr google-translated is-translated is-google-translated is-google-translate is-ltr lang-it",
+      "htmlDir": "ltr",
+      "bodyDir": "ltr",
+      "switcherInHeader": true,
+      "switcherVisible": true,
+      "afterRights": true,
+      "aligned": true,
+      "contained": true,
+      "overflowX": false,
+      "header": {
+        "left": 0,
+        "right": 1393,
+        "top": 0,
+        "bottom": 76,
+        "width": 1393,
+        "height": 76,
+        "position": "fixed",
+        "display": "flex"
+      },
+      "rights": {
+        "left": 1146.38,
+        "right": 1220.31,
+        "top": 19.5,
+        "bottom": 55.5,
+        "width": 73.94,
+        "height": 36,
+        "position": "static",
+        "display": "flex"
+      },
+      "button": {
+        "left": 1244.31,
+        "right": 1335.41,
+        "top": 18.5,
+        "bottom": 56.5,
+        "width": 91.09,
+        "height": 38,
+        "position": "relative",
+        "display": "flex"
+      }
+    }
+  ],
+  "boundaries": [
+    {
+      "pathName": "/novels.html?_x_tr_tl=ar",
+      "parent": {
+        "left": 42.61,
+        "right": 1367.41,
+        "width": 1324.8,
+        "textAlign": "right",
+        "textAlignLast": "right",
+        "direction": "rtl"
+      },
+      "heading": {
+        "left": 42.61,
+        "right": 1367.41,
+        "width": 1324.8,
+        "textAlign": "right",
+        "textAlignLast": "right",
+        "direction": "rtl"
+      },
+      "para": {
+        "left": 42.61,
+        "right": 1367.41,
+        "width": 1324.8,
+        "textAlign": "right",
+        "textAlignLast": "right",
+        "direction": "rtl"
+      },
+      "diff": {
+        "left": 0,
+        "right": 0
+      },
+      "parentDiff": {
+        "ratio": 1
+      },
+      "pass": true
+    },
+    {
+      "pathName": "/characters.html?_x_tr_tl=ar",
+      "parent": {
+        "left": 42.61,
+        "right": 1367.41,
+        "width": 1324.8,
+        "textAlign": "right",
+        "textAlignLast": "right",
+        "direction": "rtl"
+      },
+      "heading": {
+        "left": 42.61,
+        "right": 1367.41,
+        "width": 1324.8,
+        "textAlign": "right",
+        "textAlignLast": "right",
+        "direction": "rtl"
+      },
+      "para": {
+        "left": 42.61,
+        "right": 1367.41,
+        "width": 1324.8,
+        "textAlign": "justify",
+        "textAlignLast": "right",
+        "direction": "rtl"
+      },
+      "diff": {
+        "left": 0,
+        "right": 0
+      },
+      "parentDiff": {
+        "ratio": 1
+      },
+      "pass": true
+    },
+    {
+      "pathName": "/adaptation.html?_x_tr_tl=ar",
+      "parent": {
+        "left": 42.61,
+        "right": 1367.41,
+        "width": 1324.8,
+        "textAlign": "right",
+        "textAlignLast": "right",
+        "direction": "rtl"
+      },
+      "heading": {
+        "left": 42.61,
+        "right": 1367.41,
+        "width": 1324.8,
+        "textAlign": "right",
+        "textAlignLast": "right",
+        "direction": "rtl"
+      },
+      "para": {
+        "left": 42.61,
+        "right": 1367.41,
+        "width": 1324.8,
+        "textAlign": "justify",
+        "textAlignLast": "right",
+        "direction": "rtl"
+      },
+      "diff": {
+        "left": 0,
+        "right": 0
+      },
+      "parentDiff": {
+        "ratio": 1
+      },
+      "pass": true
+    },
+    {
+      "pathName": "/author.html?_x_tr_tl=ar",
+      "parent": {
+        "left": 44.2,
+        "right": 1369,
+        "width": 1324.8,
+        "textAlign": "right",
+        "textAlignLast": "right",
+        "direction": "rtl"
+      },
+      "heading": {
+        "left": 44.2,
+        "right": 1369,
+        "width": 1324.8,
+        "textAlign": "right",
+        "textAlignLast": "right",
+        "direction": "rtl"
+      },
+      "para": {
+        "left": 44.2,
+        "right": 1369,
+        "width": 1324.8,
+        "textAlign": "right",
+        "textAlignLast": "right",
+        "direction": "rtl"
+      },
+      "diff": {
+        "left": 0,
+        "right": 0
+      },
+      "parentDiff": {
+        "ratio": 1
+      },
+      "pass": true
+    },
+    {
+      "pathName": "/rights.html?_x_tr_tl=ar",
+      "parent": {
+        "left": 42.61,
+        "right": 1367.41,
+        "width": 1324.8,
+        "textAlign": "right",
+        "textAlignLast": "right",
+        "direction": "rtl"
+      },
+      "heading": {
+        "left": 42.61,
+        "right": 1367.41,
+        "width": 1324.8,
+        "textAlign": "right",
+        "textAlignLast": "right",
+        "direction": "rtl"
+      },
+      "para": {
+        "left": 42.61,
+        "right": 1367.41,
+        "width": 1324.8,
+        "textAlign": "right",
+        "textAlignLast": "right",
+        "direction": "rtl"
+      },
+      "diff": {
+        "left": 0,
+        "right": 0
+      },
+      "parentDiff": {
+        "ratio": 1
+      },
+      "pass": true
+    },
+    {
+      "pathName": "/illustrations.html?_x_tr_tl=ar",
+      "parent": {
+        "left": 42.61,
+        "right": 1367.41,
+        "width": 1324.8,
+        "textAlign": "right",
+        "textAlignLast": "right",
+        "direction": "rtl"
+      },
+      "heading": {
+        "left": 42.61,
+        "right": 1367.41,
+        "width": 1324.8,
+        "textAlign": "right",
+        "textAlignLast": "right",
+        "direction": "rtl"
+      },
+      "para": {
+        "left": 42.61,
+        "right": 1367.41,
+        "width": 1324.8,
+        "textAlign": "justify",
+        "textAlignLast": "right",
+        "direction": "rtl"
+      },
+      "diff": {
+        "left": 0,
+        "right": 0
+      },
+      "parentDiff": {
+        "ratio": 1
+      },
+      "pass": true
+    },
+    {
+      "pathName": "/characters.html?_x_tr_tl=fr",
+      "parent": {
+        "left": 57.59,
+        "right": 1382.39,
+        "width": 1324.8,
+        "textAlign": "left",
+        "textAlignLast": "auto",
+        "direction": "ltr"
+      },
+      "heading": {
+        "left": 57.59,
+        "right": 1382.39,
+        "width": 1324.8,
+        "textAlign": "left",
+        "textAlignLast": "left",
+        "direction": "ltr"
+      },
+      "para": {
+        "left": 57.59,
+        "right": 1382.39,
+        "width": 1324.8,
+        "textAlign": "justify",
+        "textAlignLast": "left",
+        "direction": "ltr"
+      },
+      "diff": {
+        "left": 0,
+        "right": 0
+      },
+      "parentDiff": {
+        "ratio": 1
+      },
+      "pass": true
+    },
+    {
+      "pathName": "/rights.html?_x_tr_tl=it",
+      "parent": {
+        "left": 57.59,
+        "right": 1382.39,
+        "width": 1324.8,
+        "textAlign": "left",
+        "textAlignLast": "auto",
+        "direction": "ltr"
+      },
+      "heading": {
+        "left": 57.59,
+        "right": 1382.39,
+        "width": 1324.8,
+        "textAlign": "left",
+        "textAlignLast": "left",
+        "direction": "ltr"
+      },
+      "para": {
+        "left": 57.59,
+        "right": 1382.39,
+        "width": 1324.8,
+        "textAlign": "left",
+        "textAlignLast": "left",
+        "direction": "ltr"
+      },
+      "diff": {
+        "left": 0,
+        "right": 0
+      },
+      "parentDiff": {
+        "ratio": 1
+      },
+      "pass": true
+    }
+  ],
+  "summary": {
+    "englishHeaderPass": true,
+    "arabicHeaderPass": true,
+    "ltrHeaderPass": true,
+    "boundaryPass": true,
+    "allPassed": true
+  }
+}
