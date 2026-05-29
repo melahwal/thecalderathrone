@@ -1185,3 +1185,124 @@ body.translated-ltr .site-header > .translate-floating-control {
     letter-spacing: 0.08em !important;
   }
 }
+
+/* Mobile page-header spacing and Arabic RTL reading alignment. */
+@media (max-width: 768px) {
+  :root {
+    --page-header-top-gap: 34px;
+  }
+
+  body:is(.novels-page, .characters-page, .illustrations-page, .adaptation-page, .author-page, .rights-page, .world-page) main > .section:first-child:not(.hero),
+  body.author-page-final main .author-final-section {
+    padding-top: calc(var(--runtime-header-height) + var(--page-header-top-gap)) !important;
+  }
+}
+
+@media (max-width: 430px) {
+  :root {
+    --page-header-top-gap: 32px;
+  }
+}
+
+:where(html[dir="rtl"], html[lang^="ar"], html.translated-rtl, html.is-rtl, html.is-arabic-translation) body main :where(
+  .page-title,
+  .author-final-title,
+  .author-final-name,
+  h1,
+  h2,
+  h3,
+  h4
+):not(.open-book-title):not(.book-select-card strong),
+body:is([dir="rtl"], .lang-ar, .translated-rtl, .rtl-lang, .is-rtl, .is-arabic-translation) main :where(
+  .page-title,
+  .author-final-title,
+  .author-final-name,
+  h1,
+  h2,
+  h3,
+  h4
+):not(.open-book-title):not(.book-select-card strong) {
+  direction: rtl !important;
+  text-align: right !important;
+  text-align-last: right !important;
+}
+
+:where(html[dir="rtl"], html[lang^="ar"], html.translated-rtl, html.is-rtl, html.is-arabic-translation) body main :where(
+  li,
+  .section-intro,
+  .shared-page-header > h2,
+  .shared-page-header > p,
+  .characters-subtitle,
+  .page-disclaimer,
+  .home-copy-frame p,
+  .hero-hook,
+  .book-copy p:not(.series-label):not(.word-count),
+  .pitch-card p,
+  .saga-overview p,
+  .season-structure-box p,
+  .rights-positioning p,
+  .direct-inquiries,
+  .author-final-bio p,
+  .author-miniatures-copy
+),
+body:is([dir="rtl"], .lang-ar, .translated-rtl, .rtl-lang, .is-rtl, .is-arabic-translation) main :where(
+  li,
+  .section-intro,
+  .shared-page-header > h2,
+  .shared-page-header > p,
+  .characters-subtitle,
+  .page-disclaimer,
+  .home-copy-frame p,
+  .hero-hook,
+  .book-copy p:not(.series-label):not(.word-count),
+  .pitch-card p,
+  .saga-overview p,
+  .season-structure-box p,
+  .rights-positioning p,
+  .direct-inquiries,
+  .author-final-bio p,
+  .author-miniatures-copy
+) {
+  direction: rtl !important;
+  text-align: justify !important;
+  text-align-last: right !important;
+  text-justify: auto !important;
+}
+
+:where(html[dir="rtl"], html[lang^="ar"], html.translated-rtl, html.is-rtl, html.is-arabic-translation) body :where(
+  .site-header,
+  .site-header *,
+  .site-nav a,
+  .button,
+  .text-button,
+  .book-control,
+  .book-progress,
+  .open-book-title,
+  .book-select-card,
+  .book-select-card *,
+  .book-illustration figcaption,
+  .footer-stat,
+  .footer-stat *,
+  .translate-floating-control,
+  .translate-floating-control *
+),
+body:is([dir="rtl"], .lang-ar, .translated-rtl, .rtl-lang, .is-rtl, .is-arabic-translation) :where(
+  .site-header,
+  .site-header *,
+  .site-nav a,
+  .button,
+  .text-button,
+  .book-control,
+  .book-progress,
+  .open-book-title,
+  .book-select-card,
+  .book-select-card *,
+  .book-illustration figcaption,
+  .footer-stat,
+  .footer-stat *,
+  .translate-floating-control,
+  .translate-floating-control *
+) {
+  text-align-last: auto !important;
+  text-justify: auto !important;
+}
