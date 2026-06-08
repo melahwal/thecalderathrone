@@ -1,0 +1,18 @@
+Arabic landing alignment check
+Date/time: 2026-06-09 00:54:33 +03:00
+Local URL: http://127.0.0.1:8066/index.html?lang=ar
+
+Rendered browser validation:
+- Desktop Arabic Home hero: centered.
+- Mobile 390px Arabic Home hero: centered, hero center delta 0, no horizontal overflow.
+- Mobile 412px Arabic Home hero: centered, hero center delta 0, no horizontal overflow.
+- Mobile 430px Arabic Home hero: centered, hero center delta 0, no horizontal overflow.
+
+Computed checks:
+- Arabic home h1, eyebrow, subtitle, tagline, and intro frame text-align: center.
+- Arabic home h1, eyebrow, subtitle, tagline, and intro frame text-align-last: center.
+- Arabic home direction: rtl.
+
+Non-home Arabic long prose remains RTL reading text:
+- Arabic novels paragraphs: direction rtl, text-align justify, text-align-last right.
+- Arabic rights direct inquiry paragraph: direction rtl, text-align justify, text-align-last right.

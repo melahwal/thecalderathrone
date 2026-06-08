@@ -1,17 +1,17 @@
 # Caldera Translation Glossary Summary
 
-Date: 2026-06-08
+Date: 2026-06-09
 
 ## Protected Library Source
 
-No standalone saved glossary existed before this pass. The existing source was the protected-name and Arabic repair logic in `script.js`. A standalone glossary was created at `docs/translation/caldera_protected_glossary.md`, with a machine-readable companion at `data/translation/protected-names.json`.
+No standalone saved glossary existed before the controlled multilingual pass. The existing source was the protected-name and Arabic repair logic in `script.js`. A standalone glossary now exists at `docs/translation/caldera_protected_glossary.md`, with a machine-readable companion at `data/translation/protected-names.json`. Phase 2 adds `docs/translation/caldera_phase2_literary_glossary.md`.
 
 ## Author Handling
 
 - Mustafa EL Ahwal is preserved for LTR languages.
 - Arabic author page/footer use the existing approved Arabic visible form: مصطفى محمد الأحول.
 - The required Arabic home phrase is: مصطفى الأحول يقدم.
-- German home phrase is: Mustafa EL Ahwal präsentiert.
+- German home phrase is: Mustafa El Ahwal präsentiert.
 
 ## Title Handling
 
@@ -19,7 +19,7 @@ The Caldera Throne and all visible book titles are intentionally kept in English
 
 ## Terms Kept In English
 
-Book titles, character names, place names, faction/world terms, and the series title are kept in English unless already represented by an approved Arabic author-name form.
+The series title and visible book titles are kept in English. Arabic narrative prose uses the Phase 2 transliteration table for recurring character and place names where Arabic script improves readability.
 
 ## Controlled Languages
 

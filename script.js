@@ -787,7 +787,7 @@ const visitorCounter = (() => {
     "Varyn Ironfist": "سيد الحرب؛ جندي صارم وناجٍ من ولاءات متبدلة.",
     Kellus: "سيد المال، يترك بتحذيره الأخير مفتاح اللعبة في يد ليفيا.",
     Giv: "حارس بهرام الصامت؛ وفيّ كالصخر وخطر قبل أن يُرى الخطر.",
-    "The Twins â€“ Turgut & Turan": "توأمان منفّذان لا يرحمان، يخشاهما الجميع لعنفهما وولائهما وقوتهما الخام.",
+    "The Twins – Turgut & Turan": "التوأمان تورغوت وتوران؛ منفّذان لا يرحمان، يخشاهما الجميع لعنفهما وولائهما وقوتهما الخام.",
     Arash: "شاهد آزاده الهادئ، يصون السجل قبل أن يُدفن.",
     Ilva: "طفلة فاركانية تقرأ إشارات الجبل قبل أن يستطيع الآخرون تسميتها.",
     Elara: "زوجة توماس، تمسك بالدكان والطفلة ونفسها كي لا يتفكك شيء.",
@@ -1180,6 +1180,10 @@ const visitorCounter = (() => {
     const parent = node.parentElement;
 
     if (!parent || !node.nodeValue.trim()) {
+      return true;
+    }
+
+    if (normalizeLanguageCode(getCurrentLanguage()) === "de" && isHomePage() && parent.closest(".home-hero .eyebrow")) {
       return true;
     }
 
@@ -1860,7 +1864,7 @@ const visitorCounter = (() => {
   function localizeArabicContactForm() {
     setArabicLabelForControl('input[name="name"]', "الاسم");
     setArabicLabelForControl('input[name="email"]', "البريد الإلكتروني");
-    setArabicLabelForControl('input[name="organization"]', "الجهة / المؤسسة");
+    setArabicLabelForControl('input[name="organization"]', "الشركة أو الجهة");
     setArabicLabelForControl('select[name="inquiryType"]', "نوع الاستفسار");
     setArabicLabelForControl('textarea[name="message"]', "الرسالة");
     setSelectOptionsArabic('select[name="inquiryType"]', [
@@ -1871,7 +1875,7 @@ const visitorCounter = (() => {
       "تواصل عام"
     ]);
     setArabicText(".direct-inquiries", "للاستفسارات المباشرة: melahwal@hotmail.com");
-    setArabicText(".contact-form .button.primary", "إرسال الاستفسار");
+    setArabicText(".contact-form .button.primary", "إرسال");
   }
 
   function localizeArabicCharacterCards() {
@@ -2185,6 +2189,19 @@ const visitorCounter = (() => {
     syncHeaderMetrics();
   }
 
+  function restoreLanguageSpecificPresentationCopy(languageCode) {
+    const normalizedLanguageCode = normalizeLanguageCode(languageCode);
+
+    if (normalizedLanguageCode === "de" && isHomePage()) {
+      const eyebrow = document.querySelector(".home-hero .eyebrow");
+
+      if (eyebrow) {
+        eyebrow.textContent = "Mustafa El Ahwal präsentiert";
+        markLocalizedElement(eyebrow, "de", "ltr");
+      }
+    }
+  }
+
   function applyTranslationRepairs() {
     if (repairRunning) {
       return;
@@ -2220,6 +2237,7 @@ const visitorCounter = (() => {
       if (!controlledTranslationsApplied) {
         applyArabicLocalizations(isArabic);
       }
+      restoreLanguageSpecificPresentationCopy(languageCode);
       syncHeaderMetrics();
     } finally {
       repairRunning = false;

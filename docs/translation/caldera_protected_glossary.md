@@ -1,8 +1,8 @@
 # Caldera Protected Glossary
 
-Date: 2026-06-08
+Date: 2026-06-09
 
-Source: created for the controlled multilingual literary translation pass. The prior project had protected-name logic in `script.js`, but no standalone glossary file.
+Source: created for the controlled multilingual literary translation pass, then updated for Phase 2 literary elevation and Arabic transliteration.
 
 ## Author
 
@@ -40,4 +40,63 @@ Adrian, Mai, Elyanna, Marcus, Helena, King Aurelius, Tomas, Greger, Livia, Rorik
 
 ## Handling Rule
 
-Protected names are isolated in the runtime after translated copy is applied. Arabic pages remain RTL, but protected English titles and names retain LTR isolation.
+Protected names are isolated in the runtime after translated copy is applied. Arabic pages remain RTL, protected English series/book titles retain LTR isolation, and recurring personal/place names in Arabic prose use the approved transliterations below when readability benefits from Arabic script.
+
+## Arabic Transliteration Table
+
+| Source | Arabic handling |
+| --- | --- |
+| Mustafa El Ahwal | مصطفى الأحول |
+| Mustafa Mohamed El Ahwal | مصطفى محمد الأحول |
+| The Caldera Throne | Keep English |
+| Caldera | كالديرا / فوهة البركان حسب السياق |
+| Aurelia | أوريليا |
+| Mor Vallas | مور فالاس |
+| Greyhook | غريهوك |
+| Tyrellos | تيريلوس |
+| Varkan / Varkans | فاركان / الفاركان |
+| Marya / Maryan | ماريا / ماريان |
+| Darya / Daryan | داريا / داريان |
+| Kaishō | كايشو |
+| Mehrakan | مهركان |
+| Sarkath / Sarkathar | ساركاث / ساركاثار |
+| Adrian | أدريان |
+| Mai | ماي |
+| Elyanna | إليانا |
+| Marcus | ماركوس |
+| Helena | هيلينا |
+| King Aurelius | الملك أوريليوس |
+| Tomas | توماس |
+| Greger | غريغر |
+| Livia | ليفيا |
+| Rorik | روريك |
+| Rhia | ريا |
+| Cassandra | كاساندرا |
+| Azadeh | آزاده |
+| King Shen | الملك شين |
+| King Bahram | الملك بهرام |
+| Jian | جيان |
+| Rustom | رستم |
+| Ashbourne | آشبرن |
+| Draven | درافن |
+| Varric | فاريك |
+| Kaito | كايتو |
+| Akira | أكيرا |
+| Arvand | أرفاند |
+| Babak | بابك |
+| Prince Kael | الأمير كايل |
+| Varyn Ironfist | فارين آيرونفست |
+| Kellus | كيلوس |
+| Giv | غيف |
+| The Twins – Turgut & Turan | التوأمان تورغوت وتوران |
+| Arash | أراش |
+| Ilva | إيلفا |
+| Elara | إلارا |
+| Mira | ميرا |
+| Narseh | نارسه |
+| Saburo | سابورو |
+| Rellin | ريلين |
+| Sorush | سوروش |
+| Drosan | دروسان |
+| Namik | نامك |
+| Oru | أورو |

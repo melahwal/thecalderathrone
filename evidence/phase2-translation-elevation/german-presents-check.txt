@@ -1,0 +1,13 @@
+German presents correction check
+Date/time: 2026-06-09 00:54:33 +03:00
+Local URL: http://127.0.0.1:8066/index.html?lang=de
+
+Rendered browser result:
+- German Home eyebrow: Mustafa El Ahwal präsentiert
+- No visible "Geschenke" or gift-meaning wording.
+- No visible placeholder tokens.
+- No horizontal overflow.
+
+Implementation note:
+- The controlled translation data uses the requested phrase.
+- A narrow script exception prevents the protected-author repair from changing this one German home hero phrase back to the primary English all-caps author form.

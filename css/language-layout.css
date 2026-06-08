@@ -1306,3 +1306,42 @@ body:is([dir="rtl"], .lang-ar, .translated-rtl, .rtl-lang, .is-rtl, .is-arabic-t
   text-align-last: auto !important;
   text-justify: auto !important;
 }
+
+/* Phase 2: non-home Arabic page subtitles are introductory prose. */
+html[dir="rtl"] body.lang-ar:not(.home-page) main :where(.shared-page-header > h2, .characters-subtitle, .page-disclaimer, .adaptation-hero > h2, .season-format),
+body.is-translated.is-rtl.lang-ar:not(.home-page) main :where(.shared-page-header > h2, .characters-subtitle, .page-disclaimer, .adaptation-hero > h2, .season-format),
+body.lang-ar:not(.home-page) main :where(.shared-page-header > h2, .characters-subtitle, .page-disclaimer, .adaptation-hero > h2, .season-format) {
+  direction: rtl !important;
+  text-align: justify !important;
+  text-align-last: right !important;
+  text-justify: auto !important;
+}
+
+/* Phase 2: Arabic home landing copy is presentation text, not long-form prose. */
+html[dir="rtl"] body.lang-ar.home-page main .home-hero,
+body.is-translated.is-rtl.lang-ar.home-page main .home-hero,
+body.lang-ar.home-page main .home-hero {
+  text-align: center !important;
+}
+
+html[dir="rtl"] body.lang-ar.home-page main .home-hero :where(.hero-content, h1, .eyebrow, .hero-subtitle, .tagline, .hero-actions),
+body.is-translated.is-rtl.lang-ar.home-page main .home-hero :where(.hero-content, h1, .eyebrow, .hero-subtitle, .tagline, .hero-actions),
+body.lang-ar.home-page main .home-hero :where(.hero-content, h1, .eyebrow, .hero-subtitle, .tagline, .hero-actions) {
+  margin-inline: auto !important;
+  text-align: center !important;
+  text-align-last: center !important;
+}
+
+html[dir="rtl"] body.lang-ar.home-page main .home-copy-frame,
+body.is-translated.is-rtl.lang-ar.home-page main .home-copy-frame,
+body.lang-ar.home-page main .home-copy-frame {
+  text-align: center !important;
+}
+
+html[dir="rtl"] body.lang-ar.home-page main .home-copy-frame :where(p, .hero-hook),
+body.is-translated.is-rtl.lang-ar.home-page main .home-copy-frame :where(p, .hero-hook),
+body.lang-ar.home-page main .home-copy-frame :where(p, .hero-hook) {
+  direction: rtl !important;
+  text-align: center !important;
+  text-align-last: center !important;
+}

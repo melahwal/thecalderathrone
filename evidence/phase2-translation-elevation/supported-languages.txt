@@ -1,0 +1,18 @@
+Phase 2 supported language discovery
+Date/time: 2026-06-09 00:54:33 +03:00
+Source: data/translation/site-translations.js
+
+Supported controlled languages:
+- en: English, ltr
+- ar: العربية, rtl
+- fr: French, ltr
+- es: Spanish, ltr
+- de: German, ltr
+- it: Italian, ltr
+- pt: Portuguese, ltr
+- tr: Turkish, ltr
+- ja: Japanese, ltr
+- zh-cn: Chinese, ltr
+- hi: Hindi, ltr
+
+No supported language was removed.

@@ -1,0 +1,21 @@
+Fallback detection check
+Date/time: 2026-06-09 00:54:33 +03:00
+
+Controlled translation system:
+- data/translation/site-translations.js is loaded by all seven active pages.
+- Query parameter language switching uses ?lang=ar, ?lang=de, etc.
+- Google Translate proxy output is not used as final copy.
+
+Rendered checks:
+- Arabic Home, Novels, Characters, Illustrations, Adaptation, Author, Rights loaded controlled Arabic copy.
+- German Home, Novels, Author, Rights loaded controlled German copy.
+- French, Spanish, Turkish, Italian, Portuguese, Japanese, Chinese, and Hindi Home spot checks loaded controlled localized copy.
+
+Allowed English in translated pages:
+- The Caldera Throne
+- Visible book titles
+- Protected character headings
+- Email addresses and URLs
+
+Result:
+- No unexpected English fallback was visible in Arabic narrative prose checked.

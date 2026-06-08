@@ -1,0 +1,30 @@
+Arabic name transliteration check
+Date/time: 2026-06-09 00:54:33 +03:00
+
+Validated rendered Arabic pages:
+- Home
+- Novels
+- Characters
+- Illustrations
+- Adaptation
+- Author
+- Rights / Contact
+
+Browser check result:
+- Arabic novels body prose: no unapproved Latin recurring character/place-name hits.
+- Arabic adaptation, author, and rights prose: no unapproved Latin recurring character/place-name hits.
+- Arabic character descriptions: no unapproved Latin recurring character/place-name hits in description bodies.
+- Character card headings remain protected English names by design.
+- The Caldera Throne and visible book titles remain protected English text by brand decision.
+
+Examples corrected:
+- Aurelia -> أوريليا
+- Mor Vallas -> مور فالاس
+- Adrian -> أدريان
+- Marcus -> ماركوس
+- King Aurelius -> الملك أوريليوس
+- Maryan / Marya -> ماريان / ماريا
+- Darya / Daryan -> داريا / داريان
+- Kaishō -> كايشو
+- Mehrakan -> مهركان
+- Sarkath -> ساركاث

@@ -1,0 +1,24 @@
+Phase 2 active public pages
+Date/time: 2026-06-09 00:54:33 +03:00
+Sources: README.md, sitemap.xml, active HTML files
+
+Active public pages:
+- / -> index.html
+- /novels -> novels.html
+- /characters -> characters.html
+- /illustrations -> illustrations.html
+- /adaptation -> adaptation.html
+- /author -> author.html
+- /rights -> rights.html
+
+Active shared files reviewed/changed:
+- styles.css
+- css/language-layout.css
+- script.js
+- data/translation/site-translations.js
+- data/translation/protected-names.json
+
+Legacy pages observed but not added to active scope:
+- world.html
+- book-illustrations.html
+- topic/SEO redirect folders

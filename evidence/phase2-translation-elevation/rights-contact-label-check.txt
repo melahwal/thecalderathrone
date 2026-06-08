@@ -1,0 +1,25 @@
+Rights/contact label cleanup check
+Date/time: 2026-06-09 00:54:33 +03:00
+Local URL: http://127.0.0.1:8066/rights.html?lang=ar
+
+Rendered Arabic form labels:
+- الاسم
+- البريد الإلكتروني
+- الشركة أو الجهة
+- نوع الاستفسار
+- الرسالة
+
+Rendered Arabic select options:
+- اختر نوع الاستفسار
+- تمثيل أدبي
+- استفسار نشر
+- استفسار اقتباس تلفزيوني / سينمائي
+- تواصل عام
+
+Rendered button:
+- إرسال
+
+Result:
+- No repeated incorrect labels observed.
+- Email input remains LTR for usability.
+- No Role / Title field exists in the active form, so no new field was invented.

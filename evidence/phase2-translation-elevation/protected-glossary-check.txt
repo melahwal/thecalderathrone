@@ -1,0 +1,16 @@
+Phase 2 protected glossary check
+Date/time: 2026-06-09 00:54:33 +03:00
+
+Existing glossary files found and used:
+- docs/translation/caldera_protected_glossary.md
+- docs/translation/caldera_translation_glossary_summary.md
+- data/translation/protected-names.json
+
+Phase 2 additions:
+- docs/translation/caldera_phase2_literary_glossary.md
+- data/translation/protected-names.json -> arabicTransliteration table
+
+Title decision:
+- The Caldera Throne remains in English.
+- Visible book titles remain in English.
+- Arabic narrative prose uses Arabic transliteration for recurring character/place names where readable.

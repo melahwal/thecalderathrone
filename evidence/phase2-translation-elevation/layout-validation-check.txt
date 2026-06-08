@@ -1,0 +1,25 @@
+Layout validation check
+Date/time: 2026-06-09 00:54:33 +03:00
+Local preview used: http://127.0.0.1:8066/
+
+Local checks:
+- node --check data/translation/site-translations.js: passed with bundled Node runtime.
+- node --check script.js: passed with bundled Node runtime.
+- node --check book-illustrations.js: passed with bundled Node runtime.
+- python tools/site_audit_check.py: passed.
+
+Browser pages checked:
+- English: Home, Novels, Characters, Illustrations, Adaptation, Author, Rights.
+- Arabic: Home, Novels, Characters, Illustrations, Adaptation, Author, Rights.
+- German: Home, Novels, Author, Rights.
+- Other languages: Home spot checks for French, Spanish, Turkish, Italian, Portuguese, Japanese, Chinese, Hindi.
+
+Mobile widths checked:
+- 390px
+- 412px
+- 430px
+
+Result:
+- No horizontal overflow detected on rendered checked pages.
+- Header, navigation, logo, menu button, language button, images, and book covers were not redesigned.
+- Arabic Home hero centered; Arabic long prose remains RTL reading text.
