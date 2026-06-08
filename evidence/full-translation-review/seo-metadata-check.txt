@@ -1,0 +1,20 @@
+SEO / metadata validation: PASS
+
+Implementation:
+- Runtime controlled translations update document.title.
+- Runtime controlled translations update:
+  - meta[name="description"]
+  - meta[property="og:title"]
+  - meta[property="og:description"]
+  - meta[property="og:locale"]
+  - meta[name="twitter:title"]
+  - meta[name="twitter:description"]
+- JSON-LD name/description/inLanguage are updated at runtime where parseable.
+
+Sitemap / hreflang:
+- sitemap.xml still contains only the seven active canonical URLs.
+- No hreflang was added because the project did not previously have real language-specific canonical URLs.
+- Localized views use ?lang=LANG and are not added to sitemap.xml as separate canonical URLs.
+
+Static audit:
+- tools/site_audit_check.py passed after changes.

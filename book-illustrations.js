@@ -32,6 +32,26 @@
     3: "الثالث",
     4: "الرابع"
   };
+  const normalizeLanguageCode = (languageCode) => {
+    const normalized = String(languageCode || "en").toLowerCase().replace(/_/g, "-").trim();
+    const baseLanguage = normalized.split("-")[0];
+
+    if (baseLanguage === "zh") {
+      if (normalized.startsWith("zh-cn") || normalized.startsWith("zh-hans")) return "zh-cn";
+      if (normalized.startsWith("zh-tw") || normalized.startsWith("zh-hant")) return "zh-tw";
+      return "zh";
+    }
+
+    return baseLanguage || "en";
+  };
+  const getCurrentLanguage = () => normalizeLanguageCode(
+    new URL(window.location.href).searchParams.get("lang") ||
+      document.documentElement.dataset.language ||
+      document.documentElement.getAttribute("lang") ||
+      "en"
+  );
+  const getReaderTranslations = () => window.CALDERA_SITE_TRANSLATIONS?.languages?.[getCurrentLanguage()]?.reader || null;
+  const formatReaderTemplate = (template, values = {}) => String(template || "").replace(/\{(\w+)\}/g, (_, key) => values[key] ?? "");
 
   const books = [
     {
@@ -145,7 +165,7 @@
 
   const isMobileView = () => window.matchMedia("(max-width: 820px)").matches;
   const isArabicView = () => document.body.classList.contains("lang-ar") || document.documentElement.classList.contains("lang-ar");
-  const localizedBookKicker = (book) => (isArabicView() ? arabicBookKickers[book.kicker] || book.kicker : book.kicker);
+  const localizedBookKicker = (book) => getReaderTranslations()?.bookKickers?.[book.kicker] || (isArabicView() ? arabicBookKickers[book.kicker] || book.kicker : book.kicker);
   const titleLine = (book) => `${localizedBookKicker(book)} \u2014 ${book.title}`;
   const focusElement = (element) => {
     if (!element || typeof element.focus !== "function") {
@@ -159,6 +179,14 @@
     }
   };
   const localizedProgress = (leftNumber, rightNumber, total) => {
+    const controls = getReaderTranslations()?.controls;
+
+    if (controls) {
+      return rightNumber
+        ? `${leftNumber}\u2013${rightNumber} ${controls.of} ${total}`
+        : `${leftNumber} ${controls.of} ${total}`;
+    }
+
     if (!isArabicView()) {
       return rightNumber ? `${leftNumber}\u2013${rightNumber} of ${total}` : `${leftNumber} of ${total}`;
     }
@@ -166,6 +194,27 @@
     return rightNumber ? `${leftNumber}\u2013${rightNumber} من ${total}` : `${leftNumber} من ${total}`;
   };
   const localizedCaption = (caption) => {
+    const readerTranslations = getReaderTranslations();
+    const captions = readerTranslations?.captions;
+
+    if (captions) {
+      if (caption === "Title Page") return captions.titlePage || caption;
+      if (caption === "Opening Scene") return captions.openingScene || caption;
+      if (caption === "Last Illustration") return captions.lastIllustration || caption;
+
+      const mainMatch = caption.match(/^Book (\d+) Main Illustration$/);
+      if (mainMatch && captions.mainIllustration) {
+        const bookNumber = isArabicView() ? arabicBookOrdinals[mainMatch[1]] || mainMatch[1] : mainMatch[1];
+        return formatReaderTemplate(captions.mainIllustration, { book: bookNumber });
+      }
+
+      const illustrationMatch = caption.match(/^Book (\d+) Illustration (\d+)$/);
+      if (illustrationMatch && captions.illustration) {
+        const bookNumber = isArabicView() ? arabicBookOrdinals[illustrationMatch[1]] || illustrationMatch[1] : illustrationMatch[1];
+        return formatReaderTemplate(captions.illustration, { book: bookNumber, number: illustrationMatch[2] });
+      }
+    }
+
     if (!isArabicView()) {
       return caption;
     }
@@ -185,6 +234,19 @@
     }
 
     return caption;
+  };
+  const localizeStaticControls = () => {
+    const controls = getReaderTranslations()?.controls;
+
+    if (!controls) {
+      return;
+    }
+
+    els.returns.forEach((button) => { button.textContent = controls.return; });
+    els.first.forEach((button) => { button.textContent = controls.first; });
+    els.prev.forEach((button) => { button.textContent = controls.previous; });
+    els.next.forEach((button) => { button.textContent = controls.next; });
+    els.last.forEach((button) => { button.textContent = controls.last; });
   };
   const currentSpreadSize = () => (isMobileView() ? 1 : 2);
   const openBookElement = bookReader.querySelector(".open-book");
@@ -308,8 +370,9 @@
   };
 
   const renderSelection = () => {
+    const controls = getReaderTranslations()?.controls;
     els.selection.innerHTML = books.map((book, index) => `
-      <button class="book-select-card notranslate skiptranslate" type="button" translate="no" data-action="select-book" data-control="book-select" data-book="${index}" data-select-book="${index}" aria-label="${escapeHtml(isArabicView() ? `فتح ${titleLine(book)}` : `Open ${titleLine(book)}`)}">
+      <button class="book-select-card notranslate skiptranslate" type="button" translate="no" data-action="select-book" data-control="book-select" data-book="${index}" data-select-book="${index}" aria-label="${escapeHtml(controls ? `${controls.open} ${titleLine(book)}` : (isArabicView() ? `فتح ${titleLine(book)}` : `Open ${titleLine(book)}`))}">
         <span class="book-select-image">
           <img src="${encodeURI(book.entryImage)}" alt="${escapeHtml(titleLine(book))} entry image" loading="${index === 0 ? "eager" : "lazy"}" decoding="async">
         </span>
@@ -318,6 +381,7 @@
       </button>
     `).join("");
     protectFunctionalControls(els.selection);
+    localizeStaticControls();
   };
 
   const renderCurrent = () => {
@@ -340,11 +404,16 @@
 
     els.progress.textContent = localizedProgress(leftNumber, rightNumber, total);
     if (els.status) {
+      const controls = getReaderTranslations()?.controls;
       els.status.textContent = rightNumber
-        ? (isArabicView()
+        ? (controls
+          ? `${titleLine(book)}, ${controls.images} ${leftNumber}–${rightNumber} ${controls.of} ${total}`
+          : isArabicView()
           ? `${titleLine(book)}، الصور ${leftNumber} إلى ${rightNumber} من ${total}`
           : `${titleLine(book)}, images ${leftNumber} to ${rightNumber} of ${total}`)
-        : (isArabicView()
+        : (controls
+          ? `${titleLine(book)}, ${controls.image} ${leftNumber} ${controls.of} ${total}`
+          : isArabicView()
           ? `${titleLine(book)}، الصورة ${leftNumber} من ${total}`
           : `${titleLine(book)}, image ${leftNumber} of ${total}`);
     }
@@ -357,6 +426,7 @@
     els.next.forEach((button) => { button.disabled = atEnd; });
     els.last.forEach((button) => { button.disabled = atEnd; });
     protectFunctionalControls(els.viewer);
+    localizeStaticControls();
     watchCurrentImagesForFit();
     queueOpenBookFit();
     prefetchAdjacentPages();

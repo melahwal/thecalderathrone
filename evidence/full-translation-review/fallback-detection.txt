@@ -1,0 +1,28 @@
+Fallback detection result: PASS with noted cognate warnings
+
+Checks performed:
+- Runtime browser checks confirmed no translate.google.com links on localized pages.
+- Local language URLs use ?lang=LANG on active HTML pages.
+- Browser checks covered:
+  - English all active pages
+  - Arabic all active pages
+  - German all active pages
+  - French, Spanish, Italian, Portuguese, Turkish, Japanese, Chinese, Hindi on Home and Novels
+- Data coverage check confirmed all supported non-English languages have controlled data for all seven active pages.
+
+Known warning category:
+- A raw data scan can flag internal selector names such as ".adaptation-hero" and true cognates such as French "adaptation", "contact", and "illustrations". These are not visible English fallback failures.
+
+Protected English terms intentionally allowed:
+- The Caldera Throne
+- The Still and the Burning
+- The Empire of Ledgers
+- What the Mountain Kept
+- Mustafa EL Ahwal
+- Protected character, place, faction, and world terms listed in the glossary
+
+Specific fallback fixes:
+- German home phrase is "Mustafa EL Ahwal präsentiert".
+- Arabic home phrase is "مصطفى الأحول يقدم".
+- Japanese footer no longer uses the English "All rights reserved."
+- German adaptation no longer uses the English "Screen Rights" phrase in visible headings.

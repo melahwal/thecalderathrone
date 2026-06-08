@@ -1,0 +1,24 @@
+Language coverage table
+
+| Language | Active pages covered in controlled data | Browser checked |
+| --- | --- | --- |
+| English | 7/7 source pages | 7/7 |
+| Arabic | 7/7 | 7/7 plus mobile 390/412/430 checks |
+| German | 7/7 | 7/7 |
+| French | 7/7 | Home, Novels |
+| Spanish | 7/7 | Home, Novels |
+| Italian | 7/7 | Home, Novels |
+| Portuguese | 7/7 | Home, Novels |
+| Turkish | 7/7 | Home, Novels |
+| Japanese | 7/7 | Home, Novels |
+| Chinese | 7/7 | Home, Novels |
+| Hindi | 7/7 | Home, Novels |
+
+Active page set:
+- Home
+- Novels
+- Characters
+- Illustrations
+- Adaptation
+- Author
+- Rights

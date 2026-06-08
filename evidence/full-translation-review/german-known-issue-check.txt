@@ -1,0 +1,15 @@
+German known issue validation: PASS
+
+Required phrase:
+- Mustafa EL Ahwal präsentiert
+
+Browser result:
+- German Home eyebrow rendered exactly: Mustafa EL Ahwal präsentiert
+
+Negative check:
+- No "Geschenke" wording was introduced.
+- No gift/gives wording was used for "presents".
+
+Additional German cleanup:
+- Adaptation heading uses "TV- & Bildschirmrechte".
+- Metadata uses "Bildschirmrechte & TV-Adaption".

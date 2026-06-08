@@ -927,16 +927,16 @@ const visitorCounter = (() => {
   }
 
   function getProtectedDisplayName(protectedName, isArabic) {
-    if (isArabic && isSeriesTitle(protectedName)) {
-      return arabicSeriesTitle;
-    }
-
     return protectedName;
   }
 
   function applyArabicPhraseReplacements(value) {
     return arabicTitleReplacements.reduce(
-      (nextValue, [source, replacement]) => nextValue.split(source).join(replacement),
+      (nextValue, [source, replacement]) => (
+        isSeriesTitle(source)
+          ? nextValue
+          : nextValue.split(source).join(replacement)
+      ),
       value
     );
   }
@@ -1142,11 +1142,25 @@ const visitorCounter = (() => {
   }
 
   function getLanguageUrl(languageCode) {
-    if (languageCode === "en") {
-      return getCleanPageUrl();
+    const normalizedLanguageCode = normalizeLanguageCode(languageCode);
+    const pageUrl = new URL(getCleanPageUrl(), window.location.href);
+
+    [
+      "lang",
+      "hl",
+      "tl",
+      "_x_tr_tl",
+      "_x_tr_hl",
+      "_x_tr_sl",
+      "_x_tr_url",
+      "u"
+    ].forEach((parameterName) => pageUrl.searchParams.delete(parameterName));
+
+    if (normalizedLanguageCode !== "en") {
+      pageUrl.searchParams.set("lang", normalizedLanguageCode);
     }
 
-    return getTranslatedPageUrl(languageCode);
+    return pageUrl.toString();
   }
 
   function markNoTranslate(element) {
@@ -1404,8 +1418,8 @@ const visitorCounter = (() => {
   }
 
   function localizedProtectedTitleMarkup(protectedName, displayName = getProtectedDisplayName(protectedName, true)) {
-    const language = isSeriesTitle(protectedName) ? "ar" : "en";
-    const direction = language === "ar" ? "rtl" : "ltr";
+    const language = "en";
+    const direction = "ltr";
 
     return `<span class="notranslate skiptranslate protected-inline-term protected-title" translate="no" data-protected-name="${protectedName}" lang="${language}" dir="${direction}">${displayName}</span>`;
   }
@@ -1430,6 +1444,348 @@ const visitorCounter = (() => {
       element.setAttribute("lang", "ar");
       element.setAttribute("dir", "rtl");
     });
+  }
+
+  function getControlledTranslationStore() {
+    return window.CALDERA_SITE_TRANSLATIONS || null;
+  }
+
+  function getControlledLanguageData(languageCode = getCurrentLanguage()) {
+    const store = getControlledTranslationStore();
+    const normalizedLanguageCode = normalizeLanguageCode(languageCode);
+
+    if (!store || normalizedLanguageCode === "en") {
+      return null;
+    }
+
+    return store.languages?.[normalizedLanguageCode] || null;
+  }
+
+  function hasControlledLanguageData(languageCode = getCurrentLanguage()) {
+    return Boolean(getControlledLanguageData(languageCode));
+  }
+
+  function escapeLocalizedHtml(value) {
+    return String(value).replace(/[&<>"']/g, (character) => ({
+      "&": "&amp;",
+      "<": "&lt;",
+      ">": "&gt;",
+      '"': "&quot;",
+      "'": "&#39;"
+    })[character]);
+  }
+
+  function markLocalizedElement(element, languageCode, direction) {
+    if (!element) {
+      return;
+    }
+
+    element.setAttribute("lang", languageCode);
+    element.setAttribute("dir", direction);
+  }
+
+  function setLocalizedText(selector, value, languageCode, direction, root = document) {
+    if (!value) {
+      return;
+    }
+
+    root.querySelectorAll(selector).forEach((element) => {
+      if (element.textContent.trim() !== value) {
+        element.textContent = value;
+      }
+
+      markLocalizedElement(element, languageCode, direction);
+    });
+  }
+
+  function setLocalizedHtml(selector, value, languageCode, direction, root = document) {
+    if (!value) {
+      return;
+    }
+
+    root.querySelectorAll(selector).forEach((element) => {
+      if (element.dataset.controlledTranslationLang !== languageCode) {
+        element.innerHTML = value;
+        element.dataset.controlledTranslationLang = languageCode;
+      }
+
+      markLocalizedElement(element, languageCode, direction);
+    });
+  }
+
+  function applyLocalizedSelectors(entries = [], languageCode, direction) {
+    entries.forEach((entry) => {
+      if (!entry || !entry.selector) {
+        return;
+      }
+
+      if (Object.prototype.hasOwnProperty.call(entry, "html")) {
+        setLocalizedHtml(entry.selector, entry.html, languageCode, direction);
+        return;
+      }
+
+      setLocalizedText(entry.selector, entry.text, languageCode, direction);
+    });
+  }
+
+  function setMetadataValue(selector, value) {
+    const element = document.querySelector(selector);
+
+    if (element && value) {
+      element.setAttribute("content", value);
+    }
+  }
+
+  function updateJsonLdMetadata(meta, languageCode) {
+    if (!meta) {
+      return;
+    }
+
+    document.querySelectorAll('script[type="application/ld+json"]').forEach((script) => {
+      try {
+        const payload = JSON.parse(script.textContent);
+        const updateNode = (node) => {
+          if (!node || typeof node !== "object") {
+            return;
+          }
+
+          if (node.url && typeof node.url === "string" && node.url.includes("thecalderathrone.com")) {
+            if (meta.title && node.name) node.name = meta.title;
+            if (meta.description && node.description) node.description = meta.description;
+            if (node.inLanguage) node.inLanguage = languageCode;
+          }
+
+          Object.values(node).forEach((value) => {
+            if (Array.isArray(value)) {
+              value.forEach(updateNode);
+            } else {
+              updateNode(value);
+            }
+          });
+        };
+
+        updateNode(payload);
+        script.textContent = JSON.stringify(payload, null, 2);
+      } catch {
+        // Leave existing structured data untouched if a block is not parseable.
+      }
+    });
+  }
+
+  function applyLocalizedMetadata(meta, languageCode) {
+    if (!meta) {
+      return;
+    }
+
+    if (meta.title) {
+      document.title = meta.title;
+      setMetadataValue('meta[property="og:title"]', meta.title);
+      setMetadataValue('meta[name="twitter:title"]', meta.title);
+    }
+
+    if (meta.description) {
+      setMetadataValue('meta[name="description"]', meta.description);
+      setMetadataValue('meta[property="og:description"]', meta.description);
+      setMetadataValue('meta[name="twitter:description"]', meta.description);
+    }
+
+    const localeMap = {
+      ar: "ar_AR",
+      de: "de_DE",
+      fr: "fr_FR",
+      es: "es_ES",
+      it: "it_IT",
+      pt: "pt_PT",
+      tr: "tr_TR",
+      ja: "ja_JP",
+      "zh-cn": "zh_CN",
+      hi: "hi_IN"
+    };
+    setMetadataValue('meta[property="og:locale"]', localeMap[languageCode] || languageCode);
+    updateJsonLdMetadata(meta, languageCode);
+  }
+
+  function applyLocalizedCommon(languageData, languageCode, direction) {
+    const common = languageData.common || {};
+
+    setLocalizedText(".skip-link", common.skipLink, languageCode, direction);
+
+    Object.entries(common.nav || {}).forEach(([key, value]) => {
+      document.querySelectorAll(".site-nav a").forEach((link) => {
+        const href = link.getAttribute("href") || "";
+        if (href.includes(key)) {
+          link.textContent = value;
+          markLocalizedElement(link, languageCode, direction);
+        }
+      });
+    });
+
+    const footer = common.footer || {};
+    const footerCopy = document.querySelector(".site-footer-copy");
+    if (footerCopy && footer.rights) {
+      const visibleAuthorName = languageCode === "ar" ? arabicAuthorName : latinAuthorName;
+      footerCopy.innerHTML = `&copy; 2026 <span class="protected-author-name" data-author-name="true">${escapeLocalizedHtml(visibleAuthorName)}</span>. ${escapeLocalizedHtml(footer.rights)}`;
+      markLocalizedElement(footerCopy, languageCode, direction);
+    }
+
+    const statLabels = document.querySelectorAll(".footer-stat-label");
+    if (statLabels[0] && footer.uniqueVisitors) statLabels[0].textContent = footer.uniqueVisitors;
+    if (statLabels[1] && footer.totalVisits) statLabels[1].textContent = footer.totalVisits;
+    statLabels.forEach((label) => markLocalizedElement(label, languageCode, direction));
+    setLocalizedText(".site-footer-top", footer.returnTop, languageCode, direction);
+
+    const languageButton = common.languageButton || {};
+    const buttonLabel = document.querySelector(".translate-floating-label");
+    const button = document.querySelector(".translate-floating-button");
+    if (buttonLabel && languageButton.label) {
+      buttonLabel.textContent = languageButton.label;
+    }
+    if (button && languageButton.aria) {
+      button.setAttribute("aria-label", languageButton.aria);
+    }
+  }
+
+  function buildLocalizedBookHtml(book) {
+    const paragraphs = (book.paragraphs || [])
+      .map((paragraph) => `<p>${escapeLocalizedHtml(paragraph)}</p>`)
+      .join("\n\n");
+
+    return `
+      <p class="series-label">${escapeLocalizedHtml(book.ordinal)}</p>
+      <h3>${escapeLocalizedHtml(book.title)}</h3>
+      ${paragraphs}
+      <p class="word-count">${escapeLocalizedHtml(book.wordCount)}</p>
+      <a class="text-button" href="/rights">${escapeLocalizedHtml(book.rights)}</a>
+    `;
+  }
+
+  function applyLocalizedNovels(pageData, languageCode, direction) {
+    (pageData.books || []).forEach((book, index) => {
+      const panel = document.querySelectorAll(".book-panel")[index];
+      const copy = panel?.querySelector(".book-copy");
+      const caption = panel?.querySelector(".novel-map figcaption");
+
+      if (copy && copy.dataset.controlledTranslationLang !== languageCode) {
+        copy.innerHTML = buildLocalizedBookHtml(book);
+        copy.dataset.controlledTranslationLang = languageCode;
+      }
+
+      if (copy) {
+        markLocalizedElement(copy, languageCode, direction);
+      }
+
+      if (caption && book.mapCaption) {
+        caption.textContent = book.mapCaption;
+        markLocalizedElement(caption, languageCode, direction);
+      }
+    });
+  }
+
+  function applyLocalizedCharacters(pageData, languageCode, direction) {
+    const descriptions = pageData.characterDescriptions || {};
+    const fallback = pageData.characterFallback || "";
+
+    document.querySelectorAll(".character-card").forEach((card) => {
+      const nameElement = card.querySelector("[data-protected-name], h3");
+      const description = card.querySelector("p");
+      const name = (
+        nameElement?.getAttribute?.("data-protected-name") ||
+        nameElement?.textContent ||
+        ""
+      ).trim().replace(/â€“/g, "–").replace(/\s+/g, " ");
+      const value = descriptions[name] || fallback.replace("{name}", name);
+
+      if (description && value) {
+        description.textContent = value;
+        markLocalizedElement(description, languageCode, direction);
+      }
+    });
+  }
+
+  function setLocalizedLabelForControl(control, value, languageCode, direction) {
+    const label = control?.closest?.("label");
+
+    if (!label || !value) {
+      return;
+    }
+
+    const textNode = Array.from(label.childNodes).find((node) => node.nodeType === Node.TEXT_NODE && node.nodeValue.trim());
+
+    if (textNode) {
+      textNode.nodeValue = `\n          ${value}\n          `;
+    } else {
+      label.insertBefore(document.createTextNode(`\n          ${value}\n          `), control);
+    }
+
+    markLocalizedElement(label, languageCode, direction);
+  }
+
+  function applyLocalizedContactForm(pageData, languageCode, direction) {
+    const form = pageData.form;
+
+    if (!form) {
+      return;
+    }
+
+    [
+      'input[name="name"]',
+      'input[name="email"]',
+      'input[name="organization"]',
+      'select[name="inquiryType"]',
+      'textarea[name="message"]'
+    ].forEach((selector, index) => {
+      setLocalizedLabelForControl(document.querySelector(selector), form.labels?.[index], languageCode, direction);
+    });
+
+    const select = document.querySelector('select[name="inquiryType"]');
+    if (select && Array.isArray(form.options)) {
+      Array.from(select.options).forEach((option, index) => {
+        if (form.options[index]) {
+          option.textContent = form.options[index];
+        }
+      });
+      markLocalizedElement(select, languageCode, direction);
+    }
+  }
+
+  function applyControlledTranslations(languageCode = getCurrentLanguage()) {
+    const normalizedLanguageCode = normalizeLanguageCode(languageCode);
+    const languageData = getControlledLanguageData(normalizedLanguageCode);
+
+    if (!languageData) {
+      return false;
+    }
+
+    const direction = languageData.dir || (isRtlLanguageCode(normalizedLanguageCode) ? "rtl" : "ltr");
+    const pageKey = getCurrentPageKey();
+    const pageData = languageData.pages?.[pageKey];
+
+    applyLocalizedCommon(languageData, normalizedLanguageCode, direction);
+
+    if (!pageData) {
+      return true;
+    }
+
+    applyLocalizedMetadata(pageData.meta, normalizedLanguageCode);
+    applyLocalizedSelectors(pageData.selectors, normalizedLanguageCode, direction);
+
+    if (pageKey === "novels") {
+      applyLocalizedNovels(pageData, normalizedLanguageCode, direction);
+    }
+
+    if (pageKey === "characters") {
+      applyLocalizedCharacters(pageData, normalizedLanguageCode, direction);
+    }
+
+    if (pageKey === "rights") {
+      applyLocalizedContactForm(pageData, normalizedLanguageCode, direction);
+    }
+
+    document.dispatchEvent(new CustomEvent("caldera:controlled-translation-applied", {
+      detail: { language: normalizedLanguageCode, page: pageKey }
+    }));
+
+    return true;
   }
 
   function setArabicLabelForControl(selector, labelText) {
@@ -1757,13 +2113,18 @@ const visitorCounter = (() => {
       return;
     }
 
-    const isArabic = getCurrentLanguage() === "ar";
+    const currentLanguage = getCurrentLanguage();
+    const controlledLanguageData = getControlledLanguageData(currentLanguage);
+    const buttonCopy = controlledLanguageData?.common?.languageButton;
+    const isArabic = currentLanguage === "ar";
+    const buttonLabel = buttonCopy?.label || (isArabic ? "اللغة" : "LANG");
+    const buttonAriaLabel = buttonCopy?.aria || (isArabic ? "اختيار لغة الموقع" : "Choose site language");
 
     button.innerHTML = `
       <span class="translate-floating-globe" aria-hidden="true">\uD83C\uDF10</span>
-      <span class="translate-floating-label">${isArabic ? "اللغة" : "LANG"}</span>
+      <span class="translate-floating-label">${buttonLabel}</span>
     `;
-    button.setAttribute("aria-label", isArabic ? "اختيار لغة الموقع" : "Choose site language");
+    button.setAttribute("aria-label", buttonAriaLabel);
     button.setAttribute("data-language-toggle", "true");
     button.setAttribute("aria-haspopup", "true");
     button.type = "button";
@@ -1812,7 +2173,7 @@ const visitorCounter = (() => {
       const link = document.createElement("a");
       link.href = getLanguageUrl(language.code);
       link.textContent = language.label;
-      link.className = language.code === currentLanguage ? "current" : "";
+      link.className = normalizeLanguageCode(language.code) === currentLanguage ? "current" : "";
       link.setAttribute("data-translate-lang", language.code);
       link.rel = "nofollow noopener";
       menu.append(link);
@@ -1838,17 +2199,27 @@ const visitorCounter = (() => {
     const isArabic = applyDocumentLanguageMode(languageCode);
 
     try {
+      const controlledTranslationsApplied = applyControlledTranslations(languageCode);
       protectHeaderTranslation();
+      applyControlledTranslations(languageCode);
       protectVisibleAuthorNames();
       protectCharacterNameHeadings();
       protectVisibleTerms();
       repairProtectedElements(isArabic);
       repairLooseText(isArabic);
       ensureProtectedAuthorNameSpacing();
-      applyArabicNavLabels(isArabic);
+      if (!controlledTranslationsApplied) {
+        applyArabicNavLabels(isArabic);
+      }
       updateExistingLanguageLinks();
       createFloatingLanguageSwitcher();
-      applyArabicLocalizations(isArabic);
+      applyControlledTranslations(languageCode);
+      protectVisibleAuthorNames();
+      protectCharacterNameHeadings();
+      protectVisibleTerms();
+      if (!controlledTranslationsApplied) {
+        applyArabicLocalizations(isArabic);
+      }
       syncHeaderMetrics();
     } finally {
       repairRunning = false;

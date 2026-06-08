@@ -1,0 +1,27 @@
+Arabic RTL validation: PASS
+
+Browser validation on local server:
+- Home: html dir="rtl"; h1 preserved as THE CALDERA THRONE; eyebrow is "مصطفى الأحول يقدم"; overflowX 0.
+- Novels: html dir="rtl"; body paragraph text-align justify; text-align-last right; overflowX 0.
+- Characters: html dir="rtl"; heading Arabic; intro/body aligned and justified; overflowX 0.
+- Illustrations: html dir="rtl"; heading Arabic; intro aligned and justified; overflowX 0.
+- Adaptation: html dir="rtl"; heading Arabic; body aligned and justified; overflowX 0.
+- Author: html dir="rtl"; heading Arabic; author copy aligned and justified; overflowX 0.
+- Rights: html dir="rtl"; heading Arabic; labels/options localized; overflowX 0.
+
+Mobile widths checked:
+- 390px
+- 412px
+- 430px
+
+Pages checked at those widths:
+- Arabic Novels
+- Arabic Adaptation
+- Arabic Author
+- Arabic Rights
+
+Result at all checked widths:
+- overflowX 0
+- direction rtl
+- body copy text-align justify
+- text-align-last right

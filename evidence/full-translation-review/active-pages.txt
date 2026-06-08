@@ -1,0 +1,15 @@
+Active public pages were identified from README.md, sitemap.xml, navigation, and tools/site_audit_check.py:
+
+- index.html -> /
+- novels.html -> /novels
+- characters.html -> /characters
+- illustrations.html -> /illustrations
+- adaptation.html -> /adaptation
+- author.html -> /author
+- rights.html -> /rights
+
+Legacy/non-public pages:
+
+- world.html remains a noindex legacy gallery.
+- book-illustrations.html remains a noindex redirect.
+- SEO/topic folders are not active public pages and were not translated.

@@ -1,0 +1,15 @@
+Detected supported languages from script.js and data/translation/site-translations.js:
+
+- en - English - ltr
+- ar - العربية - rtl
+- fr - French - ltr
+- es - Spanish - ltr
+- de - German - ltr
+- it - Italian - ltr
+- pt - Portuguese - ltr
+- tr - Turkish - ltr
+- ja - Japanese - ltr
+- zh-cn - Chinese - ltr
+- hi - Hindi - ltr
+
+No supported language was removed.

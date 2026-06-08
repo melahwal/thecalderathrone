@@ -1,0 +1,22 @@
+Protected glossary result: PASS
+
+Created:
+- docs/translation/caldera_protected_glossary.md
+- docs/translation/caldera_translation_glossary_summary.md
+- data/translation/protected-names.json
+
+Source found before creation:
+- script.js protectedTerms list
+- script.js Arabic author-name repair logic
+- active page visible character/book/world terms
+
+Protected title handling:
+- The Caldera Throne remains English in controlled translations.
+- The three visible book titles remain English.
+- Legacy Arabic series-title replacement was disabled for the controlled path.
+
+Protected author handling:
+- Mustafa EL Ahwal preserved in LTR languages.
+- Arabic author visible form follows existing site note: مصطفى محمد الأحول.
+- Required Arabic presents phrase: مصطفى الأحول يقدم.
+- Required German presents phrase: Mustafa EL Ahwal präsentiert.
