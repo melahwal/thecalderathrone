@@ -1,0 +1,14 @@
+Native language routing validation
+Date/time: 2026-06-09 02:20:02 +03:00
+
+Local language switcher check:
+- Arabic uses real native routes with ?lang=ar.
+- German uses real native routes with ?lang=de.
+- Switcher links on local pages resolve to 127.0.0.1 during local validation.
+- No switcher link points to translate.goog or translate.google.com/translate.
+
+Code search result:
+- translate.goog remains only in defensive proxy-detection/runtime fallback code in script.js.
+- Active HTML page links do not depend on the Google Translate proxy.
+
+Result: pass.

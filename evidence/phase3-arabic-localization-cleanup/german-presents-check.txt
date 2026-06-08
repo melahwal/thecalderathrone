@@ -1,0 +1,11 @@
+German presents validation
+Date/time: 2026-06-09 02:20:02 +03:00
+Local URL: http://127.0.0.1:8066/?lang=de
+
+Rendered Home eyebrow:
+Mustafa El Ahwal präsentiert
+
+Search result:
+- No "Geschenke" wording found in active German Home translation path.
+
+Result: pass.

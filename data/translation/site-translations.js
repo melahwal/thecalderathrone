@@ -95,6 +95,63 @@
   const makeCharacterDescriptions = (fallback, overrides = {}) =>
     Object.fromEntries(characterNames.map((name) => [name, overrides[name] || fallback.replace("{name}", name)]));
 
+  const arabicCharacterDisplayNames = {
+    Marcus: "ماركوس",
+    Elyanna: "إليانا",
+    Mai: "ماي",
+    Adrian: "أدريان",
+    Greger: "غريغر",
+    Tomas: "توماس",
+    "King Aurelius": "الملك أوريليوس",
+    Aurelius: "أوريليوس",
+    Helena: "هيلينا",
+    Livia: "ليفيا",
+    Varyn: "فارين",
+    "Varyn Ironfist": "فارين آيرونفست",
+    Ashbourne: "آشبرن",
+    Rhia: "ريا",
+    Rorik: "روريك",
+    Marya: "ماريا",
+    Maryan: "ماريان",
+    Darya: "داريا",
+    Kaito: "كايتو",
+    Akira: "أكيرا",
+    Mehrakan: "مهركان",
+    Azadeh: "أزاده",
+    Arvand: "أرفاند",
+    Babak: "بابك",
+    Jian: "جيان",
+    Shen: "شين",
+    "King Shen": "الملك شين",
+    "King Bahram": "الملك بهرام",
+    Greyhook: "غريهوك",
+    "Mor Vallas": "مور فالاس",
+    Tyrellos: "تيريلوس",
+    Varkan: "فاركان",
+    Varkans: "الفاركان",
+    Arash: "أراش",
+    Giv: "غيف",
+    Varric: "فاريك",
+    Cassandra: "كاساندرا",
+    Rustom: "رستم",
+    Draven: "درافن",
+    "Prince Kael": "الأمير كايل",
+    Kellus: "كيلوس",
+    "The Twins – Turgut & Turan": "التوأمان تورغوت وتوران",
+    Turgut: "تورغوت",
+    Turan: "توران",
+    Ilva: "إيلفا",
+    Elara: "إلارا",
+    Mira: "ميرا",
+    Narseh: "نارسه",
+    Saburo: "سابورو",
+    Rellin: "ريلين",
+    Sorush: "سوروش",
+    Drosan: "دروسان",
+    Namik: "نامك",
+    Oru: "أورو"
+  };
+
   const buildReader = (labels) => ({
     bookKickers: labels.bookKickers,
     captions: labels.captions,
@@ -102,7 +159,7 @@
   });
 
   const translations = {
-    version: "2026-06-09-phase2-literary-elevation",
+    version: "2026-06-09-phase3-arabic-localization-cleanup",
     supportedLanguages: [
       { code: "en", label: "English", dir: "ltr" },
       { code: "ar", label: "العربية", dir: "rtl" },
@@ -243,6 +300,7 @@
               { selector: ".characters-subtitle", text: "معرض للحكام والناجين والمخططين الاستراتيجيين وصناع التغيير في الظل." }
             ],
             characterFallback: "شخصية محورية في صراع السلطة والذاكرة والولاء داخل The Caldera Throne.",
+            characterNames: arabicCharacterDisplayNames,
             characterDescriptions: makeCharacterDescriptions("شخصية محورية في صراع السلطة والذاكرة والولاء داخل The Caldera Throne.", {
               Adrian: "حداد من دم ملكي واستراتيجي ينجذب إلى سلطة لم يطلبها.",
               Mai: "أميرة ماريا وقائدة منضبطة تحمل حزن مملكة كاملة نحو العودة.",
@@ -364,7 +422,7 @@
             ],
             form: {
               labels: ["الاسم", "البريد الإلكتروني", "الشركة أو الجهة", "نوع الاستفسار", "الرسالة"],
-              options: ["اختر نوع الاستفسار", "تمثيل أدبي", "استفسار نشر", "استفسار اقتباس تلفزيوني / سينمائي", "تواصل عام"]
+              options: ["اختر نوع الاستفسار", "الوكلاء الأدبيون", "النشر", "الاقتباس التلفزيوني أو السينمائي", "الرسوم والتطوير البصري", "التواصل العام", "استفسار آخر"]
             }
           }
         }

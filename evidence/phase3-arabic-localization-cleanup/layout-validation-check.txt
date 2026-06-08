@@ -1,0 +1,20 @@
+Layout validation
+Date/time: 2026-06-09 02:20:02 +03:00
+
+Local server:
+- Port 8065 is serving xVami and was not used.
+- Port 8066 is serving The Caldera Throne and was used for validation.
+
+HTTP status checks:
+- English: /, /novels.html, /characters.html, /author.html, /rights.html, /adaptation.html all returned 200.
+- Arabic: /?lang=ar, /novels.html?lang=ar, /characters.html?lang=ar, /author.html?lang=ar, /rights.html?lang=ar, /adaptation.html?lang=ar all returned 200.
+- German: /?lang=de, /author.html?lang=de, /rights.html?lang=de all returned 200.
+
+Viewport checks:
+- Arabic Home checked at 390, 412, 430, 1024, 1366, and 1440 px.
+- Arabic page checks at 430 px showed no horizontal overflow.
+
+Automated checks:
+- node --check script.js passed with bundled Node.
+- node --check data/translation/site-translations.js passed with bundled Node.
+- python tools/site_audit_check.py passed with bundled Python.

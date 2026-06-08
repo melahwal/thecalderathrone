@@ -1,0 +1,10 @@
+Placeholder cleanup validation
+Date/time: 2026-06-09 02:20:02 +03:00
+
+Searched active public files and translation/runtime files for:
+[اسم, [النظام, [name], [system name], [placeholder], TODO, TBD, Lorem, undefined, null.
+
+Result:
+- No visible public placeholder token was found.
+- Matches for null and fallback expressions are internal JavaScript control flow only.
+- No [اسم الشخصية] or [اسم النظام] text remains in active public content.

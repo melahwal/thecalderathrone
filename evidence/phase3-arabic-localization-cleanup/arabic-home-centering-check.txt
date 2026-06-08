@@ -1,0 +1,14 @@
+Arabic Home centering validation
+Date/time: 2026-06-09 02:20:02 +03:00
+Local URL: http://127.0.0.1:8066/?lang=ar
+
+Checked widths: 390, 412, 430, 1024, 1366, 1440 px.
+
+Measured center deltas against the gold frame:
+- CTA row: 0 px at every checked width.
+- Author presentation line: 0 px at every checked width.
+- Main title: 0 px at every checked width.
+- Subtitle: 0 px at every checked width.
+- Tagline: 0 px at every checked width.
+
+Result: pass. Arabic Home hero content is centered as one visual block inside the gold frame. No horizontal overflow was detected.

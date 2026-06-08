@@ -1345,3 +1345,131 @@ body.lang-ar.home-page main .home-copy-frame :where(p, .hero-hook) {
   text-align: center !important;
   text-align-last: center !important;
 }
+
+/* Phase 3: Arabic landing presentation stays centered while long-form Arabic copy stays literary and light. */
+html[dir="rtl"] body.lang-ar.home-page main .home-hero :where(.home-frame-stack, .home-gold-frame, .hero-content, .home-copy-frame),
+body.is-translated.is-rtl.lang-ar.home-page main .home-hero :where(.home-frame-stack, .home-gold-frame, .hero-content, .home-copy-frame),
+body.lang-ar.home-page main .home-hero :where(.home-frame-stack, .home-gold-frame, .hero-content, .home-copy-frame) {
+  margin-inline: auto !important;
+  text-align: center !important;
+  text-align-last: center !important;
+  justify-items: center !important;
+  align-items: center !important;
+}
+
+html[dir="rtl"] body.lang-ar.home-page main .home-hero .hero-content,
+body.is-translated.is-rtl.lang-ar.home-page main .home-hero .hero-content,
+body.lang-ar.home-page main .home-hero .hero-content {
+  display: grid !important;
+  justify-items: center !important;
+}
+
+html[dir="rtl"] body.lang-ar.home-page main .home-hero :where(.home-hero-actions-top, .hero-actions),
+body.is-translated.is-rtl.lang-ar.home-page main .home-hero :where(.home-hero-actions-top, .hero-actions),
+body.lang-ar.home-page main .home-hero :where(.home-hero-actions-top, .hero-actions) {
+  justify-content: center !important;
+}
+
+html[dir="rtl"] body.lang-ar.home-page main .home-hero :where(.button, .eyebrow, h1, .hero-subtitle, .tagline, .home-copy-frame p, .hero-hook),
+body.is-translated.is-rtl.lang-ar.home-page main .home-hero :where(.button, .eyebrow, h1, .hero-subtitle, .tagline, .home-copy-frame p, .hero-hook),
+body.lang-ar.home-page main .home-hero :where(.button, .eyebrow, h1, .hero-subtitle, .tagline, .home-copy-frame p, .hero-hook) {
+  margin-inline: auto !important;
+  text-align: center !important;
+  text-align-last: center !important;
+  text-justify: auto !important;
+}
+
+html[dir="rtl"] body.lang-ar main :where(
+  .shared-page-header > h2,
+  .characters-subtitle,
+  .page-disclaimer,
+  .season-format,
+  .adaptation-hero > p,
+  .book-copy p:not(.series-label):not(.word-count),
+  .character-card p,
+  .pitch-card p,
+  .saga-overview p,
+  .season-structure-box p,
+  .rights-positioning p,
+  .direct-inquiries,
+  .author-final-bio p,
+  .author-miniatures-copy
+),
+body.is-translated.is-rtl.lang-ar main :where(
+  .shared-page-header > h2,
+  .characters-subtitle,
+  .page-disclaimer,
+  .season-format,
+  .adaptation-hero > p,
+  .book-copy p:not(.series-label):not(.word-count),
+  .character-card p,
+  .pitch-card p,
+  .saga-overview p,
+  .season-structure-box p,
+  .rights-positioning p,
+  .direct-inquiries,
+  .author-final-bio p,
+  .author-miniatures-copy
+),
+body.lang-ar main :where(
+  .shared-page-header > h2,
+  .characters-subtitle,
+  .page-disclaimer,
+  .season-format,
+  .adaptation-hero > p,
+  .book-copy p:not(.series-label):not(.word-count),
+  .character-card p,
+  .pitch-card p,
+  .saga-overview p,
+  .season-structure-box p,
+  .rights-positioning p,
+  .direct-inquiries,
+  .author-final-bio p,
+  .author-miniatures-copy
+) {
+  font-weight: 400 !important;
+  direction: rtl !important;
+  text-align: justify !important;
+  text-align-last: right !important;
+  text-justify: auto !important;
+}
+
+html[dir="rtl"] body.lang-ar.home-page main .home-hero :where(.home-copy-frame p, .hero-hook),
+body.is-translated.is-rtl.lang-ar.home-page main .home-hero :where(.home-copy-frame p, .hero-hook),
+body.lang-ar.home-page main .home-hero :where(.home-copy-frame p, .hero-hook) {
+  font-weight: 400 !important;
+  text-align: center !important;
+  text-align-last: center !important;
+}
+
+html[dir="rtl"] body.lang-ar.characters-page main .character-card h3,
+body.is-translated.is-rtl.lang-ar.characters-page main .character-card h3,
+body.lang-ar.characters-page main .character-card h3 {
+  direction: rtl !important;
+  text-align: right !important;
+  text-align-last: right !important;
+}
+
+html[dir="rtl"].is-arabic-translation body.lang-ar.author-page-final main .author-final-row .author-final-bio p,
+html[dir="rtl"].translated-rtl body.lang-ar.author-page-final main .author-final-row .author-final-bio p,
+body[dir="rtl"].lang-ar.author-page-final main .author-final-row .author-final-bio p,
+body.is-translated.is-rtl.lang-ar.author-page-final main .author-final-row .author-final-bio p,
+body.lang-ar.author-page-final main .author-final-row .author-final-bio p {
+  font-weight: 400 !important;
+  direction: rtl !important;
+  text-align: justify !important;
+  text-align-last: right !important;
+}
+
+body.lang-ar.novels-page main .shared-page-header > h2,
+body.lang-ar.characters-page main .characters-subtitle,
+body.lang-ar.illustrations-page main .page-disclaimer,
+body.lang-ar.adaptation-page main :where(.adaptation-hero > p, .adaptation-hero h2, .season-format),
+body.lang-ar.rights-page main .shared-page-header > h2,
+body.lang-ar.characters-page main .character-card p {
+  font-weight: 400 !important;
+  direction: rtl !important;
+  text-align: justify !important;
+  text-align-last: right !important;
+  text-justify: auto !important;
+}

@@ -1,5 +1,5 @@
 {
-  "version": "2026-06-09-phase2-literary-elevation",
+  "version": "2026-06-09-phase3-arabic-localization-cleanup",
   "author": {
     "primaryEnglish": "Mustafa EL Ahwal",
     "alternateEnglish": "Mustafa El Ahwal",
@@ -106,7 +106,7 @@
     "Rorik": "روريك",
     "Rhia": "ريا",
     "Cassandra": "كاساندرا",
-    "Azadeh": "آزاده",
+    "Azadeh": "أزاده",
     "King Shen": "الملك شين",
     "Shen": "شين",
     "King Bahram": "الملك بهرام",
@@ -120,6 +120,7 @@
     "Arvand": "أرفاند",
     "Babak": "بابك",
     "Prince Kael": "الأمير كايل",
+    "Varyn": "فارين",
     "Varyn Ironfist": "فارين آيرونفست",
     "Kellus": "كيلوس",
     "Giv": "غيف",

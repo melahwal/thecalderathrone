@@ -758,6 +758,62 @@ const visitorCounter = (() => {
     author: "\u0627\u0644\u0645\u0624\u0644\u0641",
     rights: "\u0627\u0644\u062d\u0642\u0648\u0642 \u0648\u0627\u0644\u062a\u0648\u0627\u0635\u0644",
   };
+  const arabicCharacterDisplayNames = {
+    Marcus: "ماركوس",
+    Elyanna: "إليانا",
+    Mai: "ماي",
+    Adrian: "أدريان",
+    Greger: "غريغر",
+    Tomas: "توماس",
+    "King Aurelius": "الملك أوريليوس",
+    Aurelius: "أوريليوس",
+    Helena: "هيلينا",
+    Livia: "ليفيا",
+    Varyn: "فارين",
+    "Varyn Ironfist": "فارين آيرونفست",
+    Ashbourne: "آشبرن",
+    Rhia: "ريا",
+    Rorik: "روريك",
+    Marya: "ماريا",
+    Maryan: "ماريان",
+    Darya: "داريا",
+    Kaito: "كايتو",
+    Akira: "أكيرا",
+    Mehrakan: "مهركان",
+    Azadeh: "أزاده",
+    Arvand: "أرفاند",
+    Babak: "بابك",
+    Jian: "جيان",
+    Shen: "شين",
+    "King Shen": "الملك شين",
+    "King Bahram": "الملك بهرام",
+    Greyhook: "غريهوك",
+    "Mor Vallas": "مور فالاس",
+    Tyrellos: "تيريلوس",
+    Varkan: "فاركان",
+    Varkans: "الفاركان",
+    Arash: "أراش",
+    Giv: "غيف",
+    Varric: "فاريك",
+    Cassandra: "كاساندرا",
+    Rustom: "رستم",
+    Draven: "درافن",
+    "Prince Kael": "الأمير كايل",
+    Kellus: "كيلوس",
+    "The Twins – Turgut & Turan": "التوأمان تورغوت وتوران",
+    Turgut: "تورغوت",
+    Turan: "توران",
+    Ilva: "إيلفا",
+    Elara: "إلارا",
+    Mira: "ميرا",
+    Narseh: "نارسه",
+    Saburo: "سابورو",
+    Rellin: "ريلين",
+    Sorush: "سوروش",
+    Drosan: "دروسان",
+    Namik: "نامك",
+    Oru: "أورو"
+  };
   const arabicCharacterDescriptions = {
     Adrian: "حدّاد من دمٍ ملكي واستراتيجي ينجذب إلى سلطةٍ لم يسعَ إليها.",
     Mai: "أميرة ماريّا وقائدة منضبطة تحمل حزن مملكةٍ كاملة نحو العودة.",
@@ -788,7 +844,7 @@ const visitorCounter = (() => {
     Kellus: "سيد المال، يترك بتحذيره الأخير مفتاح اللعبة في يد ليفيا.",
     Giv: "حارس بهرام الصامت؛ وفيّ كالصخر وخطر قبل أن يُرى الخطر.",
     "The Twins – Turgut & Turan": "التوأمان تورغوت وتوران؛ منفّذان لا يرحمان، يخشاهما الجميع لعنفهما وولائهما وقوتهما الخام.",
-    Arash: "شاهد آزاده الهادئ، يصون السجل قبل أن يُدفن.",
+    Arash: "شاهد أزاده الهادئ، يصون السجل قبل أن يُدفن.",
     Ilva: "طفلة فاركانية تقرأ إشارات الجبل قبل أن يستطيع الآخرون تسميتها.",
     Elara: "زوجة توماس، تمسك بالدكان والطفلة ونفسها كي لا يتفكك شيء.",
     Mira: "ابنة توماس، والسبب الإنساني الكامن خلف قوته.",
@@ -928,6 +984,31 @@ const visitorCounter = (() => {
 
   function getProtectedDisplayName(protectedName, isArabic) {
     return protectedName;
+  }
+
+  function normalizeCharacterNameKey(value = "") {
+    return String(value)
+      .replace(/&amp;/g, "&")
+      .replace(/Ã¢â‚¬â€œ|â€“|—|-/g, "–")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  function getArabicCharacterDisplayName(protectedName = "") {
+    const normalizedName = normalizeCharacterNameKey(protectedName);
+
+    return arabicCharacterDisplayNames[normalizedName] || arabicCharacterDisplayNames[protectedName] || "";
+  }
+
+  function withArabicCharacterDisplayName(protectedName = "", description = "") {
+    const displayName = getArabicCharacterDisplayName(protectedName);
+    const trimmedDescription = String(description || "").trim();
+
+    if (!displayName || !trimmedDescription || trimmedDescription.includes(displayName)) {
+      return trimmedDescription;
+    }
+
+    return `${displayName}، ${trimmedDescription}`;
   }
 
   function applyArabicPhraseReplacements(value) {
@@ -1292,13 +1373,22 @@ const visitorCounter = (() => {
   }
 
   function protectCharacterNameHeadings() {
+    const isArabic = normalizeLanguageCode(getCurrentLanguage()) === "ar";
+
     document.querySelectorAll(".character-card h3").forEach((heading) => {
       const protectedName = heading.getAttribute("data-protected-name") || heading.textContent.trim();
+      const displayName = isArabic ? getArabicCharacterDisplayName(protectedName) : "";
+      const targetName = displayName || protectedName;
 
       heading.classList.add("notranslate");
       heading.setAttribute("translate", "no");
       heading.setAttribute("data-protected-name", protectedName);
-      setProtectedLanguageAttributes(heading, "en");
+
+      if (targetName && heading.textContent.trim() !== targetName) {
+        heading.textContent = targetName;
+      }
+
+      setProtectedLanguageAttributes(heading, displayName ? "ar" : "en");
     });
   }
 
@@ -1388,6 +1478,22 @@ const visitorCounter = (() => {
 
     document.querySelectorAll("[data-protected-name]:not([data-author-name])").forEach((element) => {
       const protectedName = element.getAttribute("data-protected-name");
+      const characterHeading = element.closest?.(".character-card h3");
+
+      if (characterHeading) {
+        const displayName = isArabic ? getArabicCharacterDisplayName(protectedName) : "";
+        const targetName = displayName || protectedName;
+
+        if (targetName && characterHeading.textContent.trim() !== targetName) {
+          characterHeading.textContent = targetName;
+        }
+
+        markNoTranslate(characterHeading);
+        characterHeading.classList.add("protected-inline-term");
+        setProtectedLanguageAttributes(characterHeading, displayName ? "ar" : "en");
+        return;
+      }
+
       const targetName = getProtectedDisplayName(protectedName, isArabic);
 
       if (targetName && element.textContent !== targetName) {
@@ -1687,7 +1793,9 @@ const visitorCounter = (() => {
 
   function applyLocalizedCharacters(pageData, languageCode, direction) {
     const descriptions = pageData.characterDescriptions || {};
+    const displayNames = pageData.characterNames || {};
     const fallback = pageData.characterFallback || "";
+    const isArabic = normalizeLanguageCode(languageCode) === "ar";
 
     document.querySelectorAll(".character-card").forEach((card) => {
       const nameElement = card.querySelector("[data-protected-name], h3");
@@ -1696,11 +1804,26 @@ const visitorCounter = (() => {
         nameElement?.getAttribute?.("data-protected-name") ||
         nameElement?.textContent ||
         ""
-      ).trim().replace(/â€“/g, "–").replace(/\s+/g, " ");
-      const value = descriptions[name] || fallback.replace("{name}", name);
+      );
+      const normalizedName = normalizeCharacterNameKey(name);
+      const displayName = isArabic
+        ? getArabicCharacterDisplayName(normalizedName)
+        : displayNames[normalizedName];
+      const value = descriptions[normalizedName] || descriptions[name] || fallback.replace("{name}", normalizedName);
+      const localizedDescription = isArabic ? withArabicCharacterDisplayName(normalizedName, value) : value;
 
-      if (description && value) {
-        description.textContent = value;
+      if (nameElement && displayName) {
+        if (nameElement.textContent.trim() !== displayName) {
+          nameElement.textContent = displayName;
+        }
+
+        markNoTranslate(nameElement);
+        nameElement.setAttribute("data-protected-name", normalizedName);
+        setProtectedLanguageAttributes(nameElement, isArabic ? "ar" : languageCode);
+      }
+
+      if (description && localizedDescription) {
+        description.textContent = localizedDescription;
         markLocalizedElement(description, languageCode, direction);
       }
     });
@@ -1743,9 +1866,18 @@ const visitorCounter = (() => {
 
     const select = document.querySelector('select[name="inquiryType"]');
     if (select && Array.isArray(form.options)) {
+      while (select.options.length < form.options.length) {
+        select.add(new Option("", ""));
+      }
+
+      while (select.options.length > form.options.length) {
+        select.remove(select.options.length - 1);
+      }
+
       Array.from(select.options).forEach((option, index) => {
         if (form.options[index]) {
           option.textContent = form.options[index];
+          option.value = index === 0 ? "" : form.options[index];
         }
       });
       markLocalizedElement(select, languageCode, direction);
@@ -1819,9 +1951,18 @@ const visitorCounter = (() => {
       return;
     }
 
+    while (select.options.length < labels.length) {
+      select.add(new Option("", ""));
+    }
+
+    while (select.options.length > labels.length) {
+      select.remove(select.options.length - 1);
+    }
+
     Array.from(select.options).forEach((option, index) => {
       if (labels[index]) {
         option.textContent = labels[index];
+        option.value = index === 0 ? "" : labels[index];
       }
     });
   }
@@ -1869,10 +2010,12 @@ const visitorCounter = (() => {
     setArabicLabelForControl('textarea[name="message"]', "الرسالة");
     setSelectOptionsArabic('select[name="inquiryType"]', [
       "اختر نوع الاستفسار",
-      "تمثيل أدبي",
-      "استفسار نشر",
-      "استفسار اقتباس تلفزيوني أو سينمائي",
-      "تواصل عام"
+      "الوكلاء الأدبيون",
+      "النشر",
+      "الاقتباس التلفزيوني أو السينمائي",
+      "الرسوم والتطوير البصري",
+      "التواصل العام",
+      "استفسار آخر"
     ]);
     setArabicText(".direct-inquiries", "للاستفسارات المباشرة: melahwal@hotmail.com");
     setArabicText(".contact-form .button.primary", "إرسال");
@@ -1880,15 +2023,31 @@ const visitorCounter = (() => {
 
   function localizeArabicCharacterCards() {
     document.querySelectorAll(".character-card").forEach((card) => {
-      const protectedName = card.querySelector("[data-protected-name]")?.getAttribute("data-protected-name");
+      const heading = card.querySelector("[data-protected-name], h3");
+      const protectedName = normalizeCharacterNameKey(
+        heading?.getAttribute("data-protected-name") ||
+        heading?.textContent ||
+        ""
+      );
+      const displayName = getArabicCharacterDisplayName(protectedName);
       const description = arabicCharacterDescriptions[protectedName];
       const paragraph = card.querySelector("p");
+
+      if (heading && displayName) {
+        if (heading.textContent.trim() !== displayName) {
+          heading.textContent = displayName;
+        }
+
+        markNoTranslate(heading);
+        heading.setAttribute("data-protected-name", protectedName);
+        setProtectedLanguageAttributes(heading, "ar");
+      }
 
       if (!description || !paragraph) {
         return;
       }
 
-      paragraph.textContent = description;
+      paragraph.textContent = withArabicCharacterDisplayName(protectedName, description);
       paragraph.setAttribute("lang", "ar");
       paragraph.setAttribute("dir", "rtl");
     });

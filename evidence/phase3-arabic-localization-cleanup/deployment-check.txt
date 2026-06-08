@@ -1,0 +1,20 @@
+Deployment check
+Date/time: 2026-06-09 02:20:02 +03:00
+Branch: main
+Remote: origin https://github.com/melahwal/thecalderathrone.git
+
+Deployment detection:
+- package.json: not present.
+- Netlify config: not present.
+- Vercel config: not present.
+- Cloudflare config: not present.
+- GitHub Actions deployment config: not present.
+- README deployment rule requires validation before push.
+
+Chosen deployment method:
+git push origin HEAD
+
+Pre-push result:
+- Working tree contains only Phase 3 site, translation, QA, and evidence changes.
+- Commit and push are performed after local validation.
+- Public live-domain validation is recorded in the final task report after push.

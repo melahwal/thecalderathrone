@@ -1,0 +1,18 @@
+Arabic body-bold cleanup validation
+Date/time: 2026-06-09 02:20:02 +03:00
+
+Checked pages:
+- http://127.0.0.1:8066/novels.html?lang=ar
+- http://127.0.0.1:8066/characters.html?lang=ar
+- http://127.0.0.1:8066/author.html?lang=ar
+- http://127.0.0.1:8066/rights.html?lang=ar
+- http://127.0.0.1:8066/adaptation.html?lang=ar
+
+Computed results:
+- Arabic book body paragraphs: font-weight 400; direction rtl; text-align justify; text-align-last right.
+- Arabic character paragraphs: font-weight 400; direction rtl; text-align justify; text-align-last right.
+- Arabic author biography paragraphs: font-weight 400; direction rtl; text-align justify; text-align-last right.
+- Arabic rights explanatory paragraphs: font-weight 400; direction rtl; text-align justify; text-align-last right.
+- Arabic adaptation prose paragraphs: font-weight 400; direction rtl; text-align justify; text-align-last right.
+
+Result: pass. Headings, labels, buttons, and navigation retain intended emphasis.

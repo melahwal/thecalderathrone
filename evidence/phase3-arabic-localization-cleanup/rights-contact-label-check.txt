@@ -1,0 +1,21 @@
+Arabic Rights / Contact validation
+Date/time: 2026-06-09 02:20:02 +03:00
+Local URL: http://127.0.0.1:8066/rights.html?lang=ar
+
+Direct form labels:
+- الاسم
+- البريد الإلكتروني
+- الشركة أو الجهة
+- نوع الاستفسار
+- الرسالة
+
+Inquiry options:
+- اختر نوع الاستفسار
+- الوكلاء الأدبيون
+- النشر
+- الاقتباس التلفزيوني أو السينمائي
+- الرسوم والتطوير البصري
+- التواصل العام
+- استفسار آخر
+
+Result: pass. Labels are not repeated in the wrong fields and the existing email address remains melahwal@hotmail.com.
