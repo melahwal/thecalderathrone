@@ -1,0 +1,26 @@
+Notranslate meta check
+Date: 2026-06-09
+Local server: http://127.0.0.1:8066/
+
+Active public pages checked:
+- index.html
+- novels.html
+- characters.html
+- illustrations.html
+- adaptation.html
+- author.html
+- rights.html
+
+Expected head tags:
+- <meta name="google" content="notranslate">
+- <meta name="googlebot" content="notranslate">
+
+Expected html root attributes:
+- class includes notranslate
+- translate="no"
+
+Result:
+- All active public pages contain both notranslate meta tags.
+- All active public pages have html.notranslate and html translate="no".
+- Runtime language switching preserves html.notranslate and translate="no".
+

@@ -1,0 +1,19 @@
+Manual/browser prompt check
+Date: 2026-06-09
+Local server: http://127.0.0.1:8066/
+
+Manual/browser target:
+- http://127.0.0.1:8066/index.html?lang=de
+
+Site-side suppression signals confirmed:
+- meta name="google" content="notranslate"
+- meta name="googlebot" content="notranslate"
+- html class includes notranslate
+- html translate="no"
+- body translate="no" after runtime language mode is applied
+
+Result:
+- The site now sends the standard site-side signals used to suppress browser/Google automatic translation prompts.
+- Chrome's translate popup is browser UI and can still depend on profile settings, extensions, or cached browser behavior.
+- No further layout/content changes should be made to fight browser UI if a user profile still shows a prompt.
+

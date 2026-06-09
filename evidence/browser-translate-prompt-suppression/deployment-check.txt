@@ -1,0 +1,23 @@
+Deployment check
+Date: 2026-06-09
+Branch before commit: main
+
+Repository type:
+- Static HTML/CSS/JavaScript website.
+- No package.json deployment build step is used.
+- README describes the project as a static site.
+
+Remote:
+- origin https://github.com/melahwal/thecalderathrone.git
+
+Detected deployment method:
+- Push-based static-site deployment from the remote branch.
+
+Pre-push validation:
+- node --check script.js: passed with bundled Node runtime.
+- python tools/site_audit_check.py: passed.
+- Local browser DOM checks: passed.
+
+Post-push live validation:
+- To be performed after the commit is pushed. Public URL results are reported in the task final response.
+

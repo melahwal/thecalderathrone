@@ -1259,6 +1259,12 @@ const visitorCounter = (() => {
     document.querySelectorAll(".site-header, .brand, .site-nav, .site-nav a, .nav-toggle").forEach(markNoTranslate);
   }
 
+  function hasLocalNoTranslateBoundary(element) {
+    const boundary = element?.closest?.(".notranslate, .skiptranslate, #persistent-language-switcher");
+
+    return Boolean(boundary && boundary !== document.documentElement && boundary !== document.body);
+  }
+
   function shouldSkipTextNode(node) {
     const parent = node.parentElement;
 
@@ -1270,7 +1276,7 @@ const visitorCounter = (() => {
       return true;
     }
 
-    return Boolean(parent.closest("script, style, noscript, textarea, select, option, .notranslate, .skiptranslate, #persistent-language-switcher"));
+    return Boolean(parent.closest("script, style, noscript, textarea, select, option") || hasLocalNoTranslateBoundary(parent));
   }
 
   function wrapTextMatches(root, pattern, createElement) {
@@ -2249,6 +2255,10 @@ const visitorCounter = (() => {
         element.style.removeProperty("direction");
       });
     }
+
+    document.documentElement.classList.add("notranslate");
+    document.documentElement.setAttribute("translate", "no");
+    document.body.setAttribute("translate", "no");
 
     return isArabic;
   }

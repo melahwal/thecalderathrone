@@ -1,0 +1,23 @@
+Native language routing check
+Date: 2026-06-09
+Local server: http://127.0.0.1:8066/
+
+Checked URLs:
+- http://127.0.0.1:8066/index.html
+- http://127.0.0.1:8066/index.html?lang=de
+- http://127.0.0.1:8066/index.html?lang=ar
+- http://127.0.0.1:8066/index.html?lang=fr
+- http://127.0.0.1:8066/index.html?lang=pt
+- http://127.0.0.1:8066/novels.html?lang=ar
+- http://127.0.0.1:8066/characters.html?lang=ar
+- http://127.0.0.1:8066/rights.html?lang=ar
+
+Results:
+- English rendered as lang=en and dir=ltr.
+- German rendered as lang=de and dir=ltr.
+- Arabic rendered as lang=ar and dir=rtl.
+- French rendered as lang=fr and dir=ltr.
+- Portuguese rendered as lang=pt and dir=ltr.
+- Internal navigation preserved the active non-English language.
+- German to English switch-back through the language menu returned to index.html without a lang query and rendered lang=en.
+

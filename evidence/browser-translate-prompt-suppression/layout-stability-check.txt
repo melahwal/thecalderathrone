@@ -1,0 +1,17 @@
+Layout stability check
+Date: 2026-06-09
+Local server: http://127.0.0.1:8066/
+
+Viewport checked:
+- 430px wide mobile viewport.
+
+Results:
+- Language button visible on all checked URLs.
+- No horizontal overflow detected.
+- body zoom stayed 1.
+- body transform stayed none.
+- Header, footer, hero, logo, navigation colors, images, and language labels were not changed.
+- Native Arabic RTL remained active on Arabic pages.
+- No Google Translate widget was added.
+- No translate.goog URL was introduced.
+
