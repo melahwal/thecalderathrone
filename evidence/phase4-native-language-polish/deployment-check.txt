@@ -1,0 +1,20 @@
+Phase 4 deployment check
+Date/time: 2026-06-09, Asia/Qatar
+
+Detected deployment method:
+- Remote: origin https://github.com/melahwal/thecalderathrone.git
+- Branch: main
+- Deployment is activated by pushing the branch to origin/main.
+
+Pre-push status:
+- Local validation passed.
+- Static site audit passed.
+- Public deployment validation is performed after the commit containing this evidence is pushed.
+
+Public URLs to check after push:
+- https://thecalderathrone.com/?lang=ar
+- https://thecalderathrone.com/characters?lang=ar
+- https://thecalderathrone.com/rights?lang=ar
+- https://thecalderathrone.com/author?lang=ar
+- https://thecalderathrone.com/?lang=fr
+- https://thecalderathrone.com/?lang=it

@@ -266,9 +266,16 @@ if (contactForm) {
       return null;
     }
   })();
+  const contactStoredLanguage = (() => {
+    try {
+      return localStorage.getItem("caldera:selected-language") || "";
+    } catch {
+      return "";
+    }
+  })();
   const contactLanguage = (
-    contactLanguageUrl?.searchParams.get("_x_tr_tl") ||
-    contactLanguageUrl?.searchParams.get("tl") ||
+    contactLanguageUrl?.searchParams.get("lang") ||
+    contactStoredLanguage ||
     document.documentElement.lang ||
     "en"
   ).toLowerCase().split("-")[0];
@@ -621,7 +628,8 @@ const visitorCounter = (() => {
 
 (() => {
   const publicSiteOrigin = "https://thecalderathrone.com";
-  const translateEntryUrl = "https://translate.google.com/translate";
+  const selectedLanguageStorageKey = "caldera:selected-language";
+  const languageRouteParameters = ["lang", "hl", "tl", "_x_tr_tl", "_x_tr_hl", "_x_tr_sl", "_x_tr_url", "u"];
   const rtlLanguageCodes = new Set(["ar", "fa", "ur", "he", "ps"]);
   const languageChoices = [
     { code: "en", label: "English" },
@@ -770,7 +778,7 @@ const visitorCounter = (() => {
     Helena: "هيلينا",
     Livia: "ليفيا",
     Varyn: "فارين",
-    "Varyn Ironfist": "فارين آيرونفست",
+    "Varyn Ironfist": "فارين",
     Ashbourne: "آشبرن",
     Rhia: "ريا",
     Rorik: "روريك",
@@ -943,6 +951,14 @@ const visitorCounter = (() => {
         return;
       }
 
+      const languageLink = target?.closest?.("[data-translate-lang]");
+
+      if (languageLink && menu && menu.contains(languageLink)) {
+        storeSelectedLanguage(languageLink.getAttribute("data-translate-lang"));
+        syncFloatingLanguageSwitcherState(false);
+        return;
+      }
+
       if (target && menu && menu.contains(target)) {
         return;
       }
@@ -1037,6 +1053,19 @@ const visitorCounter = (() => {
     }
 
     return baseLanguage || "en";
+  }
+
+  function getSupportedLanguageCode(languageCode) {
+    if (!languageCode || !String(languageCode).trim()) {
+      return "";
+    }
+
+    const normalizedLanguageCode = normalizeLanguageCode(languageCode);
+    const supportedLanguage = languageChoices.some(
+      (language) => normalizeLanguageCode(language.code) === normalizedLanguageCode
+    );
+
+    return supportedLanguage ? normalizedLanguageCode : "";
   }
 
   function isRtlLanguageCode(languageCode) {
@@ -1145,60 +1174,48 @@ const visitorCounter = (() => {
     return `${publicSiteOrigin}${normalizePublicPath(sourceUrl.pathname)}`;
   }
 
-  function getSearchLanguage(currentUrl) {
+  function getUrlLanguage(currentUrl) {
     if (!currentUrl) {
       return "";
     }
 
-    return (
-      currentUrl.searchParams.get("_x_tr_tl") ||
-      currentUrl.searchParams.get("tl") ||
-      currentUrl.searchParams.get("lang") ||
-      currentUrl.searchParams.get("hl") ||
-      ""
-    );
+    return getSupportedLanguageCode(currentUrl.searchParams.get("lang") || "");
   }
 
-  function getCookieLanguage() {
-    const googTransCookie = document.cookie
-      .split(";")
-      .map((value) => value.trim())
-      .find((value) => value.startsWith("googtrans="));
-
-    if (!googTransCookie) {
+  function getStoredLanguage() {
+    try {
+      return getSupportedLanguageCode(localStorage.getItem(selectedLanguageStorageKey) || "");
+    } catch {
       return "";
     }
+  }
 
-    const decodedValue = decodeURIComponent(googTransCookie.split("=").slice(1).join("="));
-    const parts = decodedValue.split("/").filter(Boolean);
+  function storeSelectedLanguage(languageCode) {
+    const normalizedLanguageCode = getSupportedLanguageCode(languageCode) || "en";
 
-    return parts.length ? parts[parts.length - 1] : "";
+    try {
+      localStorage.setItem(selectedLanguageStorageKey, normalizedLanguageCode);
+    } catch {
+      /* localStorage may be blocked; URL language remains authoritative. */
+    }
   }
 
   function getCurrentLanguage() {
     const currentUrl = getUrl(window.location.href);
-    const explicitLanguage =
-      getSearchLanguage(currentUrl) ||
-      getCookieLanguage() ||
-      document.documentElement.getAttribute("lang") ||
-      document.body.getAttribute("lang") ||
-      "en";
+    const urlLanguage = getUrlLanguage(currentUrl);
 
-    return normalizeLanguageCode(explicitLanguage);
+    if (urlLanguage) {
+      storeSelectedLanguage(urlLanguage);
+      return urlLanguage;
+    }
+
+    const storedLanguage = getStoredLanguage();
+
+    return storedLanguage || "en";
   }
 
-  function isTranslatedPage() {
-    const currentUrl = getUrl(window.location.href);
-
-    return Boolean(
-      currentUrl &&
-        (isTranslateProxyUrl(currentUrl) ||
-          currentUrl.searchParams.has("_x_tr_tl") ||
-          currentUrl.searchParams.has("tl") ||
-          currentUrl.searchParams.has("lang") ||
-          currentUrl.searchParams.has("hl") ||
-          Boolean(getCookieLanguage()))
-    );
+  function isTranslatedPage(languageCode = getCurrentLanguage()) {
+    return normalizeLanguageCode(languageCode) !== "en";
   }
 
   function getCleanPageUrl(pageKey = getCurrentPageKey()) {
@@ -1212,30 +1229,11 @@ const visitorCounter = (() => {
     return getCleanOriginalPageUrl();
   }
 
-  function getTranslatedPageUrl(languageCode) {
-    const translateUrl = new URL(translateEntryUrl);
-
-    translateUrl.searchParams.set("sl", "auto");
-    translateUrl.searchParams.set("tl", languageCode);
-    translateUrl.searchParams.set("u", getCleanOriginalPageUrl());
-
-    return translateUrl.toString();
-  }
-
   function getLanguageUrl(languageCode) {
     const normalizedLanguageCode = normalizeLanguageCode(languageCode);
     const pageUrl = new URL(getCleanPageUrl(), window.location.href);
 
-    [
-      "lang",
-      "hl",
-      "tl",
-      "_x_tr_tl",
-      "_x_tr_hl",
-      "_x_tr_sl",
-      "_x_tr_url",
-      "u"
-    ].forEach((parameterName) => pageUrl.searchParams.delete(parameterName));
+    languageRouteParameters.forEach((parameterName) => pageUrl.searchParams.delete(parameterName));
 
     if (normalizedLanguageCode !== "en") {
       pageUrl.searchParams.set("lang", normalizedLanguageCode);
@@ -2192,7 +2190,7 @@ const visitorCounter = (() => {
     const normalizedLanguageCode = normalizeLanguageCode(languageCode);
     const isArabic = normalizedLanguageCode === "ar";
     const isRtlLanguage = isRtlLanguageCode(normalizedLanguageCode);
-    const translated = isTranslatedPage() || normalizedLanguageCode !== "en";
+    const translated = isTranslatedPage(normalizedLanguageCode);
     const currentUrl = getUrl(window.location.href);
     const isGoogleProxyPage = Boolean(currentUrl && isTranslateProxyUrl(currentUrl));
     const languageClassName = `lang-${normalizedLanguageCode.toLowerCase()}`;
@@ -2256,6 +2254,86 @@ const visitorCounter = (() => {
       const languageCode = normalizeLanguageCode(link.getAttribute("data-translate-lang"));
       link.href = getLanguageUrl(languageCode);
       link.rel = "nofollow noopener";
+    });
+  }
+
+  function getMappedPageKeyFromPath(pathName = "/") {
+    const normalizedPath = normalizePublicPath(pathName);
+
+    return Object.entries(pagePathMappings).find(([, mapping]) => (
+      normalizedPath === mapping.public ||
+      pathName === mapping.local ||
+      pathName.endsWith(mapping.local)
+    ))?.[0] || "";
+  }
+
+  function shouldUpdateInternalLanguageLink(link) {
+    const rawHref = link?.getAttribute?.("href") || "";
+
+    if (
+      !rawHref.trim() ||
+      rawHref.trim().startsWith("#") ||
+      /^(?:mailto|tel|javascript|data):/i.test(rawHref) ||
+      link.matches("[data-translate-lang]") ||
+      link.closest("#persistent-language-switcher, .translate-floating-control, [data-language-menu]")
+    ) {
+      return false;
+    }
+
+    const linkUrl = getUrl(rawHref);
+
+    if (!linkUrl) {
+      return false;
+    }
+
+    const currentUrl = getUrl(window.location.href);
+    const allowedOrigins = new Set([publicSiteOrigin]);
+
+    if (currentUrl) {
+      allowedOrigins.add(currentUrl.origin);
+    }
+
+    return allowedOrigins.has(linkUrl.origin) && Boolean(getMappedPageKeyFromPath(linkUrl.pathname));
+  }
+
+  function getLanguagePreservedLinkUrl(link, languageCode) {
+    const linkUrl = getUrl(link.getAttribute("href"));
+    const currentUrl = getUrl(window.location.href);
+    const pageKey = getMappedPageKeyFromPath(linkUrl?.pathname);
+    const mapping = pagePathMappings[pageKey];
+
+    if (!linkUrl || !mapping) {
+      return "";
+    }
+
+    const normalizedLanguageCode = normalizeLanguageCode(languageCode);
+    const preserveLocalPath = Boolean(
+      currentUrl &&
+      linkUrl.origin === currentUrl.origin &&
+      isLocalHostName(currentUrl.hostname)
+    );
+
+    linkUrl.pathname = preserveLocalPath ? mapping.local : mapping.public;
+    languageRouteParameters.forEach((parameterName) => linkUrl.searchParams.delete(parameterName));
+
+    if (normalizedLanguageCode !== "en") {
+      linkUrl.searchParams.set("lang", normalizedLanguageCode);
+    }
+
+    return linkUrl.toString();
+  }
+
+  function updateInternalLanguageLinks(languageCode = getCurrentLanguage()) {
+    document.querySelectorAll("a[href]").forEach((link) => {
+      if (!shouldUpdateInternalLanguageLink(link)) {
+        return;
+      }
+
+      const nextHref = getLanguagePreservedLinkUrl(link, languageCode);
+
+      if (nextHref) {
+        link.href = nextHref;
+      }
     });
   }
 
@@ -2389,6 +2467,7 @@ const visitorCounter = (() => {
       }
       updateExistingLanguageLinks();
       createFloatingLanguageSwitcher();
+      updateInternalLanguageLinks(languageCode);
       applyControlledTranslations(languageCode);
       protectVisibleAuthorNames();
       protectCharacterNameHeadings();

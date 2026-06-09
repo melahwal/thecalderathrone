@@ -1,0 +1,13 @@
+Phase 4 language persistence check
+Date/time: 2026-06-09, Asia/Qatar
+
+Local preview:
+- Requested port 8065 was serving xVami.
+- Caldera was validated at http://127.0.0.1:8066/.
+
+Results:
+- URL language is primary: /?lang=ar produced html lang=ar and dir=rtl.
+- Local fallback works: after visiting /novels.html?lang=ar, opening /characters.html with no query stayed Arabic with html lang=ar and dir=rtl.
+- Internal navigation links on Arabic pages were rewritten with ?lang=ar.
+- English menu selection works: after choosing English, /characters.html and the next no-query /novels.html stayed lang=en, dir=ltr, with clean no-query internal links.
+- Google Translate proxy URLs are not used as final language routes.

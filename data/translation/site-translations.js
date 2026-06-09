@@ -107,7 +107,7 @@
     Helena: "هيلينا",
     Livia: "ليفيا",
     Varyn: "فارين",
-    "Varyn Ironfist": "فارين آيرونفست",
+    "Varyn Ironfist": "فارين",
     Ashbourne: "آشبرن",
     Rhia: "ريا",
     Rorik: "روريك",
@@ -159,7 +159,7 @@
   });
 
   const translations = {
-    version: "2026-06-09-phase3-arabic-localization-cleanup",
+    version: "2026-06-09-phase4-native-language-polish",
     supportedLanguages: [
       { code: "en", label: "English", dir: "ltr" },
       { code: "ar", label: "العربية", dir: "rtl" },

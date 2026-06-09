@@ -1,0 +1,14 @@
+Phase 4 Arabic Home centering check
+Date/time: 2026-06-09, Asia/Qatar
+
+Checked:
+- http://127.0.0.1:8066/?lang=ar at 390px, 412px, and 430px.
+
+Results:
+- 390px hero center delta: 0.
+- 412px hero center delta: 0.
+- 430px hero center delta: 0.
+- Hero content direction: rtl.
+- Hero content text-align: center.
+- Home copy text-align: center only on Arabic Home.
+- Non-home Arabic prose remains justified/right aligned.

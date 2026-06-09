@@ -1,0 +1,12 @@
+Phase 4 Arabic character names check
+Date/time: 2026-06-09, Asia/Qatar
+
+Checked:
+- http://127.0.0.1:8066/characters.html?lang=ar
+
+Result:
+- html lang=ar and dir=rtl.
+- First visible headings included:
+  أدريان, ماي, إليانا, ماركوس, هيلينا, الملك أوريليوس, توماس, غريغر, ليفيا, روريك, ريا, كاساندرا, أزاده, الملك شين, الملك بهرام, جيان, رستم, آشبرن, درافن, فاريك, كايتو, أكيرا, أرفاند, بابك, الأمير كايل, فارين.
+- No Latin character-name headings were found in the checked visible headings.
+- Character-name headings remained bold and right aligned.

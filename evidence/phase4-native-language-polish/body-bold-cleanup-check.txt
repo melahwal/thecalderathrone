@@ -1,0 +1,16 @@
+Phase 4 Arabic body typography check
+Date/time: 2026-06-09, Asia/Qatar
+
+Checked:
+- Novels Arabic prose
+- Characters Arabic card prose
+- Adaptation Arabic prose
+- Author Arabic biography prose
+- Rights Arabic explanatory prose
+
+Results:
+- Normal Arabic prose font-weight: 400.
+- Normal Arabic prose direction: rtl.
+- Normal Arabic prose text-align: justify.
+- Normal Arabic prose text-align-last: right.
+- Headings and character names remain bold and right aligned.

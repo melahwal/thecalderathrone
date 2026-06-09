@@ -1,0 +1,24 @@
+Phase 4 layout validation check
+Date/time: 2026-06-09, Asia/Qatar
+
+Checked widths:
+- 1440
+- 1366
+- 1024
+- 430
+- 412
+- 390
+
+Checked local Arabic pages:
+- Home
+- Characters
+- Novels
+- Author
+- Rights
+- Adaptation
+
+Results:
+- No positive horizontal overflow was reported.
+- Browser reported scrollWidth lower than innerWidth by the scrollbar width at checked sizes.
+- English Home stayed ltr and clean after selecting English from the language menu.
+- French, Italian, and Portuguese Home pages loaded ltr and preserved selected-language nav links.

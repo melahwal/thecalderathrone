@@ -1,0 +1,13 @@
+Phase 4 Rights/Contact Arabic check
+Date/time: 2026-06-09, Asia/Qatar
+
+Checked:
+- http://127.0.0.1:8066/rights.html?lang=ar
+
+Results:
+- Page title: استفسارات الحقوق والتواصل
+- Intro text: للتمثيل الأدبي، والنشر، والاقتباس التلفزيوني أو السينمائي، والتواصل العام.
+- Labels: الاسم, البريد الإلكتروني, الشركة أو الجهة, نوع الاستفسار, الرسالة.
+- Select options: اختر نوع الاستفسار, الوكلاء الأدبيون, النشر, الاقتباس التلفزيوني أو السينمائي, الرسوم والتطوير البصري, التواصل العام, استفسار آخر.
+- Button: إرسال.
+- Direct inquiry prose was rtl, justified, right-last aligned, and font-weight 400.
