@@ -1473,3 +1473,180 @@ body.lang-ar.characters-page main .character-card p {
   text-align-last: right !important;
   text-justify: auto !important;
 }
+
+html[dir="rtl"] body.lang-ar main .shared-page-header > h2,
+html.translated-rtl body.lang-ar main .shared-page-header > h2,
+body.is-translated.is-rtl.lang-ar main .shared-page-header > h2,
+body.lang-ar main .shared-page-header > h2 {
+  direction: rtl !important;
+  text-align: justify !important;
+  text-align-last: right !important;
+  text-justify: auto !important;
+}
+
+/* Phase 5: keep native language controls visible without shrinking translated pages. */
+.site-header,
+body.is-translated .site-header,
+body.is-rtl .site-header,
+body.is-ltr .site-header {
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  overflow: visible !important;
+  transform: none !important;
+  box-sizing: border-box !important;
+}
+
+.site-header > .brand {
+  flex: 0 1 clamp(148px, 28vw, 520px) !important;
+  min-width: 0 !important;
+}
+
+.site-header > .site-nav,
+body.is-translated .site-header > .site-nav {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  overflow: visible !important;
+  justify-content: flex-end !important;
+}
+
+.site-header > .site-nav a,
+body.is-translated .site-header > .site-nav a {
+  min-width: max-content !important;
+  max-width: none !important;
+  white-space: nowrap !important;
+  overflow: visible !important;
+  text-overflow: clip !important;
+}
+
+.site-header > #persistent-language-switcher.translate-floating-control,
+.site-header > .translate-floating-control,
+body.is-translated .site-header > #persistent-language-switcher.translate-floating-control,
+body.is-translated .site-header > .translate-floating-control {
+  flex: 0 0 auto !important;
+  min-width: max-content !important;
+  width: auto !important;
+  max-width: calc(100vw - 32px) !important;
+  display: inline-flex !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  overflow: visible !important;
+  pointer-events: auto !important;
+  z-index: 2147483400 !important;
+}
+
+.site-header > #persistent-language-switcher .translate-floating-button,
+.site-header > .translate-floating-control .translate-floating-button,
+body.is-translated .site-header > #persistent-language-switcher .translate-floating-button,
+body.is-translated .site-header > .translate-floating-control .translate-floating-button {
+  flex: 0 0 auto !important;
+  min-width: max-content !important;
+  width: auto !important;
+  max-width: calc(100vw - 40px) !important;
+  display: inline-flex !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  white-space: nowrap !important;
+}
+
+.site-header > #persistent-language-switcher .translate-floating-label,
+.site-header > .translate-floating-control .translate-floating-label {
+  white-space: nowrap !important;
+}
+
+body.is-translated.home-page main .home-hero,
+body.is-google-translated.home-page main .home-hero {
+  width: 100% !important;
+  max-width: 100% !important;
+  transform: none !important;
+}
+
+body.is-translated.home-page main .home-frame-stack,
+body.is-translated.home-page main .home-gold-frame,
+body.is-google-translated.home-page main .home-frame-stack,
+body.is-google-translated.home-page main .home-gold-frame {
+  width: var(--page-header-width) !important;
+  max-width: var(--page-header-width) !important;
+  transform: none !important;
+}
+
+@media (min-width: 769px) {
+  html.is-translated body.is-translated.home-page main .home-hero h1,
+  html.translated-ltr body.is-translated.home-page main .home-hero h1,
+  html.translated-rtl body.is-translated.home-page main .home-hero h1,
+  html.is-google-translated body.is-google-translated.home-page main .home-hero h1,
+  body.is-translated.home-page main .home-hero h1,
+  body.is-google-translated.home-page main .home-hero h1 {
+    max-width: 100% !important;
+    font-size: clamp(3.05rem, 6.75vw, 6.1rem) !important;
+    line-height: 0.96 !important;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 900px) {
+  .site-header {
+    gap: 8px !important;
+  }
+
+  .site-header > .brand {
+    flex-basis: clamp(118px, 22vw, 210px) !important;
+    font-size: 1rem !important;
+  }
+
+  .site-header > .site-nav {
+    gap: 4px !important;
+  }
+
+  .site-header > .site-nav a {
+    padding-inline: 7px !important;
+    font-size: 0.66rem !important;
+  }
+
+  .site-header > #persistent-language-switcher .translate-floating-button,
+  .site-header > .translate-floating-control .translate-floating-button {
+    padding-inline: 9px !important;
+    font-size: 0.64rem !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .site-header {
+    overflow: visible !important;
+  }
+
+  .site-header > #persistent-language-switcher.translate-floating-control,
+  .site-header > .translate-floating-control {
+    min-width: max-content !important;
+    max-width: calc(100vw - 88px) !important;
+  }
+
+  .site-header > #persistent-language-switcher .translate-floating-button,
+  .site-header > .translate-floating-control .translate-floating-button {
+    min-width: max-content !important;
+    max-width: calc(100vw - 96px) !important;
+  }
+
+  html.is-translated body.is-translated.home-page main .home-hero h1,
+  html.translated-ltr body.is-translated.home-page main .home-hero h1,
+  html.translated-rtl body.is-translated.home-page main .home-hero h1,
+  html.is-google-translated body.is-google-translated.home-page main .home-hero h1,
+  body.is-translated.home-page main .home-hero h1,
+  body.is-google-translated.home-page main .home-hero h1 {
+    font-size: 2.2rem !important;
+    line-height: 1.04 !important;
+  }
+}
+
+@media (max-width: 430px) {
+  html.is-translated body.is-translated.home-page main .home-hero h1,
+  html.translated-ltr body.is-translated.home-page main .home-hero h1,
+  html.translated-rtl body.is-translated.home-page main .home-hero h1,
+  html.is-google-translated body.is-google-translated.home-page main .home-hero h1,
+  body.is-translated.home-page main .home-hero h1,
+  body.is-google-translated.home-page main .home-hero h1 {
+    font-size: 1.82rem !important;
+  }
+}

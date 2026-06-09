@@ -1,0 +1,24 @@
+Page scale stability check
+Date: 2026-06-09
+Local server: http://127.0.0.1:8066/
+
+Home scale checks:
+- Width 1366: en, ar, de, fr, it, pt, es, tr all used the same home frame width of 1243px and the same home H1 font size of 91.1925px.
+- Width 390: en, ar, de, fr, it, pt, es, tr all used the same home frame width of 343px and the same home H1 font size of 29.12px.
+
+Full width sweep for en, ar, de:
+- 1440: frame 1311px, H1 96.1875px.
+- 1366: frame 1243px, H1 91.1925px.
+- 1280: frame about 1163-1164px, H1 85.3875px.
+- 1024: frame 928px, H1 68.1075px.
+- 820: frame about 740-741px, H1 54.3375px.
+- 430: frame 383px, H1 29.12px.
+- 412: frame 365px, H1 29.12px.
+- 390: frame 343px, H1 29.12px.
+
+Global scale checks:
+- Computed body zoom stayed `1`.
+- Computed body transform stayed `none`.
+- Computed html transform stayed `none`.
+- No global body scaling or transform scaling was added.
+

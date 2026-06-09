@@ -1157,6 +1157,10 @@ const visitorCounter = (() => {
     return "index";
   }
 
+  function isCurrentHomePage() {
+    return getCurrentPageKey() === "index";
+  }
+
   function getCleanOriginalPageUrl() {
     const sourceUrl = getSourcePageUrl();
 
@@ -1262,7 +1266,7 @@ const visitorCounter = (() => {
       return true;
     }
 
-    if (normalizeLanguageCode(getCurrentLanguage()) === "de" && isHomePage() && parent.closest(".home-hero .eyebrow")) {
+    if (normalizeLanguageCode(getCurrentLanguage()) === "de" && isCurrentHomePage() && parent.closest(".home-hero .eyebrow")) {
       return true;
     }
 
@@ -2426,10 +2430,38 @@ const visitorCounter = (() => {
     syncHeaderMetrics();
   }
 
+  function ensureLanguageSwitcherVisibility(languageCode = getCurrentLanguage()) {
+    createFloatingLanguageSwitcher();
+    updateExistingLanguageLinks();
+    updateInternalLanguageLinks(languageCode);
+
+    const switcher = document.getElementById("persistent-language-switcher");
+    const button = switcher?.querySelector(".translate-floating-button");
+
+    if (!switcher || !button) {
+      return;
+    }
+
+    mountLanguageSwitcher(switcher);
+    decorateLanguageButton(button);
+    switcher.classList.add("notranslate", "skiptranslate");
+    switcher.setAttribute("translate", "no");
+    button.setAttribute("aria-expanded", String(switcher.classList.contains("open")));
+    syncHeaderMetrics();
+  }
+
+  function queueLanguageSwitcherVisibilityCheck(languageCode = getCurrentLanguage()) {
+    [0, 240].forEach((delay) => {
+      window.setTimeout(() => {
+        ensureLanguageSwitcherVisibility(languageCode);
+      }, delay);
+    });
+  }
+
   function restoreLanguageSpecificPresentationCopy(languageCode) {
     const normalizedLanguageCode = normalizeLanguageCode(languageCode);
 
-    if (normalizedLanguageCode === "de" && isHomePage()) {
+    if (normalizedLanguageCode === "de" && isCurrentHomePage()) {
       const eyebrow = document.querySelector(".home-hero .eyebrow");
 
       if (eyebrow) {
@@ -2453,6 +2485,7 @@ const visitorCounter = (() => {
     const isArabic = applyDocumentLanguageMode(languageCode);
 
     try {
+      ensureLanguageSwitcherVisibility(languageCode);
       const controlledTranslationsApplied = applyControlledTranslations(languageCode);
       protectHeaderTranslation();
       applyControlledTranslations(languageCode);
@@ -2465,9 +2498,7 @@ const visitorCounter = (() => {
       if (!controlledTranslationsApplied) {
         applyArabicNavLabels(isArabic);
       }
-      updateExistingLanguageLinks();
-      createFloatingLanguageSwitcher();
-      updateInternalLanguageLinks(languageCode);
+      ensureLanguageSwitcherVisibility(languageCode);
       applyControlledTranslations(languageCode);
       protectVisibleAuthorNames();
       protectCharacterNameHeadings();
@@ -2479,6 +2510,7 @@ const visitorCounter = (() => {
       syncHeaderMetrics();
     } finally {
       repairRunning = false;
+      queueLanguageSwitcherVisibilityCheck(languageCode);
       observeTranslationRepairMutations();
     }
   }
@@ -2497,6 +2529,12 @@ const visitorCounter = (() => {
     );
   }
 
+  function isLanguageSwitcherNode(node) {
+    const element = node instanceof Element ? node : node?.parentElement;
+
+    return Boolean(element?.matches?.("#persistent-language-switcher, .translate-floating-control") || element?.closest?.("#persistent-language-switcher, .translate-floating-control"));
+  }
+
   function shouldRunTranslationRepairs(mutations = []) {
     if (!mutations.length) {
       return true;
@@ -2512,6 +2550,10 @@ const visitorCounter = (() => {
       }
 
       const changedNodes = [...mutation.addedNodes, ...mutation.removedNodes];
+
+      if (changedNodes.some(isLanguageSwitcherNode)) {
+        return true;
+      }
 
       return !changedNodes.length || changedNodes.some((node) => !isIgnoredTranslationRepairNode(node));
     });
@@ -2556,6 +2598,7 @@ const visitorCounter = (() => {
 
   if (document.body) {
     applyTranslationRepairs();
+    queueLanguageSwitcherVisibilityCheck(getCurrentLanguage());
     installTranslationRepairObserver();
   }
 })();

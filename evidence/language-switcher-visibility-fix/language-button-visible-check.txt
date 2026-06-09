@@ -1,0 +1,28 @@
+Language button visibility check
+Date: 2026-06-09
+Local server: http://127.0.0.1:8066/
+
+Home page language sweep:
+- Width 1366: en, ar, de, fr, it, pt, es, tr all passed.
+- Width 390: en, ar, de, fr, it, pt, es, tr all passed.
+
+Full width sweep:
+- Widths checked: 1440, 1366, 1280, 1024, 820, 430, 412, 390.
+- Languages checked at every width: en, ar, de.
+- Result: language button visible at every width/language combination.
+- Result: no horizontal overflow detected.
+
+Targeted page sweep:
+- adaptation.html?lang=ar
+- novels.html?lang=ar
+- author.html?lang=ar
+- rights.html?lang=ar
+- characters.html?lang=de
+- rights.html?lang=de
+- Widths checked: 430, 412, 390, 1366.
+- Result: language button visible on all targeted checks.
+
+Switch-back menu checks:
+- German home opened with visible "Sprache" button, menu English option clicked, returned to English.
+- Arabic home opened with visible language button, menu English option clicked, returned to English.
+

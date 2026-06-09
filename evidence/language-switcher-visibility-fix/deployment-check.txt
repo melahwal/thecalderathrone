@@ -1,0 +1,25 @@
+Deployment check
+Date: 2026-06-09
+Branch before commit: main
+
+Repository type:
+- Static HTML/CSS/JavaScript website.
+- No package.json found.
+- No Netlify, Vercel, Firebase, Render, Wrangler, or GitHub Actions deployment config found in the repository scan.
+- README says the repository has no framework, package manifest, CMS, or build step.
+
+Remote:
+- origin https://github.com/melahwal/thecalderathrone.git
+
+Detected deployment method:
+- Push-based static-site deployment from the remote branch.
+
+Pre-push validation:
+- `node --check script.js`: passed with bundled Node runtime.
+- `node --check data\translation\site-translations.js`: passed with bundled Node runtime.
+- `python tools\site_audit_check.py`: passed.
+- `git diff --check`: passed with Windows line-ending warnings only.
+
+Post-push live validation:
+- To be performed after the commit is pushed. Public URL results are reported in the task final response.
+

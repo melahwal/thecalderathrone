@@ -1,0 +1,33 @@
+Responsive header and mobile spacing check
+Date: 2026-06-09
+Local server: http://127.0.0.1:8066/
+
+Responsive widths checked:
+- 1440
+- 1366
+- 1280
+- 1024
+- 820
+- 430
+- 412
+- 390
+
+Header results:
+- Language selector remained visible at every checked width for en, ar, and de.
+- Language selector remained visible for en, ar, de, fr, it, pt, es, and tr at 1366 and 390.
+- No horizontal overflow was detected in the checked combinations.
+- Header width remained full viewport width with no translated-page max-width shrink.
+
+Mobile page title spacing:
+- adaptation ar: title gap after header was 28px at 430, 412, and 390.
+- novels ar: title gap after header was 32px at 430, 412, and 390.
+- author ar: title gap after header was 32px at 430, 412, and 390.
+- rights ar: title gap after header was 32px at 430, 412, and 390.
+- characters de: title gap after header was 32px at 430, 412, and 390.
+- rights de: title gap after header was 32px at 430, 412, and 390.
+
+Arabic RTL alignment:
+- Arabic page titles stayed RTL/right aligned.
+- Arabic paragraphs, intro text, and direct inquiry text used RTL justified alignment with last line right.
+- Buttons, nav text, menu items, labels, captions, and short UI controls were excluded from justified paragraph treatment.
+

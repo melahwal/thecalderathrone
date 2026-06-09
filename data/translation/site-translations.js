@@ -159,7 +159,7 @@
   });
 
   const translations = {
-    version: "2026-06-09-phase4-native-language-polish",
+    version: "2026-06-09-language-switcher-visibility-fix",
     supportedLanguages: [
       { code: "en", label: "English", dir: "ltr" },
       { code: "ar", label: "العربية", dir: "rtl" },
@@ -187,7 +187,7 @@
             illustrations: "الرسوم",
             adaptation: "الاقتباس",
             author: "المؤلف",
-            rights: "الحقوق والتواصل"
+            rights: "الحقوق"
           },
           footer: {
             rights: "جميع الحقوق محفوظة.",
@@ -432,9 +432,9 @@
         dir: "ltr",
         common: {
           skipLink: "Zum Hauptinhalt springen",
-          nav: { novels: "Romane", characters: "Figuren", illustrations: "Illustrationen", adaptation: "Adaption", author: "Autor", rights: "Rechte & Kontakt" },
+          nav: { novels: "Romane", characters: "Figuren", illustrations: "Bilder", adaptation: "Adaption", author: "Autor", rights: "Rechte" },
           footer: { rights: "Alle Rechte vorbehalten.", uniqueVisitors: "Eindeutige Besucher", totalVisits: "Besuche gesamt", returnTop: "Nach oben" },
-          languageButton: { label: "LANG", aria: "Sprache der Website wählen" }
+          languageButton: { label: "Sprache", aria: "Sprache der Website wählen" }
         },
         reader: buildReader({
           bookKickers: { "Book 1": "Buch 1", "Book 2": "Buch 2", "Book 3": "Buch 3", "Book 4": "Buch 4" },
@@ -666,33 +666,33 @@
   const derivedCommon = {
     fr: {
       skipLink: "Aller au contenu principal",
-      nav: { novels: "Romans", characters: "Personnages", illustrations: "Illustrations", adaptation: "Adaptation", author: "Auteur", rights: "Droits & contact" },
+      nav: { novels: "Romans", characters: "Personnages", illustrations: "Images", adaptation: "Adaptation", author: "Auteur", rights: "Droits" },
       footer: { rights: "Tous droits réservés.", uniqueVisitors: "Visiteurs uniques", totalVisits: "Visites totales", returnTop: "Retour en haut" },
-      languageButton: { label: "LANG", aria: "Choisir la langue du site" }
+      languageButton: { label: "Langue", aria: "Choisir la langue du site" }
     },
     es: {
       skipLink: "Saltar al contenido principal",
-      nav: { novels: "Novelas", characters: "Personajes", illustrations: "Ilustraciones", adaptation: "Adaptación", author: "Autor", rights: "Derechos y contacto" },
+      nav: { novels: "Novelas", characters: "Personajes", illustrations: "Imágenes", adaptation: "Adaptación", author: "Autor", rights: "Derechos" },
       footer: { rights: "Todos los derechos reservados.", uniqueVisitors: "Visitantes únicos", totalVisits: "Visitas totales", returnTop: "Volver arriba" },
-      languageButton: { label: "IDIOMA", aria: "Elegir idioma del sitio" }
+      languageButton: { label: "Idioma", aria: "Elegir idioma del sitio" }
     },
     it: {
       skipLink: "Vai al contenuto principale",
-      nav: { novels: "Romanzi", characters: "Personaggi", illustrations: "Illustrazioni", adaptation: "Adattamento", author: "Autore", rights: "Diritti e contatti" },
+      nav: { novels: "Romanzi", characters: "Personaggi", illustrations: "Immagini", adaptation: "Adattamento", author: "Autore", rights: "Diritti" },
       footer: { rights: "Tutti i diritti riservati.", uniqueVisitors: "Visitatori unici", totalVisits: "Visite totali", returnTop: "Torna su" },
-      languageButton: { label: "LINGUA", aria: "Scegli la lingua del sito" }
+      languageButton: { label: "Lingua", aria: "Scegli la lingua del sito" }
     },
     pt: {
       skipLink: "Ir para o conteúdo principal",
-      nav: { novels: "Romances", characters: "Personagens", illustrations: "Ilustrações", adaptation: "Adaptação", author: "Autor", rights: "Direitos e contato" },
+      nav: { novels: "Romances", characters: "Personagens", illustrations: "Imagens", adaptation: "Adaptação", author: "Autor", rights: "Direitos" },
       footer: { rights: "Todos os direitos reservados.", uniqueVisitors: "Visitantes únicos", totalVisits: "Visitas totais", returnTop: "Voltar ao topo" },
-      languageButton: { label: "IDIOMA", aria: "Escolher o idioma do site" }
+      languageButton: { label: "Idioma", aria: "Escolher o idioma do site" }
     },
     tr: {
       skipLink: "Ana içeriğe geç",
-      nav: { novels: "Romanlar", characters: "Karakterler", illustrations: "İllüstrasyonlar", adaptation: "Uyarlama", author: "Yazar", rights: "Haklar ve iletişim" },
+      nav: { novels: "Romanlar", characters: "Karakterler", illustrations: "Görseller", adaptation: "Uyarlama", author: "Yazar", rights: "Haklar" },
       footer: { rights: "Tüm hakları saklıdır.", uniqueVisitors: "Tekil ziyaretçiler", totalVisits: "Toplam ziyaret", returnTop: "Başa dön" },
-      languageButton: { label: "DİL", aria: "Site dilini seç" }
+      languageButton: { label: "Dil", aria: "Site dilini seç" }
     },
     ja: {
       skipLink: "本文へ移動",

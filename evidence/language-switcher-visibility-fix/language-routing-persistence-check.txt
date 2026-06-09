@@ -1,0 +1,24 @@
+Language routing and persistence check
+Date: 2026-06-09
+Local server: http://127.0.0.1:8066/
+
+Native URL routing:
+- `?lang=de` set html lang to `de` and dir to `ltr`.
+- `?lang=ar` set html lang to `ar` and dir to `rtl`.
+- `?lang=en` set html lang to `en` and dir to `ltr`.
+
+Internal link preservation:
+- Non-English nav links preserved the active language, for example `characters.html?lang=de`.
+- English nav links removed the language parameter.
+
+Local storage fallback:
+- After visiting `index.html?lang=de`, opening `characters.html` without a `lang` query loaded German from stored fallback state and preserved German in internal nav links.
+- After visiting `index.html?lang=en`, opening `rights.html` without a `lang` query loaded English and kept English nav links clean.
+
+Switch-back behavior:
+- German to English through the language menu navigated to `index.html` without a language parameter and rendered `lang=en`.
+- Arabic to English through the language menu navigated to `index.html` without a language parameter and rendered `lang=en`.
+
+Google Translate proxy:
+- No translate.goog or Google Translate widget path is required by this flow.
+
