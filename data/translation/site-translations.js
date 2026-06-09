@@ -159,7 +159,7 @@
   });
 
   const translations = {
-    version: "2026-06-09-language-switcher-visibility-fix",
+    version: "2026-06-09-novels-translation-integrity-fix",
     supportedLanguages: [
       { code: "en", label: "English", dir: "ltr" },
       { code: "ar", label: "العربية", dir: "rtl" },
@@ -1171,6 +1171,115 @@
     if (!translations.languages[code]) {
       translations.languages[code] = makeDerivedLanguage(code, value.label || code, derivedCommon[code], value);
     }
+  });
+
+  const arabicSeriesTitle = "مملكة فوهة البركان";
+  const arabicBookTitles = {
+    book1: "السكون والاحتراق",
+    book2: "إمبراطورية الدفاتر",
+    book3: "ما احتفظ به الجبل",
+    imperialCapital: "العاصمة الإمبراطورية"
+  };
+  const arabicVisibleTermMap = [
+    ["THE STILL AND THE BURNING", arabicBookTitles.book1],
+    ["The Still and the Burning", arabicBookTitles.book1],
+    [book1, arabicBookTitles.book1],
+    ["THE EMPIRE OF LEDGERS", arabicBookTitles.book2],
+    ["The Empire of Ledgers", arabicBookTitles.book2],
+    [book2, arabicBookTitles.book2],
+    ["WHAT THE MOUNTAIN KEPT", arabicBookTitles.book3],
+    ["What the Mountain Kept", arabicBookTitles.book3],
+    [book3, arabicBookTitles.book3],
+    ["THE IMPERIAL CAPITAL", arabicBookTitles.imperialCapital],
+    ["The Imperial Capital", arabicBookTitles.imperialCapital],
+    ["المملكة فوهة البركان", arabicSeriesTitle],
+    ["عرش الكالديرا", arabicSeriesTitle],
+    ["عرش كالديرا", arabicSeriesTitle],
+    ["عرش الفوهة", arabicSeriesTitle],
+    ["عرش البركان", arabicSeriesTitle],
+    ["العرش كالديرا", arabicSeriesTitle],
+    ["THE CALDERA THRONE", arabicSeriesTitle],
+    [series, arabicSeriesTitle],
+    ["King Aurelius", "الملك أوريليوس"],
+    ["Mor Vallas", "مور فالاس"],
+    ["Varyn Ironfist", "فارين"],
+    ["Marcus", "ماركوس"],
+    ["Adrian", "أدريان"],
+    ["Greger", "غريغر"],
+    ["Tomas", "توماس"],
+    ["Aurelius", "أوريليوس"],
+    ["Helena", "هيلينا"],
+    ["Livia", "ليفيا"],
+    ["Varyn", "فارين"],
+    ["Ashbourne", "آشبرن"],
+    ["Rhia", "ريا"],
+    ["Rorik", "روريك"],
+    ["Marya", "ماريا"],
+    ["Maryan", "ماريان"],
+    ["Mai", "ماي"],
+    ["Darya", "داريا"],
+    ["Kaito", "كايتو"],
+    ["Akira", "أكيرا"],
+    ["Mehrakan", "مهركان"],
+    ["Azadeh", "أزاده"],
+    ["Arvand", "أرفاند"],
+    ["Babak", "بابك"],
+    ["Jian", "جيان"],
+    ["Shen", "شين"],
+    ["Greyhook", "غريهوك"],
+    ["Tyrellos", "تيريلوس"],
+    ["Varkans", "الفاركان"],
+    ["Varkan", "فاركان"],
+    ["Arash", "أراش"],
+    ["Giv", "غيف"],
+    ["Varric", "فاريك"],
+    ["Elyanna", "إليانا"]
+  ].sort((a, b) => b[0].length - a[0].length);
+
+  const localizeArabicVisibleTerms = (value) => {
+    if (typeof value !== "string") {
+      return value;
+    }
+
+    return arabicVisibleTermMap.reduce((nextValue, [source, replacement]) => (
+      nextValue.split(source).join(replacement)
+    ), value);
+  };
+
+  const localizeArabicTranslationValues = (value) => {
+    if (Array.isArray(value)) {
+      return value.map(localizeArabicTranslationValues);
+    }
+
+    if (value && typeof value === "object") {
+      Object.keys(value).forEach((key) => {
+        value[key] = localizeArabicTranslationValues(value[key]);
+      });
+      return value;
+    }
+
+    return localizeArabicVisibleTerms(value);
+  };
+
+  const ensureArabicSelector = (selectors, entry) => {
+    if (!selectors.some((candidate) => candidate.selector === entry.selector)) {
+      selectors.unshift(entry);
+    }
+  };
+
+  localizeArabicTranslationValues(translations.languages.ar);
+  const arabicHomeSelectors = translations.languages.ar.pages.index.selectors;
+  ensureArabicSelector(arabicHomeSelectors, { selector: ".home-hero h1", text: arabicSeriesTitle });
+  ensureArabicSelector(arabicHomeSelectors, { selector: ".brand span:not(.brand-mark)", text: arabicSeriesTitle });
+  translations.languages.ar.reader.bookTitles = {
+    [book1]: arabicBookTitles.book1,
+    [book2]: arabicBookTitles.book2,
+    [book3]: arabicBookTitles.book3,
+    "The Imperial Capital": arabicBookTitles.imperialCapital
+  };
+  translations.languages.ar.pages.novels.books.forEach((book) => {
+    book.coverAlt = `غلاف ${book.title}`;
+    book.mapAlt = `خريطة ${book.title}`;
   });
 
   window.CALDERA_SITE_TRANSLATIONS = translations;

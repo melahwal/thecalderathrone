@@ -1,0 +1,15 @@
+PASS
+
+Placeholder/debug terms checked:
+- [اسم الشخص]
+- [اسم النظام]
+- [name]
+- [system name]
+- TODO
+- TBD
+- undefined
+- null
+
+Checks:
+- Native translation string values do not expose these placeholder/debug terms.
+- Rendered local page probes for Arabic and novels-language pages did not expose these terms.

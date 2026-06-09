@@ -1,0 +1,12 @@
+PASS
+
+Arabic visible book-title mapping:
+- THE STILL AND THE BURNING -> السكون والاحتراق
+- THE EMPIRE OF LEDGERS -> إمبراطورية الدفاتر
+- WHAT THE MOUNTAIN KEPT -> ما احتفظ به الجبل
+- THE IMPERIAL CAPITAL -> العاصمة الإمبراطورية
+
+Checks:
+- Rendered Arabic novels page shows the first three Arabic book titles.
+- Rendered Arabic illustrations reader shows the fourth Arabic book title.
+- Arabic metadata, reader labels, image alt text, and protected title spans use the Arabic display titles where applicable.

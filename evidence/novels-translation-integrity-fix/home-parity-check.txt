@@ -1,0 +1,10 @@
+PASS
+
+Arabic home parity checks:
+- Main series H1: مملكة فوهة البركان
+- Visible brand text: مملكة فوهة البركان
+- Metadata and hero hook normalize series and first-three-book title references.
+- Arabic home page keeps RTL document mode.
+
+Local rendered check:
+- 390px, 412px, and 430px mobile widths passed with no horizontal overflow.

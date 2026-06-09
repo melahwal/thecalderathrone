@@ -1,0 +1,17 @@
+PASS
+
+Rendered local novels pages checked at 412px:
+- French
+- Spanish
+- German
+- Italian
+- Portuguese
+- Turkish
+- Japanese
+- Chinese
+- Hindi
+
+Checks:
+- Each rendered page exposed three book panels.
+- Page titles and intro text localized through native translation data.
+- No horizontal overflow detected at the checked mobile width.

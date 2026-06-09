@@ -1,0 +1,18 @@
+READY FOR PUSH
+
+Target branch:
+main
+
+Prepared deployment changes:
+- HTML cache tokens updated for `data/translation/site-translations.js`, `script.js`, and `book-illustrations.js`.
+- Static audit passed before commit.
+- Translation integrity check passed before commit.
+
+Live URLs to validate after push:
+- https://thecalderathrone.com/
+- https://thecalderathrone.com/?lang=ar
+- https://thecalderathrone.com/novels?lang=ar
+- https://thecalderathrone.com/novels?lang=es
+- https://thecalderathrone.com/novels?lang=pt
+- https://thecalderathrone.com/novels?lang=fr
+- https://thecalderathrone.com/novels?lang=de

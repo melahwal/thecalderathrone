@@ -1,0 +1,9 @@
+PASS
+
+The Arabic translation integrity script validates the required Arabic display-name map, including:
+ماركوس، أدريان، غريغر، توماس، الملك أوريليوس، أوريليوس، هيلينا، ليفيا، فارين، آشبرن، ريا، روريك، ماريا، ماريان، ماي، داريا، كايتو، أكيرا، مهركان، أزاده، أرفاند، بابك، جيان، شين، غريهوك، مور فالاس، تيريلوس، فاركان، الفاركان، أراش، غيف، فاريك، إليانا.
+
+Checks:
+- Required Arabic names exist in Arabic string values.
+- Required English name values are not exposed in Arabic translation string values.
+- Runtime protected-name rendering uses Arabic display names on Arabic pages.

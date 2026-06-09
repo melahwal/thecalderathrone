@@ -1,0 +1,10 @@
+PASS
+
+Novels page parity validated for exposed native language data:
+ar, fr, es, de, it, pt, tr, ja, zh-cn, hi
+
+Checks:
+- Each exposed native language has novels page data.
+- Each novels page exposes exactly three books.
+- Each book has an ordinal, title, word-count label, rights label, map caption, and at least five translated paragraphs.
+- Arabic novels rendered at 390px, 412px, 430px, and 1366px with the corrected Arabic book titles.

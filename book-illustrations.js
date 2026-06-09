@@ -138,8 +138,13 @@
     returns: [...bookReader.querySelectorAll("[data-return-selection]")]
   };
 
-  const protectedTitleMarkup = (title) =>
-    `<span class="notranslate skiptranslate protected-inline-term protected-title" translate="no" data-protected-name="${escapeHtml(title)}">${escapeHtml(title)}</span>`;
+  const protectedTitleMarkup = (title, displayTitle = title) => {
+    const isLocalizedTitle = displayTitle !== title;
+    const language = isLocalizedTitle && isArabicView() ? "ar" : "en";
+    const direction = isLocalizedTitle && isArabicView() ? "rtl" : "ltr";
+
+    return `<span class="notranslate skiptranslate protected-inline-term protected-title" translate="no" data-protected-name="${escapeHtml(title)}" lang="${language}" dir="${direction}">${escapeHtml(displayTitle)}</span>`;
+  };
 
   if (!els.selection || !els.viewer || !els.displayTitle || !els.left || !els.right || !els.progress) {
     return;
@@ -166,7 +171,9 @@
   const isMobileView = () => window.matchMedia("(max-width: 820px)").matches;
   const isArabicView = () => document.body.classList.contains("lang-ar") || document.documentElement.classList.contains("lang-ar");
   const localizedBookKicker = (book) => getReaderTranslations()?.bookKickers?.[book.kicker] || (isArabicView() ? arabicBookKickers[book.kicker] || book.kicker : book.kicker);
-  const titleLine = (book) => `${localizedBookKicker(book)} \u2014 ${book.title}`;
+  const localizedBookTitle = (book) => getReaderTranslations()?.bookTitles?.[book.title] || book.title;
+  const localizedSeriesTitle = () => isArabicView() ? "مملكة فوهة البركان" : "The Caldera Throne";
+  const titleLine = (book) => `${localizedBookKicker(book)} \u2014 ${localizedBookTitle(book)}`;
   const focusElement = (element) => {
     if (!element || typeof element.focus !== "function") {
       return;
@@ -360,10 +367,13 @@
 
     const caption = localizedCaption(page.caption);
     const optimizedSrc = optimizedSrcFor(page.src);
+    const altText = isArabicView()
+      ? `${caption} من ${localizedSeriesTitle()}.`
+      : `${caption} illustration from ${localizedSeriesTitle()}.`;
 
     return `
       <figure class="book-illustration book-illustration-${side}">
-        <img src="${encodeURI(optimizedSrc)}" data-fallback-src="${encodeURI(page.src)}" alt="${escapeHtml(caption)} illustration from The Caldera Throne." loading="eager" decoding="async">
+        <img src="${encodeURI(optimizedSrc)}" data-fallback-src="${encodeURI(page.src)}" alt="${escapeHtml(altText)}" loading="eager" decoding="async">
         <figcaption>${escapeHtml(caption)}</figcaption>
       </figure>
     `;
@@ -374,10 +384,10 @@
     els.selection.innerHTML = books.map((book, index) => `
       <button class="book-select-card notranslate skiptranslate" type="button" translate="no" data-action="select-book" data-control="book-select" data-book="${index}" data-select-book="${index}" aria-label="${escapeHtml(controls ? `${controls.open} ${titleLine(book)}` : (isArabicView() ? `فتح ${titleLine(book)}` : `Open ${titleLine(book)}`))}">
         <span class="book-select-image">
-          <img src="${encodeURI(book.entryImage)}" alt="${escapeHtml(titleLine(book))} entry image" loading="${index === 0 ? "eager" : "lazy"}" decoding="async">
+          <img src="${encodeURI(book.entryImage)}" alt="${escapeHtml(isArabicView() ? `${titleLine(book)} صورة دخول` : `${titleLine(book)} entry image`)}" loading="${index === 0 ? "eager" : "lazy"}" decoding="async">
         </span>
         <span class="book-select-kicker">${escapeHtml(localizedBookKicker(book))}</span>
-        <strong>${protectedTitleMarkup(book.title)}</strong>
+        <strong>${protectedTitleMarkup(book.title, localizedBookTitle(book))}</strong>
       </button>
     `).join("");
     protectFunctionalControls(els.selection);
@@ -390,7 +400,7 @@
 
     pageIndex = normalizePageIndex(pageIndex, total);
 
-    els.displayTitle.innerHTML = `${escapeHtml(localizedBookKicker(book))} &mdash; ${protectedTitleMarkup(book.title)}`;
+    els.displayTitle.innerHTML = `${escapeHtml(localizedBookKicker(book))} &mdash; ${protectedTitleMarkup(book.title, localizedBookTitle(book))}`;
 
     const left = book.pages[pageIndex];
     const right = isMobileView() ? null : (book.pages[pageIndex + 1] || null);

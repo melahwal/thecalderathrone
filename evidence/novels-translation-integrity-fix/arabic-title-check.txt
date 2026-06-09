@@ -1,0 +1,10 @@
+PASS
+
+Arabic visible series title is normalized to:
+مملكة فوهة البركان
+
+Checks:
+- Arabic translation data contains the corrected series title.
+- Arabic translation data no longer contains the incorrect title المملكة فوهة البركان.
+- Rendered Arabic home page at 390px shows the corrected title in the visible brand text and main H1.
+- Header structure and brand mark remain unchanged.

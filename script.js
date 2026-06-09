@@ -657,13 +657,34 @@ const visitorCounter = (() => {
   const arabicAuthorName = "\u0645\u0635\u0637\u0641\u0649 \u0645\u062d\u0645\u062f \u0627\u0644\u0623\u062d\u0648\u0644";
   const latinAuthorName = "Mustafa EL Ahwal";
   const arabicSeriesTitle = "مملكة فوهة البركان";
+  const arabicBookTitleDisplayNames = {
+    "THE CALDERA THRONE": arabicSeriesTitle,
+    "The Caldera Throne": arabicSeriesTitle,
+    "THE STILL AND THE BURNING": "السكون والاحتراق",
+    "The Still and the Burning": "السكون والاحتراق",
+    "THE EMPIRE OF LEDGERS": "إمبراطورية الدفاتر",
+    "The Empire of Ledgers": "إمبراطورية الدفاتر",
+    "WHAT THE MOUNTAIN KEPT": "ما احتفظ به الجبل",
+    "What the Mountain Kept": "ما احتفظ به الجبل",
+    "THE IMPERIAL CAPITAL": "العاصمة الإمبراطورية",
+    "The Imperial Capital": "العاصمة الإمبراطورية"
+  };
   const englishSeriesTitleVariants = new Set(["the caldera throne"]);
   const arabicTitleReplacements = [
+    ["المملكة فوهة البركان", arabicSeriesTitle],
     ["عرش الكالديرا", arabicSeriesTitle],
     ["عرش كالديرا", arabicSeriesTitle],
     ["عرش الفوهة", arabicSeriesTitle],
     ["عرش البركان", arabicSeriesTitle],
     ["العرش كالديرا", arabicSeriesTitle],
+    ["THE STILL AND THE BURNING", arabicBookTitleDisplayNames["THE STILL AND THE BURNING"]],
+    ["The Still and the Burning", arabicBookTitleDisplayNames["The Still and the Burning"]],
+    ["THE EMPIRE OF LEDGERS", arabicBookTitleDisplayNames["THE EMPIRE OF LEDGERS"]],
+    ["The Empire of Ledgers", arabicBookTitleDisplayNames["The Empire of Ledgers"]],
+    ["WHAT THE MOUNTAIN KEPT", arabicBookTitleDisplayNames["WHAT THE MOUNTAIN KEPT"]],
+    ["What the Mountain Kept", arabicBookTitleDisplayNames["What the Mountain Kept"]],
+    ["THE IMPERIAL CAPITAL", arabicBookTitleDisplayNames["THE IMPERIAL CAPITAL"]],
+    ["The Imperial Capital", arabicBookTitleDisplayNames["The Imperial Capital"]],
     ["THE CALDERA THRONE", arabicSeriesTitle],
     ["The Caldera Throne", arabicSeriesTitle],
     ["حقوق البث التلفزيوني والعرض على الشاشة", "حقوق الاقتباس التلفزيوني والسينمائي"],
@@ -822,6 +843,14 @@ const visitorCounter = (() => {
     Namik: "نامك",
     Oru: "أورو"
   };
+  const arabicProtectedDisplayNames = {
+    ...arabicBookTitleDisplayNames,
+    ...arabicCharacterDisplayNames
+  };
+  const arabicVisibleTermReplacements = [
+    ...arabicTitleReplacements,
+    ...Object.entries(arabicCharacterDisplayNames)
+  ].sort((a, b) => b[0].length - a[0].length);
   const arabicCharacterDescriptions = {
     Adrian: "حدّاد من دمٍ ملكي واستراتيجي ينجذب إلى سلطةٍ لم يسعَ إليها.",
     Mai: "أميرة ماريّا وقائدة منضبطة تحمل حزن مملكةٍ كاملة نحو العودة.",
@@ -999,7 +1028,11 @@ const visitorCounter = (() => {
   }
 
   function getProtectedDisplayName(protectedName, isArabic) {
-    return protectedName;
+    if (!isArabic) {
+      return protectedName;
+    }
+
+    return arabicProtectedDisplayNames[protectedName] || protectedName;
   }
 
   function normalizeCharacterNameKey(value = "") {
@@ -1028,12 +1061,8 @@ const visitorCounter = (() => {
   }
 
   function applyArabicPhraseReplacements(value) {
-    return arabicTitleReplacements.reduce(
-      (nextValue, [source, replacement]) => (
-        isSeriesTitle(source)
-          ? nextValue
-          : nextValue.split(source).join(replacement)
-      ),
+    return arabicVisibleTermReplacements.reduce(
+      (nextValue, [source, replacement]) => nextValue.split(source).join(replacement),
       value
     );
   }
@@ -1510,10 +1539,107 @@ const visitorCounter = (() => {
 
       markNoTranslate(element);
       element.classList.add("protected-inline-term");
-      setProtectedLanguageAttributes(element, isArabic && isSeriesTitle(protectedName) ? "ar" : "en");
+      setProtectedLanguageAttributes(element, isArabic && targetName !== protectedName ? "ar" : "en");
     });
 
     ensureProtectedInlineSpacing();
+  }
+
+  function replaceArabicVisibleTerms(value) {
+    if (!value || typeof value !== "string") {
+      return value;
+    }
+
+    return applyArabicPhraseReplacements(value);
+  }
+
+  function normalizeArabicVisibleLocalization(isArabic) {
+    if (!isArabic) {
+      return;
+    }
+
+    document.title = replaceArabicVisibleTerms(document.title);
+    [
+      'meta[name="description"]',
+      'meta[property="og:title"]',
+      'meta[property="og:description"]',
+      'meta[name="twitter:title"]',
+      'meta[name="twitter:description"]'
+    ].forEach((selector) => {
+      const element = document.querySelector(selector);
+      const content = element?.getAttribute("content");
+
+      if (content) {
+        element.setAttribute("content", replaceArabicVisibleTerms(content));
+      }
+    });
+
+    const ignoredSelector = [
+      "script",
+      "style",
+      "noscript",
+      "textarea",
+      "select",
+      "option",
+      "#persistent-language-switcher",
+      ".site-nav",
+      ".nav-toggle",
+      "button",
+      "label"
+    ].join(", ");
+    const roots = [
+      document.querySelector("main"),
+      document.querySelector(".brand"),
+      document.querySelector(".site-footer")
+    ].filter(Boolean);
+
+    roots.forEach((root) => {
+      const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+        acceptNode(node) {
+          const parent = node.parentElement;
+
+          if (!parent || !node.nodeValue.trim() || parent.closest(ignoredSelector)) {
+            return NodeFilter.FILTER_REJECT;
+          }
+
+          return NodeFilter.FILTER_ACCEPT;
+        }
+      });
+      const nodes = [];
+
+      while (walker.nextNode()) {
+        nodes.push(walker.currentNode);
+      }
+
+      nodes.forEach((node) => {
+        const nextValue = replaceArabicVisibleTerms(node.nodeValue);
+
+        if (nextValue !== node.nodeValue) {
+          node.nodeValue = nextValue;
+        }
+      });
+
+      const attributeElements = [
+        ...(root.matches?.("[alt], [aria-label], [title]") ? [root] : []),
+        ...root.querySelectorAll("[alt], [aria-label], [title]")
+      ];
+
+      attributeElements.forEach((element) => {
+        ["alt", "aria-label", "title"].forEach((attribute) => {
+          const currentValue = element.getAttribute(attribute);
+
+          if (!currentValue) {
+            return;
+          }
+
+          const nextValue = replaceArabicVisibleTerms(currentValue);
+
+          if (nextValue !== currentValue) {
+            element.setAttribute(attribute, nextValue);
+          }
+        });
+      });
+    });
   }
 
   function applyArabicNavLabels(isArabic) {
@@ -1536,8 +1662,9 @@ const visitorCounter = (() => {
   }
 
   function localizedProtectedTitleMarkup(protectedName, displayName = getProtectedDisplayName(protectedName, true)) {
-    const language = "en";
-    const direction = "ltr";
+    const usesArabicDisplayName = displayName && displayName !== protectedName;
+    const language = usesArabicDisplayName ? "ar" : "en";
+    const direction = usesArabicDisplayName ? "rtl" : "ltr";
 
     return `<span class="notranslate skiptranslate protected-inline-term protected-title" translate="no" data-protected-name="${protectedName}" lang="${language}" dir="${direction}">${displayName}</span>`;
   }
@@ -1782,6 +1909,8 @@ const visitorCounter = (() => {
       const panel = document.querySelectorAll(".book-panel")[index];
       const copy = panel?.querySelector(".book-copy");
       const caption = panel?.querySelector(".novel-map figcaption");
+      const coverImage = panel?.querySelector(".book-cover-visual img");
+      const mapImage = panel?.querySelector(".novel-map img");
 
       if (copy && copy.dataset.controlledTranslationLang !== languageCode) {
         copy.innerHTML = buildLocalizedBookHtml(book);
@@ -1795,6 +1924,16 @@ const visitorCounter = (() => {
       if (caption && book.mapCaption) {
         caption.textContent = book.mapCaption;
         markLocalizedElement(caption, languageCode, direction);
+      }
+
+      if (coverImage && book.coverAlt) {
+        coverImage.alt = book.coverAlt;
+        markLocalizedElement(coverImage, languageCode, direction);
+      }
+
+      if (mapImage && book.mapAlt) {
+        mapImage.alt = book.mapAlt;
+        markLocalizedElement(mapImage, languageCode, direction);
       }
     });
   }
@@ -2516,6 +2655,7 @@ const visitorCounter = (() => {
       if (!controlledTranslationsApplied) {
         applyArabicLocalizations(isArabic);
       }
+      normalizeArabicVisibleLocalization(isArabic);
       restoreLanguageSpecificPresentationCopy(languageCode);
       syncHeaderMetrics();
     } finally {
