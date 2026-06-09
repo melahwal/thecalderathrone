@@ -1,0 +1,30 @@
+Local validation
+Date/time: 2026-06-09 23:26:17 +03:00
+
+Local server:
+http://127.0.0.1:8065
+
+Server status:
+Confirmed serving current repository checkout and updated cache token:
+site-translations.js?v=novels-translation-parity-20260609-final
+
+Commands passed:
+node --check data/translation/site-translations.js
+node --check tools/translation_integrity_check.js
+node tools/translation_integrity_check.js
+python tools/site_audit_check.py
+git diff --check
+
+Rendered checks:
+390px:
+- ar, de, fr, es, pt, it, tr: counts 19/31/39, localized titles, language selector present, header/footer present, no horizontal overflow.
+
+412px:
+- ar, de, fr, es, pt, it, tr: counts 19/31/39, localized titles, language selector present, header/footer present, no horizontal overflow.
+
+430px:
+- ar, de, fr, es, pt, it, tr: counts 19/31/39, localized titles, language selector present, header/footer present, no horizontal overflow.
+
+Desktop:
+- 1366px English: counts 19/31/39, no horizontal overflow, header/footer present.
+- 1366px Arabic: counts 19/31/39, RTL enabled, no horizontal overflow, header/footer present.

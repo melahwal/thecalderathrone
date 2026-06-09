@@ -1,0 +1,19 @@
+Arabic placeholder validation
+Date/time: 2026-06-09 23:26:17 +03:00
+
+Checked by:
+node tools/translation_integrity_check.js
+
+Forbidden terms checked across translation values:
+[اسم الشخص]
+[اسم النظام]
+[name]
+[system]
+TODO
+TBD
+undefined
+null
+
+Result:
+No placeholder or debug terms were found in public translation data.
+Arabic novels visible data also passed the Latin-leak check.

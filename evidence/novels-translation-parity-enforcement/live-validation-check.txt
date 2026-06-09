@@ -1,0 +1,24 @@
+Live validation plan and post-push targets
+Date/time: 2026-06-09 23:26:17 +03:00
+
+Live validation must run after the commit is pushed and deployment updates.
+
+Targets:
+https://thecalderathrone.com/novels
+https://thecalderathrone.com/novels?lang=ar
+https://thecalderathrone.com/novels?lang=de
+https://thecalderathrone.com/novels?lang=fr
+https://thecalderathrone.com/novels?lang=es
+https://thecalderathrone.com/novels?lang=pt
+https://thecalderathrone.com/novels?lang=it
+https://thecalderathrone.com/novels?lang=tr
+
+Expected live result:
+- Updated translation cache token is served.
+- Arabic visible title and book titles are localized.
+- Arabic visible novels text has no Latin-name leak or placeholders.
+- Non-English pages render full 19/31/39 paragraph parity.
+- Header, footer, and images remain unchanged.
+- No horizontal overflow in checked live pages.
+
+Actual live result is reported after push in the final deployment response.

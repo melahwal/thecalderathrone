@@ -1,0 +1,23 @@
+Novels paragraph parity validation
+Date/time: 2026-06-09 23:26:17 +03:00
+
+English source:
+novels.html
+
+Extracted source counts:
+Book 1: 19 visible synopsis paragraphs
+Book 2: 31 visible synopsis paragraphs
+Book 3: 39 visible synopsis paragraphs
+
+Static validation command:
+node tools/translation_integrity_check.js
+
+Static result:
+Translation integrity check passed.
+English source paragraph counts: 19, 31, 39.
+
+Rendered local browser results:
+390px: ar, de, fr, es, pt, it, tr all rendered 19/31/39.
+412px: ar, de, fr, es, pt, it, tr all rendered 19/31/39.
+430px: ar, de, fr, es, pt, it, tr all rendered 19/31/39.
+1366px: en and ar rendered 19/31/39.
