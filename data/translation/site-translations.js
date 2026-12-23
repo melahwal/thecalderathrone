@@ -396,7 +396,7 @@
           author: {
             meta: {
               title: `${arAuthorFull} | مؤلف ${series}`,
-              description: `عن ${arAuthorFull}، مؤلف ${series}، وهي سلسلة فانتازيا سياسية حربية للبالغين تتشكل بالحكم وبناء العوالم والتمويل والحرفية المصغرة.`
+              description: `${arAuthorFull}، مؤلف «مملكة فوهة البركان»، كاتب بريطاني من أصل فلسطيني يقيم في قطر، يكتب بالإنجليزية ويدافع عن حقوق الشعب الفلسطيني.`
             },
             selectors: [
               { selector: ".author-final-title", text: "عن المؤلف" },
@@ -573,7 +573,7 @@
             ]
           },
           author: {
-            meta: { title: `${author} | Autor von ${series}`, description: `Über ${author}, Autor von ${series}, einer politischen Kriegsfantasy für Erwachsene, geprägt von Governance, Weltenbau, Finanzen und Miniaturhandwerk.` },
+            meta: { title: `${author} | Autor von ${series}`, description: `${author} ist britischer Autor palästinensischer Herkunft. Er lebt in Katar, schreibt auf Englisch und setzt sich für die Rechte des palästinensischen Volkes ein.` },
             selectors: [
               { selector: ".author-final-title", text: "Über den Autor" },
               { selector: ".author-final-name", text: author },
@@ -734,7 +734,7 @@
         characters: { title: `Personnages | ${series}`, description: `Les personnages de ${series}: souverains, survivants, tacticiens et instruments silencieux du changement.` },
         illustrations: { title: `Art conceptuel & illustrations | ${series}`, description: `Développement visuel conceptuel pour ${series}; aucune adaptation télévisée ou cinématographique n'est confirmée.` },
         adaptation: { title: `Droits écran & potentiel TV | ${series}`, description: `Droits écran et potentiel TV/cinéma pour ${series} par ${author}; aucune production ou attache de studio confirmée.` },
-        author: { title: `${author} | Auteur de ${series}`, description: `À propos de ${author}, auteur de ${series}, série de fantasy politique et guerrière adulte.` },
+        author: { title: `${author} | Auteur de ${series}`, description: `${author}, auteur britannique d’origine palestinienne établi au Qatar, écrit en anglais et défend les droits du peuple palestinien.` },
         rights: { title: `Droits & contact | ${series} par ${author}`, description: `Demandes de droits et contact pour ${series} par ${author}, incluant édition et adaptation TV/cinéma.` }
       },
       enterNovels: "Entrer dans les romans",
@@ -822,7 +822,7 @@
       characters: { title: `Personajes | ${series}`, description: `Personajes de ${series}: gobernantes, supervivientes, estrategas e instrumentos silenciosos del cambio.` },
       illustrations: { title: `Arte conceptual e ilustraciones | ${series}`, description: `Desarrollo visual conceptual de ${series}; no hay adaptación televisiva o cinematográfica confirmada.` },
       adaptation: { title: `Derechos de pantalla y potencial televisivo | ${series}`, description: `Derechos de pantalla y potencial de TV/cine de ${series} por ${author}; no hay producción ni estudio confirmado.` },
-      author: { title: `${author} | Autor de ${series}`, description: `Sobre ${author}, autor de ${series}.` },
+      author: { title: `${author} | Autor de ${series}`, description: `${author} es un escritor británico de origen palestino afincado en Catar. Escribe en inglés y defiende los derechos del pueblo palestino.` },
       rights: { title: `Derechos y contacto | ${series} por ${author}`, description: `Consultas de derechos y contacto para ${series} por ${author}.` }
     },
     enterNovels: "Entrar en las novelas",
@@ -1111,7 +1111,7 @@
       characters: { title: `Personaggi | ${series}`, description: `I personaggi di ${series}: sovrani, sopravvissuti, strateghi e strumenti silenziosi del cambiamento.` },
       illustrations: { title: `Concept art e illustrazioni | ${series}`, description: `Sviluppo visivo concettuale per ${series}; nessun adattamento TV o cinematografico è confermato.` },
       adaptation: { title: `Diritti schermo e potenziale TV | ${series}`, description: `Diritti schermo e potenziale TV/cinema per ${series} di ${author}; nessuna produzione o studio confermato.` },
-      author: { title: `${author} | Autore di ${series}`, description: `Informazioni su ${author}, autore di ${series}.` },
+      author: { title: `${author} | Autore di ${series}`, description: `${author}, scrittore britannico di origine palestinese, vive in Qatar, scrive in inglese e difende i diritti del popolo palestinese.` },
       rights: { title: `Diritti e contatti | ${series} di ${author}`, description: `Richieste di diritti e contatti per ${series} di ${author}.` }
     },
     pt: {
@@ -1120,7 +1120,7 @@
       characters: { title: `Personagens | ${series}`, description: `Personagens de ${series}: governantes, sobreviventes, estrategistas e instrumentos silenciosos de mudança.` },
       illustrations: { title: `Arte conceitual e ilustrações | ${series}`, description: `Desenvolvimento visual conceitual de ${series}; nenhuma adaptação de TV ou cinema está confirmada.` },
       adaptation: { title: `Direitos de tela e potencial de TV | ${series}`, description: `Direitos de tela e potencial de TV/cinema para ${series} de ${author}; nenhuma produção ou estúdio confirmado.` },
-      author: { title: `${author} | Autor de ${series}`, description: `Sobre ${author}, autor de ${series}.` },
+      author: { title: `${author} | Autor de ${series}`, description: `${author}, escritor britânico de origem palestiniana radicado no Catar, escreve em inglês e defende os direitos do povo palestiniano.` },
       rights: { title: `Direitos e contato | ${series} de ${author}`, description: `Consultas de direitos e contato para ${series} de ${author}.` }
     },
     tr: {
@@ -1129,7 +1129,7 @@
       characters: { title: `Karakterler | ${series}`, description: `${series} karakterleri: hükümdarlar, hayatta kalanlar, stratejistler ve değişimin sessiz araçları.` },
       illustrations: { title: `Konsept sanat ve illüstrasyonlar | ${series}`, description: `${series} için kavramsal görsel geliştirme; onaylanmış TV veya film uyarlaması yoktur.` },
       adaptation: { title: `Ekran hakları ve TV potansiyeli | ${series}`, description: `${author} tarafından yazılan ${series} için ekran hakları ve TV/film potansiyeli; onaylı yapım veya stüdyo bağlantısı yoktur.` },
-      author: { title: `${author} | ${series} yazarı`, description: `${series} yazarı ${author} hakkında.` },
+      author: { title: `${author} | ${series} yazarı`, description: `Katar’da yaşayan Filistin kökenli Britanyalı yazar ${author}, eserlerini İngilizce kaleme alır ve Filistin halkının haklarını savunur.` },
       rights: { title: `Haklar ve iletişim | ${series}`, description: `${series} için haklar ve iletişim başvuruları.` }
     },
     ja: {
@@ -1138,7 +1138,7 @@
       characters: { title: `登場人物 | ${series}`, description: `${series} の登場人物: 支配者、生存者、戦術家、静かな変化の器。` },
       illustrations: { title: `コンセプトアート・イラスト | ${series}`, description: `${series} の概念的ビジュアル開発。TVまたは映画化は確認されていません。` },
       adaptation: { title: `映像化権とTV展開可能性 | ${series}`, description: `${series} の映像化権とTV/映画化可能性。制作やスタジオ提携は確認されていません。` },
-      author: { title: `${author} | ${series} 著者`, description: `${series} の著者 ${author} について。` },
+      author: { title: `${author} | ${series} 著者`, description: `${author}はカタールを拠点に英語で執筆するパレスチナ系の英国人作家。パレスチナの人々の権利を守るために力を尽くしている。` },
       rights: { title: `権利・連絡 | ${series}`, description: `${series} の権利および連絡問い合わせ。` }
     },
     "zh-cn": {
@@ -1147,7 +1147,7 @@
       characters: { title: `人物 | ${series}`, description: `${series} 的人物：统治者、幸存者、战略家与静默的改变者。` },
       illustrations: { title: `概念艺术与插图 | ${series}`, description: `${series} 的概念视觉开发；尚无确认的电视或电影改编。` },
       adaptation: { title: `影视版权与电视潜力 | ${series}`, description: `${series} 的影视版权与电视/电影潜力；尚无确认制作或工作室绑定。` },
-      author: { title: `${author} | ${series} 作者`, description: `关于 ${series} 作者 ${author}。` },
+      author: { title: `${author} | ${series} 作者`, description: `${author} 是定居卡塔尔的巴勒斯坦裔英国作家，用英语写作，坚定地捍卫巴勒斯坦人民的权利。` },
       rights: { title: `版权与联系 | ${series}`, description: `${series} 的版权与联系咨询。` }
     },
     hi: {
@@ -1156,7 +1156,7 @@
       characters: { title: `पात्र | ${series}`, description: `${series} के पात्र: शासक, बचे हुए लोग, रणनीतिकार और परिवर्तन के मौन साधन।` },
       illustrations: { title: `कॉन्सेप्ट कला और चित्रांकन | ${series}`, description: `${series} के लिए वैचारिक दृश्य विकास; कोई टीवी या फिल्म रूपांतरण पुष्टि नहीं है।` },
       adaptation: { title: `स्क्रीन अधिकार और टीवी संभावना | ${series}`, description: `${series} के स्क्रीन अधिकार और टीवी/फिल्म संभावना; कोई उत्पादन या स्टूडियो जुड़ाव पुष्टि नहीं है।` },
-      author: { title: `${author} | ${series} के लेखक`, description: `${series} के लेखक ${author} के बारे में।` },
+      author: { title: `${author} | ${series} के लेखक`, description: `${author} क़तर में रहने वाले फ़िलिस्तीनी मूल के ब्रिटिश लेखक हैं। वे अंग्रेज़ी में लिखते हैं और फ़िलिस्तीनी लोगों के अधिकारों के लिए आवाज़ उठाते हैं।` },
       rights: { title: `अधिकार व संपर्क | ${series}`, description: `${series} के अधिकार और संपर्क पूछताछ।` }
     }
   };
@@ -2769,8 +2769,8 @@
     "ar": {
       ".home-copy-frame > p:not(.hero-hook)": "على جزيرة بركانية أُعيدت كتابة تاريخها وقام عرشها على أسرار دفينة، لا يريد أدريان، الحدّاد الذي يجري في عروقه دم الملوك، من السلطة شيئًا. لكن حين يُقتل ملك، تبدأ مملكته بالتصدّع وتستعد مملكة من البرّ الرئيسي للعودة. وعلى أدريان أن يقرّر إلى أيّ حدّ سيمضي في سبيل حماية شعب خانه حكّامه.",
       ".home-copy-frame .hero-hook": "ثلاث روايات مكتملة. خمسة مواسم مخطّط لها. ملحمة عن السلطة والوفاء وثمن البقاء.",
-      ".author-final-bio p:nth-child(1)": "مصطفى محمد الأحول كاتب فلسطيني يقيم في قطر، وله مسيرة طويلة في عالم المال وقيادة الشركات.",
-      ".author-final-bio p:nth-child(2)": "أسهمت خبرته بآليات عمل المؤسسات، وسبل ممارسة السلطة، وأثر القرارات في حياة الناس في رسم ملامح «مملكة فوهة البركان».",
+      ".author-final-bio p:nth-child(1)": "مصطفى محمد الأحول كاتب بريطاني من أصل فلسطيني، يقيم في قطر. يعتزّ بتراثه الفلسطيني اعتزازًا عميقًا، ويلتزم بالدفاع عن حقوق الشعب الفلسطيني. يكتب بالإنجليزية، ويستلهم في كتاباته هويته البريطانية والفلسطينية وتجربته في العيش في العالم العربي.",
+      ".author-final-bio p:nth-child(2)": "أسهمت مسيرته الطويلة في مجالَي المال وقيادة الشركات في تشكيل فهمه للسلطة والمؤسسات والقرارات البشرية.",
       ".author-final-bio p:nth-child(3)": "بعيدًا عن الكتابة، يصنع مصطفى عوالم معمارية مصغّرة ويهوى التخييم في الصحراء. ويضفي شغفه بالتاريخ والحِرَف وتنوّع الحضارات عمقًا استثنائيًا على عالمه الروائي.",
       ".adaptation-hero h2": "«مملكة فوهة البركان» ملحمة فانتازيا سياسية أصيلة للكبار، صيغت لتُروى في خمسة مواسم من الدراما التلفزيونية الرفيعة.",
       ".adaptation-hero p:nth-of-type(1)": "تتتبّع الثلاثية المكتملة مصير حدّاد ينجرف على مضض في خضمّ انهيار مملكة، وأميرة تفاوض على مستقبل إمبراطورية بحرية، وبلاط مستوحى من بلاد فارس قد يحسم فيه بند واحد مصير أمم. وبين حضارات أبدع الخيال رسم تفاصيلها، تجمع الحكاية صراعات الأسر الحاكمة ومكائد السياسة وخيارات البشر في أخصّ شؤونهم، على امتداد ملحمة درامية عالمية.",
@@ -2793,8 +2793,8 @@
     "fr": {
       ".home-copy-frame > p:not(.hero-hook)": "Sur une île volcanique où l’on a réécrit l’histoire et où le trône repose sur des secrets enfouis, Adrian, forgeron de sang royal, ne veut rien savoir du pouvoir. Mais le meurtre d’un roi ébranle le royaume, tandis que sur le continent, un autre royaume prépare son retour. Jusqu’où Adrian ira-t-il pour protéger un peuple trahi par ses souverains ?",
       ".home-copy-frame .hero-hook": "Trois romans achevés. Cinq saisons envisagées. Une épopée sur le pouvoir, la loyauté et le prix de la survie.",
-      ".author-final-bio p:nth-child(1)": "Mustafa EL Ahwal est un écrivain palestinien établi au Qatar. Il a derrière lui une longue carrière dans la finance et la direction d’entreprise.",
-      ".author-final-bio p:nth-child(2)": "Il a vu de près comment les organisations fonctionnent, comment s’exerce le pouvoir et comment les décisions prises au sommet retentissent sur la vie quotidienne. De cette expérience s’est nourri The Caldera Throne.",
+      ".author-final-bio p:nth-child(1)": "Mustafa EL Ahwal est un écrivain britannique d’origine palestinienne établi au Qatar. Profondément fier de son héritage palestinien, il défend avec conviction les droits du peuple palestinien. Il écrit en anglais et puise son inspiration dans sa double identité britannique et palestinienne ainsi que dans son expérience de la vie dans le monde arabe.",
+      ".author-final-bio p:nth-child(2)": "Sa longue carrière dans la finance et à la tête d’entreprises a contribué à façonner sa compréhension du pouvoir, des institutions et des décisions humaines.",
       ".author-final-bio p:nth-child(3)": "Quand il n’écrit pas, Mustafa crée des mondes d’architecture miniature et aime camper dans le désert. Sa passion pour l’histoire, les savoir-faire et la diversité des civilisations donne à son univers romanesque une profondeur singulière.",
       ".adaptation-hero h2": "The Caldera Throne est une œuvre originale de fantasy politique pour adultes, conçue pour une série télévisée de prestige en cinq saisons.",
       ".adaptation-hero p:nth-of-type(1)": "La trilogie achevée suit un forgeron entraîné malgré lui dans la chute d’un royaume, une princesse qui négocie l’avenir d’un empire maritime et une cour d’inspiration persane où une seule clause peut sceller le sort des nations. Au sein de civilisations imaginées dans leurs moindres détails, les luttes dynastiques, les intrigues politiques et les choix les plus intimes se déploient à l’échelle d’une grande fresque internationale.",
@@ -2817,8 +2817,8 @@
     "es": {
       ".home-copy-frame > p:not(.hero-hook)": "En una isla volcánica donde se ha reescrito la historia y el trono se asienta sobre secretos enterrados, Adrian, un herrero de sangre real, no quiere saber nada del poder. Pero asesinan a un rey, su reino empieza a resquebrajarse y otro reino, en el continente, prepara su regreso. Adrian debe decidir hasta dónde está dispuesto a llegar para proteger a un pueblo traicionado por sus gobernantes.",
       ".home-copy-frame .hero-hook": "Tres novelas terminadas. Cinco temporadas previstas. Una historia épica sobre el poder, la lealtad y el precio de sobrevivir.",
-      ".author-final-bio p:nth-child(1)": "Mustafa EL Ahwal es un escritor palestino afincado en Catar, con una larga trayectoria en las finanzas y la dirección de empresas.",
-      ".author-final-bio p:nth-child(2)": "Conoce de primera mano cómo funcionan las organizaciones, cómo se ejerce el poder y cómo las decisiones afectan a la vida cotidiana. Esa experiencia contribuyó a dar forma a The Caldera Throne.",
+      ".author-final-bio p:nth-child(1)": "Mustafa EL Ahwal es un escritor británico de origen palestino afincado en Catar. Profundamente orgulloso de su herencia palestina, es un firme defensor de los derechos del pueblo palestino. Escribe en inglés y se inspira tanto en su identidad británica y palestina como en su experiencia de vida en el mundo árabe.",
+      ".author-final-bio p:nth-child(2)": "Su larga trayectoria en las finanzas y la dirección de empresas contribuyó a forjar su manera de entender el poder, las instituciones y las decisiones humanas.",
       ".author-final-bio p:nth-child(3)": "Cuando no escribe, Mustafa crea mundos arquitectónicos en miniatura y disfruta de acampar en el desierto. Su fascinación por la historia, la artesanía y las distintas civilizaciones aporta una profundidad singular a su universo narrativo.",
       ".adaptation-hero h2": "The Caldera Throne es una obra original de fantasía política para adultos concebida para una serie de televisión de prestigio de cinco temporadas.",
       ".adaptation-hero p:nth-of-type(1)": "La trilogía, ya concluida, sigue a un herrero arrastrado a su pesar al derrumbe de un reino, a una princesa que negocia el futuro de un imperio marítimo y a una corte de inspiración persa donde una sola cláusula puede decidir el destino de naciones enteras. En un mundo de civilizaciones imaginadas con gran riqueza de detalle, las luchas dinásticas, las intrigas políticas y las decisiones más íntimas cobran la dimensión de una epopeya internacional.",
@@ -2841,8 +2841,8 @@
     "de": {
       ".home-copy-frame > p:not(.hero-hook)": "Auf einer Vulkaninsel, deren Geschichte umgeschrieben wurde und deren Thron auf verschütteten Geheimnissen ruht, will Adrian, ein Schmied von königlichem Blut, nichts von der Macht wissen. Doch nach dem Mord an einem König beginnt dessen Reich zu zerfallen. Auf dem Festland bereitet ein anderes Königreich seine Rückkehr vor. Adrian muss entscheiden, wie weit er gehen wird, um ein Volk zu schützen, das seine Herrscher verraten haben.",
       ".home-copy-frame .hero-hook": "Drei abgeschlossene Romane. Fünf geplante Staffeln. Ein Epos über Macht, Loyalität und den Preis des Überlebens.",
-      ".author-final-bio p:nth-child(1)": "Mustafa EL Ahwal ist ein palästinensischer Schriftsteller und lebt in Katar. Er blickt auf eine lange Laufbahn im Finanzwesen und in der Unternehmensführung zurück.",
-      ".author-final-bio p:nth-child(2)": "Er hat aus nächster Nähe erlebt, wie Organisationen funktionieren, wie Macht ausgeübt wird und wie Entscheidungen den Alltag der Menschen prägen. Diese Erfahrungen sind in The Caldera Throne eingeflossen.",
+      ".author-final-bio p:nth-child(1)": "Mustafa EL Ahwal ist ein britischer Schriftsteller palästinensischer Herkunft und lebt in Katar. Er ist zutiefst stolz auf seine palästinensischen Wurzeln und setzt sich mit Überzeugung für die Rechte des palästinensischen Volkes ein. Er schreibt auf Englisch und lässt sich dabei von seiner britischen und palästinensischen Identität und seinen Erfahrungen in der arabischen Welt inspirieren.",
+      ".author-final-bio p:nth-child(2)": "Seine langjährige Tätigkeit im Finanzwesen und in der Unternehmensführung hat sein Verständnis von Macht, Institutionen und menschlichen Entscheidungen mitgeprägt.",
       ".author-final-bio p:nth-child(3)": "Wenn er nicht schreibt, erschafft Mustafa architektonische Miniaturwelten und zeltet gern in der Wüste. Seine Faszination für Geschichte, Handwerkskunst und unterschiedliche Kulturen verleiht seiner Romanwelt eine ungewöhnliche Tiefe.",
       ".adaptation-hero h2": "The Caldera Throne ist ein eigenständiges politisches Fantasyepos für Erwachsene, angelegt auf fünf Staffeln einer hochwertigen Fernsehserie.",
       ".adaptation-hero p:nth-of-type(1)": "Die abgeschlossene Trilogie erzählt von einem Schmied, der wider Willen in den Untergang eines Königreichs gerät, einer Prinzessin, die über die Zukunft eines Seereiches verhandelt, und einem persisch inspirierten Hof, an dem eine einzige Klausel das Schicksal ganzer Nationen besiegeln kann. Vor dem Hintergrund detailreich erdachter Zivilisationen verbinden sich dynastische Konflikte, politische Intrigen und höchst persönliche Entscheidungen zu einem Drama von internationaler Tragweite.",
@@ -2865,8 +2865,8 @@
     "it": {
       ".home-copy-frame > p:not(.hero-hook)": "Su un’isola vulcanica dove la storia è stata riscritta e il trono poggia su segreti sepolti, Adrian, un fabbro di sangue reale, vuole tenersi lontano dal potere. Ma un re viene assassinato, il suo regno comincia a sgretolarsi e un regno del continente prepara il proprio ritorno. Adrian deve decidere fin dove spingersi per proteggere un popolo tradito da chi lo governa.",
       ".home-copy-frame .hero-hook": "Tre romanzi compiuti. Cinque stagioni in progetto. Un’epopea sul potere, la lealtà e il prezzo della sopravvivenza.",
-      ".author-final-bio p:nth-child(1)": "Mustafa EL Ahwal è uno scrittore palestinese che vive in Qatar, con una lunga carriera nella finanza e nella direzione aziendale.",
-      ".author-final-bio p:nth-child(2)": "Ha visto da vicino come funzionano le organizzazioni, come si esercita il potere e quanto le decisioni incidano sulla vita quotidiana. Da questa esperienza ha preso forma The Caldera Throne.",
+      ".author-final-bio p:nth-child(1)": "Mustafa EL Ahwal è uno scrittore britannico di origine palestinese che vive in Qatar. Profondamente orgoglioso delle sue radici palestinesi, difende con convinzione i diritti del popolo palestinese. Scrive in inglese e trae ispirazione dalla sua identità britannica e palestinese e dalla sua esperienza di vita nel mondo arabo.",
+      ".author-final-bio p:nth-child(2)": "La sua lunga carriera nella finanza e nella direzione aziendale ha contribuito a plasmare il suo modo di comprendere il potere, le istituzioni e le decisioni umane.",
       ".author-final-bio p:nth-child(3)": "Quando non scrive, Mustafa crea mondi architettonici in miniatura e ama campeggiare nel deserto. La passione per la storia, l’artigianato e le diverse civiltà conferisce una profondità insolita al suo universo narrativo.",
       ".adaptation-hero h2": "The Caldera Throne è un’opera originale di fantasy politico per adulti, concepita per una serie televisiva di prestigio in cinque stagioni.",
       ".adaptation-hero p:nth-of-type(1)": "La trilogia, ormai compiuta, segue un fabbro trascinato suo malgrado nel crollo di un regno, una principessa che negozia il futuro di un impero marittimo e una corte di ispirazione persiana dove una sola clausola può decidere la sorte di intere nazioni. Sullo sfondo di civiltà immaginate fin nei minimi dettagli, conflitti dinastici, intrighi politici e scelte intime acquistano il respiro di un grande dramma internazionale.",
@@ -2889,8 +2889,8 @@
     "pt": {
       ".home-copy-frame > p:not(.hero-hook)": "Numa ilha vulcânica onde a história foi reescrita e o trono assenta sobre segredos enterrados, Adrian, um ferreiro de sangue real, nada quer com o poder. Mas um rei é assassinado, o seu reino começa a ruir e outro reino, no continente, prepara o regresso. Adrian tem de decidir até onde irá para proteger um povo traído pelos seus governantes.",
       ".home-copy-frame .hero-hook": "Três romances concluídos. Cinco temporadas previstas. Uma história épica sobre poder, lealdade e o preço de sobreviver.",
-      ".author-final-bio p:nth-child(1)": "Mustafa EL Ahwal é um escritor palestiniano radicado no Catar, com uma longa carreira nas finanças e na direção de empresas.",
-      ".author-final-bio p:nth-child(2)": "Conhece de perto o funcionamento das organizações, o exercício do poder e o impacto das decisões na vida quotidiana das pessoas. Essa experiência ajudou a dar forma a The Caldera Throne.",
+      ".author-final-bio p:nth-child(1)": "Mustafa EL Ahwal é um escritor britânico de origem palestiniana radicado no Catar. Profundamente orgulhoso das suas raízes palestinianas, é um defensor empenhado dos direitos do povo palestiniano. Escreve em inglês e inspira-se na sua identidade britânica e palestiniana e na sua experiência de vida no mundo árabe.",
+      ".author-final-bio p:nth-child(2)": "A sua longa carreira nas finanças e na direção de empresas ajudou a moldar a forma como compreende o poder, as instituições e as decisões humanas.",
       ".author-final-bio p:nth-child(3)": "Quando não escreve, Mustafa cria mundos arquitetónicos em miniatura e gosta de acampar no deserto. O fascínio pela história, pelo artesanato e pelas diferentes civilizações confere uma profundidade invulgar ao seu universo de ficção.",
       ".adaptation-hero h2": "The Caldera Throne é uma obra original de fantasia política para adultos, concebida para uma série televisiva de prestígio com cinco temporadas.",
       ".adaptation-hero p:nth-of-type(1)": "A trilogia concluída acompanha um ferreiro arrastado contra a vontade para a queda de um reino, uma princesa que negoceia o futuro de um império marítimo e uma corte de inspiração persa onde uma só cláusula pode decidir o destino de nações inteiras. Entre civilizações imaginadas ao pormenor, os conflitos dinásticos, as intrigas políticas e as escolhas mais íntimas ganham a dimensão de um drama épico internacional.",
@@ -2913,8 +2913,8 @@
     "tr": {
       ".home-copy-frame > p:not(.hero-hook)": "Tarihin yeniden yazıldığı, tahtın gömülü sırlar üzerine kurulduğu volkanik bir adada, kraliyet soyundan gelen demirci Adrian iktidardan uzak durmak ister. Ne var ki bir kral öldürülür, ülkesi parçalanmaya başlar ve ana karadaki bir krallık geri dönmeye hazırlanır. Adrian, yöneticilerinin ihanetine uğramış bir halkı korumak için ne kadar ileri gideceğine karar vermek zorundadır.",
       ".home-copy-frame .hero-hook": "Tamamlanmış üç roman. Planlanan beş sezon. İktidar, sadakat ve hayatta kalmanın bedeli üzerine destansı bir hikâye.",
-      ".author-final-bio p:nth-child(1)": "Katar’da yaşayan Filistinli yazar Mustafa EL Ahwal, finans ve şirket yönetimi alanlarında uzun bir kariyere sahiptir.",
-      ".author-final-bio p:nth-child(2)": "Kurumların nasıl işlediğine, iktidarın nasıl kullanıldığına ve alınan kararların sıradan insanların hayatını nasıl etkilediğine ilişkin deneyimleri The Caldera Throne’un şekillenmesinde rol oynadı.",
+      ".author-final-bio p:nth-child(1)": "Mustafa EL Ahwal, Katar’da yaşayan Filistin kökenli Britanyalı bir yazardır. Filistin mirasıyla derinden gurur duyar ve Filistin halkının haklarını kararlılıkla savunur. İngilizce kaleme aldığı eserlerinde hem Britanyalı hem de Filistinli kimliğinden ve Arap dünyasındaki yaşam deneyimlerinden ilham alır.",
+      ".author-final-bio p:nth-child(2)": "Finans ve şirket yönetimi alanlarındaki uzun kariyeri, iktidara, kurumlara ve insanların aldığı kararlara bakışını şekillendirdi.",
       ".author-final-bio p:nth-child(3)": "Mustafa yazmadığı zamanlarda minyatür mimari dünyalar kurar, çölde kamp yapmaktan hoşlanır. Tarihe, zanaata ve farklı uygarlıklara duyduğu hayranlık, kurduğu dünyaya sıra dışı bir derinlik katar.",
       ".adaptation-hero h2": "The Caldera Throne, beş sezonluk nitelikli bir televizyon dizisi olarak tasarlanan, yetişkinlere yönelik özgün bir siyasi fantastik eserdir.",
       ".adaptation-hero p:nth-of-type(1)": "Tamamlanan üçleme, bir krallığın çöküşüne istemeden sürüklenen bir demirciyi, bir deniz imparatorluğunun geleceğini müzakere eden bir prensesi ve tek bir maddenin ulusların kaderini belirleyebildiği, Pers kültüründen esinlenen bir sarayı konu alır. Ayrıntılarıyla tasarlanmış uygarlıklarda geçen hikâye, hanedan çatışmalarını, siyasi entrikaları ve en kişisel tercihleri uluslararası bir destanın ölçeğinde buluşturur.",
@@ -2937,8 +2937,8 @@
     "ja": {
       ".home-copy-frame > p:not(.hero-hook)": "歴史が書き換えられ、幾重もの秘密の上に王座が築かれた火山島。王家の血を引く鍛冶職人Adrianは、権力とは無縁に生きたいと願っていた。だが王が暗殺され、王国が崩れ始めると、大陸のある王国が再び島を目指す支度を整える。為政者に裏切られた民を守るため、自分はどこまで踏み込む覚悟があるのか。Adrianは決断を迫られる。",
       ".home-copy-frame .hero-hook": "完結した三部作。全5シーズンの構想。権力と忠誠、そして生き延びるための代償を描く大河物語。",
-      ".author-final-bio p:nth-child(1)": "Mustafa EL Ahwalはカタール在住のパレスチナ人作家。金融と企業経営の分野で長年にわたり経験を積んできた。",
-      ".author-final-bio p:nth-child(2)": "組織がどう動き、権力がどう行使され、一つの決定が人々の暮らしにどう影響するのか。そうした現場での経験が『The Caldera Throne』の世界を形づくった。",
+      ".author-final-bio p:nth-child(1)": "Mustafa EL Ahwalは、カタールを拠点とするパレスチナ系の英国人作家。パレスチナに根ざす自らの文化と伝統に深い誇りを持ち、パレスチナの人々の権利を守るために力を尽くしている。英語で執筆し、英国人とパレスチナ人という二つのアイデンティティと、アラブ世界で暮らしてきた経験を創作の源としている。",
+      ".author-final-bio p:nth-child(2)": "金融と企業経営に長年携わった経験が、権力や制度、人間の意思決定に対する理解を形づくる一助となった。",
       ".author-final-bio p:nth-child(3)": "執筆を離れると、Mustafaは精巧なミニチュア建築の世界を作り、砂漠でのキャンプを楽しむ。歴史や職人の技、多様な文明への尽きない関心が、物語の世界に独特の奥行きを与えている。",
       ".adaptation-hero h2": "『The Caldera Throne』は、全5シーズンの本格テレビドラマを構想して生まれた、大人のためのオリジナル政治ファンタジー。",
       ".adaptation-hero p:nth-of-type(1)": "完結した三部作は、望まずして王国の崩壊に巻き込まれる鍛冶職人、海洋帝国の未来をめぐって交渉に臨む王女、そして一つの条項が国々の命運を左右するペルシャに着想を得た宮廷を描く。緻密に描き出された数々の文明を舞台に、王朝の争いと政治の陰謀、一人ひとりの切実な選択が、国境を越える壮大なドラマの中で交錯する。",
@@ -2961,8 +2961,8 @@
     "zh-cn": {
       ".home-copy-frame > p:not(.hero-hook)": "在一座火山岛上，历史被人改写，王座之下深埋着无数秘密。铁匠Adrian虽有王室血统，却只想远离权力。然而，国王遭人暗杀，王国开始分崩离析，大陆上的另一个王国正准备重返这座岛屿。为了保护被统治者背叛的百姓，Adrian必须决定自己愿意走多远。",
       ".home-copy-frame .hero-hook": "三部小说已完稿，剧集计划共五季。一部关于权力、忠诚与生存代价的史诗。",
-      ".author-final-bio p:nth-child(1)": "Mustafa EL Ahwal是定居卡塔尔的巴勒斯坦作家，长期从事金融与企业管理工作，积累了丰富的经验。",
-      ".author-final-bio p:nth-child(2)": "他亲眼见证了组织如何运转、权力如何行使，以及一项项决策如何影响普通人的日常生活。这些经历塑造了《The Caldera Throne》的世界。",
+      ".author-final-bio p:nth-child(1)": "Mustafa EL Ahwal 是一位定居卡塔尔的巴勒斯坦裔英国作家。他为自己传承的巴勒斯坦文化深感自豪，坚定地捍卫巴勒斯坦人民的权利。他用英语写作，从自己作为英国人和巴勒斯坦人的双重身份以及在阿拉伯世界的生活经历中汲取灵感。",
+      ".author-final-bio p:nth-child(2)": "他长期从事金融和企业管理工作，这段职业经历塑造了他对权力、制度以及人们如何作出决定的理解。",
       ".author-final-bio p:nth-child(3)": "写作之余，Mustafa喜欢搭建微缩建筑，营造一个个小世界，也爱去沙漠露营。他对历史、手工技艺和不同文明的痴迷，赋予了笔下的世界不同寻常的深度。",
       ".adaptation-hero h2": "《The Caldera Throne》是一部面向成年读者的原创政治奇幻作品，从构思之初便着眼于五季精品电视剧的篇幅。",
       ".adaptation-hero p:nth-of-type(1)": "已经完稿的三部曲讲述了一个身不由己卷入王国覆灭的铁匠、一位为海上帝国的未来走上谈判桌的公主，以及一个以波斯为灵感的宫廷，在那里，一条契约就能决定诸国的命运。故事横跨多个构思细腻的文明，将王朝纷争、政治阴谋与个人内心深处的抉择，交织成一部气势恢宏的跨国史诗。",
@@ -2985,8 +2985,8 @@
     "hi": {
       ".home-copy-frame > p:not(.hero-hook)": "एक ज्वालामुखी द्वीप पर, जहाँ इतिहास फिर से लिखा गया है और सिंहासन दफ़न रहस्यों पर टिका है, राजवंश का रक्त लिए एक लोहार Adrian सत्ता से दूर रहना चाहता है। मगर एक राजा की हत्या होते ही उसका राज्य बिखरने लगता है और मुख्य भूभाग का एक राजघराना वापसी की तैयारी करता है। अपने ही शासकों से धोखा खाई प्रजा को बचाने के लिए Adrian को तय करना है कि वह किस हद तक जाएगा।",
       ".home-copy-frame .hero-hook": "तीन उपन्यास पूरे हो चुके हैं। पाँच सीज़न की योजना है। सत्ता, निष्ठा और जीवित रहने की क़ीमत की एक महागाथा।",
-      ".author-final-bio p:nth-child(1)": "Mustafa EL Ahwal क़तर में बसे फ़िलिस्तीनी लेखक हैं। वित्त और कॉरपोरेट नेतृत्व के क्षेत्र में उनका लंबा अनुभव रहा है।",
-      ".author-final-bio p:nth-child(2)": "उन्होंने क़रीब से देखा है कि संस्थाएँ कैसे काम करती हैं, सत्ता का इस्तेमाल कैसे होता है और फ़ैसले आम लोगों की ज़िंदगी पर कैसा असर डालते हैं। इन्हीं अनुभवों ने The Caldera Throne को आकार देने में मदद की।",
+      ".author-final-bio p:nth-child(1)": "Mustafa EL Ahwal फ़िलिस्तीनी मूल के ब्रिटिश लेखक हैं और क़तर में रहते हैं। उन्हें अपनी फ़िलिस्तीनी विरासत पर गहरा गर्व है और वे फ़िलिस्तीनी लोगों के अधिकारों के लिए पूरी प्रतिबद्धता से आवाज़ उठाते हैं। वे अंग्रेज़ी में लिखते हैं और अपनी ब्रिटिश और फ़िलिस्तीनी पहचान के साथ-साथ अरब जगत में रहने के अपने अनुभवों से भी प्रेरणा लेते हैं।",
+      ".author-final-bio p:nth-child(2)": "वित्त और कॉरपोरेट नेतृत्व के क्षेत्र में उनके लंबे अनुभव ने सत्ता, संस्थाओं और इंसानी फ़ैसलों के बारे में उनकी समझ को आकार देने में मदद की।",
       ".author-final-bio p:nth-child(3)": "लेखन से फ़ुर्सत मिलने पर Mustafa वास्तुकला की लघु दुनिया रचते हैं और रेगिस्तान में डेरा डालना पसंद करते हैं। इतिहास, शिल्प और अलग-अलग सभ्यताओं के प्रति उनका आकर्षण उनके कथा संसार को असाधारण गहराई देता है।",
       ".adaptation-hero h2": "The Caldera Throne वयस्कों के लिए एक मौलिक राजनीतिक फ़ैंटेसी है, जिसकी परिकल्पना पाँच सीज़न की एक भव्य टेलीविज़न शृंखला के रूप में की गई है।",
       ".adaptation-hero p:nth-of-type(1)": "इस पूरी हो चुकी त्रयी में एक लोहार अनचाहे ही एक राज्य के पतन में उलझ जाता है, एक राजकुमारी समुद्री साम्राज्य के भविष्य पर बातचीत करती है और फ़ारस से प्रेरित एक दरबार में संधि की एक धारा कई राष्ट्रों का भाग्य तय कर सकती है। बारीकी से कल्पित अनेक सभ्यताओं में फैली इस गाथा में राजवंशों के संघर्ष, राजनीतिक षड्यंत्र और बेहद निजी फ़ैसले एक अंतरराष्ट्रीय महाकाव्य का विस्तार पाते हैं।",
